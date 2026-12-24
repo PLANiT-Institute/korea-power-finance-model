@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+title: "korea-power-finance-model: cost, emissions and who pays when large new electricity loads connect"
+version: 0.1.0
+date-released: 2026-12-24
+license: MIT
+authors:
+  - name: "The korea-power-finance-model authors"

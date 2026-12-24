@@ -1,0 +1,20 @@
+id,title,publisher,date,link,note
+ACER_2026,Unit investment cost indicators for energy infrastructure,ACER,2026,,Used only as a comparison for HVDC cost
+BP11,11th Basic Plan for Electricity Supply and Demand (2024-2038),Ministry of Trade Industry and Energy (Korea),2025-02,,Final plan
+BP12_DRAFT,Draft 12th Basic Plan for Electricity Supply and Demand,Public hearings (Korea),2026-04 and 2026-08,,Not final. Values come from press reports of the hearings and were not checked against an official document
+CEPA_2025,Hurdle rate estimates for electricity sector technologies,CEPA for the Department for Energy Security and Net Zero (UK),2025,https://www.gov.uk/government/publications/hurdle-rate-estimates-for-electricity-sector-technologies,Section 5.3.3: contract versus merchant cost of capital
+DART_KEPCO,KEPCO separate financial statements,Financial Supervisory Service DART (Korea),2015-2026,https://opendart.fss.or.kr,Fetch script: pipelines/fetch/kepco_dart.py
+GRID_PLAN_2026,Government measures to expand grid hosting capacity,Government of Korea,2026-09-29,https://www.korea.kr,Policy briefing newsId=156783707. National total is official; the regional split comes from press reports
+KDI_PFS,General guidelines for preliminary feasibility studies,Korea Development Institute,,,Social discount rate 4.5%
+KEA,Fixed-price contract auction results and renewable deployment statistics,Korea Energy Agency,2019-2024,,
+KEPCO_ACT,Korea Electric Power Corporation Act: article 16,Republic of Korea,,,Bond limit and its temporary extension to the end of 2027
+KETS_PLAN4,Fourth phase national allocation plan of the Korean emissions trading scheme,Government of Korea,2025-11-11,,Power-sector auction share 15% in 2026 to 50% in 2030
+KOFIA,Final quotation yields,Korea Financial Investment Association bond information service,2015-2026,https://www.kofiabond.or.kr,Fetch script: pipelines/fetch/bond_yields.py
+KRX_ETS,Emission allowance prices,Korea Exchange,2015-2026,https://ets.krx.co.kr,Fetch script: pipelines/fetch/fuel_fx_carbon.py
+LEE_PARK_2025,Economic assessment of a Korean offshore wind project from the perspectives of its participants,Journal of the Korean Society of Mineral and Energy Resources Engineers 62(1) 1-11,2025,https://doi.org/10.32390/ksmer.2025.62.1.001,One project; title translated
+MOEF_PLAN,Medium and long-term financial management plans of public institutions 2026-2030,Ministry of Economy and Finance (Korea),2026-09-01,https://eiec.kdi.re.kr,KEPCO separate debt and debt ratio in 2027
+NABO_2026,Public institutions: status and issues II,National Assembly Budget Office (Korea),2026-10,,Tables on KEPCO revenue purchases tariff bonds and reserves (pages 86-107)
+NDC_2035,2035 nationally determined contribution and government power-sector scenarios,Government of Korea,2025-2026,,Generation shares taken from press reports
+NREL_ATB,Annual Technology Baseline,National Renewable Energy Laboratory (US),,https://atb.nrel.gov,Starting point only; the model uses rounded values adjusted by the authors for Korea
+PRESS_CLUSTERS,Press reports on semiconductor cluster schedules and loads,Korean press,2026,,Original company documents not checked
+PRESS_HVDC,Press reports on the cost of the west-coast HVDC link,Korean press,2023-2026,,7.9 trillion KRW (2023) and about 11 trillion KRW for 8 GW

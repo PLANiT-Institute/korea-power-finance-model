@@ -1,0 +1,5 @@
+carrier,province,factor
+solar,Jeonnam,0.6
+solar,Jeonbuk,0.8
+solar,Gyeongbuk,0.8
+wind,Jeonnam,0.9

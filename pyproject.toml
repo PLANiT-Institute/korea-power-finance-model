@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kpfm"
+version = "0.1.0"
+description = "Korea power-finance model: cost, emissions and who pays when large new electricity loads connect"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "pypsa==1.4.0",
+    "linopy==0.10.1",
+    "highspy==1.15.1",
+    "pandas==3.1.0",
+    "numpy==2.5.4",
+    "xarray==2026.9.0",
+    "pyyaml==6.0.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1", "ruff==0.17.8"]
+fetch = ["openpyxl==3.1.5"]
+
+[project.scripts]
+kpfm = "kpfm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+kpfm = ["*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::UserWarning:linopy", "ignore::FutureWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"pipelines/fetch/*.py" = ["E501"]

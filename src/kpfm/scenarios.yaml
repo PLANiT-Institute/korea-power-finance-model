@@ -1,0 +1,171 @@
+# Scenario definitions. Defaults apply unless a run overrides them.
+#
+#   bundle        policy bundle from data/inputs/assumptions.yaml, or null for current rules without a climate policy
+#   new_load      false = without the new semiconductor and data-centre loads
+#   capped        true = yearly emissions caps (emissions.cap_mt) as a hard rule
+#   carbon_path   common carbon price for all plants. {from: RUN, scale: s} = shadow price of the caps in RUN
+#                 plus the current allowance price, rounded, times s. null = current allowance price
+#   grid_mode     expandable = paid grid expansion in tiers; fixed = access reform only (control runs)
+#   demand_case   D0-D3, see src/kpfm/demand.py
+#   days          representative days, 12k + 1
+#   changes       input values replaced for this run, by key
+#   wacc_shock    added to the cost of capital of new plants and grid investment
+#   dispatch_from use the power-system results of another run; only the ledger differs
+#   compare_to    run against which differences are reported
+#   group         label in the result tables
+
+defaults:
+  bundle: null
+  new_load: true
+  capped: false
+  carbon_path: null
+  grid_mode: expandable
+  demand_case: D0
+  days: 13
+  changes: {}
+  wacc_shock: 0.0
+  dispatch_from: null
+  compare_to: null
+  group: ""
+
+sets:
+  references:
+    about: "No climate policy: without (REF) and with (S1) the new loads."
+    group: current rules
+    runs:
+      REF: {new_load: false}
+      S1: {}
+
+  capped:
+    about: "Bundles under fixed yearly caps. K0_cap also sets the common carbon price."
+    group: emissions caps
+    capped: true
+    compare_to: K0_cap
+    runs:
+      K0_cap: {bundle: K0}
+      K1_cap: {bundle: K1}
+      K2_cap: {bundle: K2}
+      K3_cap: {bundle: K3}
+      K4_cap: {bundle: K4}
+      K5_cap: {bundle: K5}
+      K6_cap: {bundle: K6}
+
+  bundles:
+    about: "Main comparison: every bundle faces the same carbon price and no cap."
+    group: common carbon price
+    carbon_path: {from: K0_cap}
+    compare_to: K0
+    runs:
+      K0: {bundle: K0}
+      K1: {bundle: K1}
+      K2: {bundle: K2}
+      K3: {bundle: K3}
+      K4: {bundle: K4}
+      K5: {bundle: K5}
+      K6: {bundle: K6}
+      K7: {bundle: K7, dispatch_from: K6}  # differs from K6 in tariff rules only
+
+  demand_cases:
+    about: "Phasing, flexibility and siting of the new loads."
+    group: demand cases
+    carbon_path: {from: K0_cap}
+    runs:
+      S1_D1: {demand_case: D1, carbon_path: null}
+      K0_D1: {bundle: K0, demand_case: D1, compare_to: K0_D1}
+      K3_D1: {bundle: K3, demand_case: D1, compare_to: K0_D1}
+      S1_D2: {demand_case: D2, carbon_path: null}
+      K0_D2: {bundle: K0, demand_case: D2, compare_to: K0_D2}
+      K3_D2: {bundle: K3, demand_case: D2, compare_to: K0_D2}
+      S1_D3: {demand_case: D3, carbon_path: null}
+      K0_D3: {bundle: K0, demand_case: D3, compare_to: K0_D3}
+      K3_D3: {bundle: K3, demand_case: D3, compare_to: K0_D3}
+
+  grid_limit:
+    about: "Backbone expansion limit in 2035 raised from 0.5 to 1.5 times the hosting limit."
+    group: higher grid limit
+    carbon_path: {from: K0_cap}
+    changes: {grid.tiers.t2.max_share: {2027: 0.0, 2030: 0.0, 2035: 1.5}}
+    compare_to: K0_g4
+    runs:
+      K0_g4: {bundle: K0}
+      K3_g4: {bundle: K3}
+      K5_g4: {bundle: K5}
+
+  carbon_price_check:
+    about: "Common carbon price 1% lower and higher: is the result at a coal-to-gas switching point?"
+    group: carbon price +/-1%
+    compare_to: K0
+    runs:
+      K0_p99: {bundle: K0, carbon_path: {from: K0_cap, scale: 0.99}}
+      K0_p101: {bundle: K0, carbon_path: {from: K0_cap, scale: 1.01}}
+
+  public_rate:
+    about: "K5 with grid finance at KEPCO's 6.0% instead of 4.5%."
+    group: K5 grid at 6.0%
+    carbon_path: {from: K0_cap}
+    compare_to: K0
+    runs:
+      K5_pub6: {bundle: K5, changes: {grid.rate_public: 0.06}}
+
+  days25:
+    about: "25 representative days instead of 13."
+    group: 25 representative days
+    carbon_path: {from: K0_cap}
+    days: 25
+    compare_to: K0_d25
+    runs:
+      K0_d25: {bundle: K0}
+      K1_d25: {bundle: K1}
+      K2_d25: {bundle: K2}
+      K3_d25: {bundle: K3}
+      K4_d25: {bundle: K4}
+      K5_d25: {bundle: K5}
+      K6_d25: {bundle: K6}
+
+  rate_shock:
+    about: "Interest-rate and credit-spread shock of 1.7 points, with investment chosen again."
+    group: interest rate +1.7 points
+    carbon_path: {from: K0_cap}
+    wacc_shock: 0.017
+    compare_to: K0_shock_rs
+    runs:
+      K0_shock_rs: {bundle: K0}
+      K3_shock_rs: {bundle: K3}
+      K5_shock_rs: {bundle: K5}
+
+  load_and_cap:
+    about: "Two by two: with and without the new loads (M, N), with and without the caps, all under K0 rules. K0_cap is the fourth cell."
+    group: load x cap
+    runs:
+      N0_off: {bundle: K0, new_load: false}
+      N0_cap: {bundle: K0, new_load: false, capped: true}
+      M0_off: {bundle: K0}
+      N0: {bundle: K0, new_load: false, carbon_path: {from: K0_cap}}
+
+  carbon_from_K3:
+    about: "Common carbon price taken from K3 instead of K0."
+    group: carbon price from K3
+    carbon_path: {from: K3_cap}
+    compare_to: K0_cpK3
+    runs:
+      K0_cpK3: {bundle: K0}
+      K1_cpK3: {bundle: K1}
+      K2_cpK3: {bundle: K2}
+      K3_cpK3: {bundle: K3}
+      K4_cpK3: {bundle: K4}
+      K5_cpK3: {bundle: K5}
+      K6_cpK3: {bundle: K6}
+
+  fixed_grid:
+    about: "Control runs without paid grid expansion beyond access reform."
+    group: fixed grid
+    grid_mode: fixed
+    runs:
+      FX_K0_cap: {bundle: K0, capped: true, compare_to: FX_K0_cap}
+      FX_K3_cap: {bundle: K3, capped: true, compare_to: FX_K0_cap}
+      FX_K0: {bundle: K0, carbon_path: {from: FX_K0_cap}, compare_to: FX_K0}
+      FX_K3: {bundle: K3, carbon_path: {from: FX_K0_cap}, compare_to: FX_K0}
+      FX_K4: {bundle: K4, carbon_path: {from: FX_K0_cap}, compare_to: FX_K0}
+
+# Runs for which institution ledgers are calculated.
+ledgers: [K0, K1, K2, K3, K4, K5, K6, K7, K0_cap, K3_cap, K5_cap, K6_cap, K5_pub6]

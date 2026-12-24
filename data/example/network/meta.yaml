@@ -1,0 +1,6 @@
+name: synthetic example
+synthetic: true
+target_year: 2038
+licence: CC0-1.0
+nuclear_max_capacity_factor: 0.85
+coal_max_capacity_factor: 0.5

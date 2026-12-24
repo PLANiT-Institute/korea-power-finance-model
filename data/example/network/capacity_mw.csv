@@ -1,0 +1,7 @@
+carrier,Gangwon,Gyeonggi,Gyeongnam,Gyeongbuk,Gwangju,Daegu,Daejeon,Busan,Seoul,Sejong,Ulsan,Incheon,Jeonnam,Jeonbuk,Jeju,Chungnam,Chungbuk
+nuclear,0,0,0,15000,0,0,0,10000,0,0,0,0,5000,0,0,0,0
+coal,5000,0,5000,0,0,0,0,0,0,0,0,0,0,0,0,10000,0
+lng,0,20000,5000,0,0,0,0,0,0,0,5000,10000,5000,0,0,10000,0
+other_re,1000,1000,0,1000,0,0,0,0,0,0,0,0,1000,0,0,0,1000
+solar,5000,5000,10000,15000,0,0,0,0,0,0,0,0,20000,15000,5000,15000,5000
+wind,10000,0,0,10000,0,0,0,0,0,0,0,0,10000,5000,5000,0,0
