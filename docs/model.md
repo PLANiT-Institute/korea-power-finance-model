@@ -126,8 +126,8 @@ D^{\text{new}}_{p,t} = \sum_j s_{j,p}\, L_{j,y} \times
 \tag{9}
 ```
 
-A year is represented by $`12k+1`$ days: every month is split into $`k`$ blocks, each represented by the day closest to its mean demand, plus
-the day of the annual peak. The default is 13 days; the `days25` runs use 25. Solar and wind profiles are rescaled so that their mean over the
+A year is represented by 13 days: for every month the day closest to its mean demand, plus the day of the annual peak. The `days25` runs split
+every month in two and use 25 days. Solar and wind profiles are rescaled so that their mean over the
 chosen days matches the annual mean.
 
 ## 3. Cost of capital and policy bundles
