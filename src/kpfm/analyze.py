@@ -1,5 +1,6 @@
 """Result tables from stored runs. Nothing is solved here.
 
+runs.csv            solved results by run and year
 comparison.csv      one row per run: emissions, new capacity, costs, difference to the comparison run
 wacc_by_tech.csv    cost of capital, annualised cost and generation cost by bundle (inputs, not model results)
 carbon_path.csv     how the common carbon price is formed
@@ -95,6 +96,22 @@ def comparison_row(rid: str) -> dict:
         "status": " / ".join(r["status"] for r in res.values()),
     }
     return row
+
+
+def runs_table(ids: list[str]) -> pd.DataFrame:
+    rows = []
+    for rid in ids:
+        if scenarios.all_scenarios()[rid]["dispatch_from"]:
+            continue
+        for y, r in runner.read(rid)["years"].items():
+            row = {"run": rid, "year": y, "objective_krw": r["objective_krw"], "co2_mt": r["co2_mt"]}
+            row |= {f"{c}_twh": r["generation_twh"].get(c, 0.0) for c in annual.SOURCE_OF}
+            row |= {f"new_{t}_mw": annual.built_gw(r, t) * 1000 for t in TECHS}
+            row["running_cost_bn"] = r["running_cost_bn"]
+            row["investor_cost_bn"] = r["investment_cost_bn"]["investor"]
+            row["grid_cost_bn"] = r["grid"]["annual_cost_bn"]
+            rows.append(row)
+    return pd.DataFrame(rows)
 
 
 def comparison(ids: list[str]) -> pd.DataFrame:
@@ -225,7 +242,7 @@ def ledger_summary(table: pd.DataFrame) -> pd.DataFrame:
 def write(name: str, table: pd.DataFrame) -> Path:
     f = paths.output() / "tables" / name
     f.parent.mkdir(parents=True, exist_ok=True)
-    table.to_csv(f, index=False)
+    table.to_csv(f, index=False, float_format="%.9g")
     return f
 
 
@@ -238,6 +255,7 @@ def write_all() -> list[Path]:
     if len(synthetic) > 1:
         raise ValueError("the output folder mixes runs on synthetic and real network data; use separate KPFM_OUTPUT")
     out = [
+        write("runs.csv", runs_table(ids)),
         write("comparison.csv", comparison(ids)),
         write("wacc_by_tech.csv", wacc_by_tech()),
         write("grid.csv", grid_table(ids)),

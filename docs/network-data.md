@@ -16,8 +16,8 @@ The model reads one folder with eight files. `KPFM_NETWORK_DATA` points to it; t
 Province names must be those used in `data/inputs/assumptions.yaml` (Seoul, Gyeonggi, ..., Jeju). The model checks the folder
 when it loads it.
 
-## The reference data
+## Data behind the published results
 
-The tables in `reference/` were made with a 17-province aggregate of a synthetic nodal model of the Korean grid built on the
+The tables in `results/` were computed with a 17-province aggregate of a synthetic nodal model of the Korean grid built on the
 KPG193 test system. The aggregate comes from a third party and is not public, so it is not included. If you have access to it or
 to a similar data set, save it in the format above **outside** this repository or in `data/network/`, which git ignores.

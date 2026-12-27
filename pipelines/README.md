@@ -21,4 +21,4 @@ python pipelines/fetch/kepco_dart.py
 Files go to `data/raw/`, which git ignores. `data/raw/MANIFEST.csv` records source, date and checksum. The files stay under the terms of their
 publishers, so check these before sharing. Requests are made slowly on purpose; please keep it that way.
 
-The scripts were not run again after being moved here (see `docs/limitations.md`).
+The scripts were not run again after being moved here (see [limitations](../docs/limitations.md)).

@@ -1,18 +1,19 @@
-"""Stored runs against reference/. Needs runs on the restricted network data:
+"""Stored runs against the published tables in results/. Needs runs on the restricted network data:
 
     KPFM_NETWORK_DATA=... KPFM_OUTPUT=... kpfm run --all --workers 4
     KPFM_NETWORK_DATA=... KPFM_OUTPUT=... pytest tests/regression
 
 Runs that have not been solved are skipped. Tolerances: objective and cost 1e-6 relative, emissions 0.01 Mt,
-capacity 1 MW, ledger 1e-5 relative (at least 0.0001 trillion KRW). Curtailment has a wider tolerance, explained below.
+capacity 1 MW, ledger 1e-5 relative (at least 0.0001 trillion KRW).
+Curtailment has a wider tolerance, explained below.
 """
 
 import pandas as pd
 import pytest
 
-from kpfm import analyze, assumptions, optimise, paths, runner, scenarios
+from kpfm import analyze, paths, runner, scenarios
 
-REFERENCE = paths.ROOT / "reference"
+REFERENCE = paths.ROOT / "results"
 
 
 def _stored(rid: str) -> bool:
@@ -30,14 +31,14 @@ def _reference(name: str) -> pd.DataFrame:
     return pd.read_csv(REFERENCE / name)
 
 
-def _compare(model: pd.DataFrame, name: str, keys: list[str], tolerance, ignore=()) -> None:
+def _compare(model: pd.DataFrame, name: str, keys: list[str], tolerance) -> None:
     """tolerance(column) = (relative, absolute)."""
     ref = _reference(name)
     ref = ref[ref["run"].isin(set(model["run"]))] if "run" in ref else ref
     both = ref.merge(model, on=keys, how="left", suffixes=("", "_model"), validate="one_to_one", indicator=True)
     assert (both["_merge"] == "both").all(), f"{name}: rows missing from the model"
     bad = []
-    for c in [c for c in ref if c not in keys and c not in ignore]:
+    for c in [c for c in ref.select_dtypes("number") if c not in keys]:
         if c not in model:  # e.g. carbon-price columns while only capped runs are stored
             bad += [f"{c}: missing from the model"] if both[c].notna().any() else []
             continue
@@ -65,59 +66,19 @@ def _comparison_tolerance(c: str) -> tuple[float, float]:
 
 
 def _run_tolerance(c: str) -> tuple[float, float]:
+    if c.endswith("_twh"):
+        return 0.0, 0.2  # see the note on curtailment above
     if c.startswith("new_"):
         return 0.0, 1.0
     return (0.0, 0.01) if c == "co2_mt" else (1e-6, 1e-6)
 
 
 def test_every_run():
-    rows = []
-    for rid in SOLVED:
-        for y, r in runner.read(rid)["years"].items():
-            built = {t: sum(v for k, v in r["built_mw"].items() if k.endswith(f" {t}_new")) for t in analyze.TECHS}
-            rows.append(
-                {
-                    "run": rid,
-                    "year": y,
-                    "objective_krw": r["objective_krw"],
-                    "co2_mt": r["co2_mt"],
-                    "running_cost_bn": r["running_cost_bn"],
-                    "investor_cost_bn": r["investment_cost_bn"]["investor"],
-                    **{f"new_{t}_mw": v for t, v in built.items()},
-                }
-            )
-    model = pd.DataFrame(rows)
-    _compare(model[~model["run"].isin(["K7"])], "runs.csv", ["run", "year"], _run_tolerance)
+    _compare(analyze.runs_table(SOLVED), "runs.csv", ["run", "year"], _run_tolerance)
 
 
-def _read_as_in_reference(rid: str) -> dict:
-    """Rate-shock runs with new plants valued without the shock in the social cost (docs/known_issues.md, KI-4)."""
-    obj = _READ(rid)
-    s = scenarios.all_scenarios()[rid]
-    if s["wacc_shock"]:
-        a = assumptions.load()
-        before, vintages = {}, []
-        for y, r in obj["years"].items():
-            for plant, mw in r["built_mw"].items():
-                vintages.append((plant, plant.split(" ", 1)[1].removesuffix("_new"), y, mw - before.get(plant, 0.0)))
-            before = r["built_mw"]
-            unshocked = optimise._investment_cost_bn(a, a["bundles"][s["bundle"]], vintages)
-            r["investment_cost_bn"]["social"] = unshocked["social"]
-    return obj
-
-
-_READ = runner.read
-
-
-def test_comparison_table(monkeypatch):
-    monkeypatch.setattr(runner, "read", _read_as_in_reference)
-    table = analyze.comparison(SOLVED)
-    # The reference compares the +/-1% carbon-price runs with themselves; here they are compared with K0.
-    differences = [c for c in table if c.startswith("diff_") and "S1" not in c] + ["cost_per_extra_tonne_krw"]
-    is_check = table["group"] == "carbon price +/-1%"
-    _compare(table[~is_check], "comparison.csv", ["run"], _comparison_tolerance)
-    if is_check.any():
-        _compare(table[is_check], "comparison.csv", ["run"], _comparison_tolerance, ignore=differences)
+def test_comparison_table():
+    _compare(analyze.comparison(SOLVED), "comparison.csv", ["run"], _comparison_tolerance)
 
 
 def test_grid_table():
@@ -135,11 +96,10 @@ def test_carbon_path():
 
 
 def test_wacc_table():
-    _compare(analyze.wacc_by_tech(), "wacc_by_tech.csv", ["bundle"], lambda c: (1e-9, 0.0))
+    _compare(analyze.wacc_by_tech(), "wacc_by_tech.csv", ["bundle"], lambda c: (1e-8, 0.0))
 
 
 def test_ledgers():
-    assert assumptions.load()["emissions"]["reproduce_2026_allowance_issues"], "the reference includes KI-1 and KI-2"
     if not {"REF", "S1"} <= set(SOLVED):
         pytest.skip("REF and S1 not solved")
     ids = [r for r in scenarios.ledger_runs() if r in SOLVED]

@@ -16,7 +16,7 @@ import yaml
 
 from . import paths
 
-STATUSES = ("observed", "reported", "estimated", "assumed")
+STATUSES = ("observed", "reported", "estimated", "assumed", "design")
 
 
 @lru_cache(maxsize=4)

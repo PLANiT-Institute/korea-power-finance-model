@@ -5,18 +5,19 @@
 #   unit    unit of the value
 #   status  observed  = taken from an official or primary publication
 #           reported  = taken from press or secondary reports of a plan that is not final, original not checked
-#           estimated = calculated from published figures, with a method choice made by the authors
-#           assumed   = chosen by the authors; no direct source, or only an indirect one
+#           estimated = calculated from published figures, with a method choice
+#           assumed   = empirical value chosen by judgement; no direct source, or only an indirect one
+#           design    = scenario or model set-up choice, not a claim about the real world
 #   source  source ids (data/register/sources.csv), empty when there is none
 #   note    what the number is and why this value
-# The register (data/register/assumptions.csv) and docs/assumptions.md are generated from here:
-#   kpfm register build-docs
+# data/register/assumptions.csv and docs/assumptions.md are generated from here:
+#   python scripts/build_docs.py
 # Money is in constant 2025 KRW unless noted. "eok" = 100 million KRW.
 
 years:
-  snapshots: {value: [2027, 2030, 2035], unit: year, status: assumed, source: [], note: "Years solved directly. Years in between are linear interpolations."}
-  ledger_start: {value: 2026, unit: year, status: assumed, source: [], note: "First ledger year. 2026 uses 2027 levels, scaled where the item depends on the new load."}
-  ledger_end: {value: 2035, unit: year, status: assumed, source: [], note: "Last ledger year."}
+  snapshots: {value: [2027, 2030, 2035], unit: year, status: design, source: [], note: "Years solved directly. Years in between are linear interpolations."}
+  ledger_start: {value: 2026, unit: year, status: design, source: [], note: "First ledger year. 2026 uses 2027 levels, scaled where the item depends on the new load."}
+  ledger_end: {value: 2035, unit: year, status: design, source: [], note: "Last ledger year."}
 
 # ------------------------------------------------------------------ demand
 demand:
@@ -39,15 +40,15 @@ new_load:
     load_factor: {value: 0.80, unit: share, status: assumed, source: [BP11], note: "The 11th plan implies 0.55 for all data centres; 0.8 is assumed for large new AI sites."}
     start_year: {value: 2026, unit: year, status: assumed, source: [], note: "First phase of AI data-centre programmes. Project schedules were not available."}
     province_share: {value: {Gyeonggi: 0.30, Seoul: 0.10, Incheon: 0.05, Chungnam: 0.10, Gyeongbuk: 0.10, Jeonnam: 0.25, Jeonbuk: 0.10}, unit: share, status: assumed, source: [], note: "Capital area plus sites near renewables in Honam."}
-  ramp_end_year: {value: 2040, unit: year, status: assumed, source: [], note: "Year in which the announced load is reached; linear ramp from start_year."}
-  realisation: {value: {low: 0.50, mid: 0.75, high: 1.00}, unit: share, status: assumed, source: [], note: "Share of the announced load that is built. A scenario choice, not a probability. All reference runs use mid."}
-  flexible_share: {value: {none: 0.0, some: 0.10, high: 0.25}, unit: share, status: assumed, source: [], note: "Share of data-centre load that can move within a day."}
-  flexibility_hours: {value: 8.0, unit: h, status: assumed, source: [], note: "Hours of load that can be shifted, modelled as loss-free storage."}
-  phased_share: {value: 0.5, unit: share, status: assumed, source: [], note: "Demand cases D1 and D3: share of the announced load that is delayed."}
-  phased_delay_years: {value: 2, unit: year, status: assumed, source: [], note: "Demand cases D1 and D3: length of the delay."}
-  relocated_share: {value: 0.5, unit: share, status: assumed, source: [], note: "Demand case D3: share of capital-area data-centre load that moves."}
-  relocation_target: {value: {Jeonnam: 0.35, Jeonbuk: 0.15, Gyeongbuk: 0.20, Gangwon: 0.15, Chungnam: 0.15}, unit: share, status: assumed, source: [], note: "Demand case D3: where the moved load goes."}
-  relocation_origin: {value: [Seoul, Gyeonggi, Incheon], unit: province, status: assumed, source: [], note: "Demand case D3: provinces the load leaves."}
+  ramp_end_year: {value: 2040, unit: year, status: assumed, source: [], note: "Linear ramp from the first year."}
+  realisation: {value: {low: 0.50, mid: 0.75, high: 1.00}, unit: share, status: design, source: [], note: "A scenario choice, not a probability. All published runs use mid."}
+  flexible_share: {value: {none: 0.0, some: 0.10, high: 0.25}, unit: share, status: design, source: [], note: "Cases D0 and D1 use none, D2 and D3 high."}
+  flexibility_hours: {value: 8.0, unit: h, status: design, source: [], note: "Modelled as loss-free storage."}
+  phased_share: {value: 0.5, unit: share, status: design, source: [], note: "Applies to both segments."}
+  phased_delay_years: {value: 2, unit: year, status: design, source: [], note: "Applies to the delayed share only."}
+  relocated_share: {value: 0.5, unit: share, status: design, source: [], note: "National load is unchanged."}
+  relocation_target: {value: {Jeonnam: 0.35, Jeonbuk: 0.15, Gyeongbuk: 0.20, Gangwon: 0.15, Chungnam: 0.15}, unit: share, status: design, source: [], note: "Provinces with grid headroom."}
+  relocation_origin: {value: [Seoul, Gyeonggi, Incheon], unit: province, status: design, source: [], note: "Capital area."}
 
 # ------------------------------------------------------------------ existing and planned supply
 supply:
@@ -70,24 +71,24 @@ supply:
 
 # ------------------------------------------------------------------ technology and fuel
 fuel:
-  lng_usd_mmbtu: {value: 12.0, unit: USD/MMBtu, status: assumed, source: [], note: "LNG import price, constant."}
-  fx_krw_usd: {value: 1400.0, unit: KRW/USD, status: assumed, source: [], note: "Exchange rate, constant."}
-  coal_usd_t: {value: 110.0, unit: USD/t, status: assumed, source: [], note: "Steam coal price, constant."}
-  coal_mmbtu_per_t: {value: 23.8, unit: MMBtu/t, status: assumed, source: [], note: "Heat content of 6,000 kcal/kg coal."}
-  nuclear_krw_mwh: {value: 8000.0, unit: KRW/MWh, status: assumed, source: [], note: "Nuclear fuel cost."}
+  lng_usd_mmbtu: {value: 12.0, unit: USD/MMBtu, status: assumed, source: [], note: "Constant over all years."}
+  fx_krw_usd: {value: 1400.0, unit: KRW/USD, status: assumed, source: [], note: "Constant over all years."}
+  coal_usd_t: {value: 110.0, unit: USD/t, status: assumed, source: [], note: "Constant over all years."}
+  coal_mmbtu_per_t: {value: 23.8, unit: MMBtu/t, status: assumed, source: [], note: "6,000 kcal/kg."}
+  nuclear_krw_mwh: {value: 8000.0, unit: KRW/MWh, status: assumed, source: [], note: "Constant over all years."}
 
 tech:
   nuclear: {value: {vom: 3000}, unit: "vom KRW/MWh", status: assumed, source: [], note: "Existing and planned plants: only running costs enter."}
   coal: {value: {heat_rate: 9.0, vom: 4000, co2: 0.82}, unit: "heat rate MMBtu/MWh, vom KRW/MWh, co2 t/MWh", status: assumed, source: [], note: "Existing and planned plants."}
   lng: {value: {capex: 1300000, life: 30, fom: 0.025, heat_rate: 6.8, vom: 3500, co2: 0.37}, unit: "capex KRW/kW, life yr, fom share of capex per yr", status: assumed, source: [NREL_ATB], note: "Can be built."}
-  solar: {value: {capex: {2027: 1150000, 2030: 1000000, 2035: 850000}, life: 25, fom: 0.015}, unit: "capex KRW/kW, life yr, fom share of capex per yr", status: assumed, source: [NREL_ATB], note: "Can be built. Rounded cost levels adjusted by the authors for Korea."}
+  solar: {value: {capex: {2027: 1150000, 2030: 1000000, 2035: 850000}, life: 25, fom: 0.015}, unit: "capex KRW/kW, life yr, fom share of capex per yr", status: assumed, source: [NREL_ATB], note: "Can be built. Rounded and adjusted for Korea."}
   wind: {value: {capex: {2027: 3200000, 2030: 3000000, 2035: 2800000}, life: 25, fom: 0.025}, unit: "capex KRW/kW, life yr, fom share of capex per yr", status: assumed, source: [NREL_ATB], note: "Onshore wind. Can be built."}
   offshore: {value: {capex: {2027: 6000000, 2030: 5300000, 2035: 4600000}, life: 25, fom: 0.030}, unit: "capex KRW/kW, life yr, fom share of capex per yr", status: assumed, source: [NREL_ATB], note: "Offshore wind. Can be built."}
   other_re: {value: {vom: 20000}, unit: "vom KRW/MWh", status: assumed, source: [], note: "Hydro, bioenergy and other renewables."}
   new_energy: {value: {vom: 120000, co2: 0.0}, unit: "vom KRW/MWh, co2 t/MWh", status: assumed, source: [], note: "Fuel cells and similar. Their emissions are set to zero in the model."}
   pumped_hydro: {value: {max_hours: 6, efficiency: 0.75}, unit: "h, round-trip share", status: assumed, source: [], note: "Existing and planned plants."}
   battery: {value: {capex_power: {2027: 350000, 2030: 300000, 2035: 250000}, capex_energy_kwh: {2027: 350000, 2030: 280000, 2035: 220000}, max_hours: 4, life: 15, fom: 0.02, efficiency: 0.88}, unit: "capex KRW/kW and KRW/kWh", status: assumed, source: [NREL_ATB], note: "Four-hour battery. Can be built."}
-unserved_energy_krw_mwh: {value: 10000000, unit: KRW/MWh, status: assumed, source: [], note: "Penalty for unserved demand."}
+unserved_energy_krw_mwh: {value: 10000000, unit: KRW/MWh, status: design, source: [], note: "Set high enough to prevent planned shortages."}
 
 # ------------------------------------------------------------------ grid
 grid:
@@ -142,7 +143,7 @@ financing:
   guarantee_wacc_cut: {value: 0.007, unit: rate points, status: assumed, source: [], note: "Effect of a partial credit guarantee. Among the weakest-founded inputs."}
   policy_loan_wacc_cut: {value: 0.004, unit: rate points, status: assumed, source: [], note: "Effect of concessional policy loans."}
   foreign_capital_wacc_cut: {value: 0.005, unit: rate points, status: assumed, source: [], note: "Effect of foreign private capital when a long-term contract exists (K6, K7)."}
-  interest_subsidy_pp: {value: 0.020, unit: rate points, status: assumed, source: [], note: "Interest support on project debt."}
+  interest_subsidy_pp: {value: 0.020, unit: rate points, status: design, source: [], note: "Interest support on project debt."}
   debt_share: {value: 0.70, unit: share, status: assumed, source: [], note: "Debt share in project finance."}
   loan_rate_current: {value: 0.060, unit: rate, status: assumed, source: [], note: "Project loan rate under current rules."}
   loan_tenor: {value: 15, unit: year, status: assumed, source: [], note: "Loan tenor."}
@@ -150,22 +151,21 @@ financing:
   cfd_loan_rate_cut: {value: 0.010, unit: rate points, status: assumed, source: [], note: "Lower loan spread with contracted revenue."}
   policy_loan_rate_cut: {value: 0.010, unit: rate points, status: assumed, source: [], note: "Rate cut on policy loans."}
   guarantee_rate_cut: {value: 0.010, unit: rate points, status: assumed, source: [], note: "Rate cut with a partial guarantee."}
-  guarantee_share: {value: 0.50, unit: share, status: assumed, source: [], note: "Share of debt covered by the guarantee."}
+  guarantee_share: {value: 0.50, unit: share, status: design, source: [], note: "Share of debt covered by the guarantee."}
   guarantee_expected_loss: {value: 0.02, unit: share, status: assumed, source: [], note: "Expected loss on guaranteed debt over its life."}
-  max_grant_share: {value: 0.6, unit: share of capex, status: assumed, source: [], note: "Upper limit of the investment grant."}
+  max_grant_share: {value: 0.6, unit: share of capex, status: design, source: [], note: "Upper limit of the investment grant."}
   grant_annuity_years: {value: 25, unit: year, status: assumed, source: [], note: "Period over which a grant lowers the generator's required revenue."}
   capture_factor: {value: {solar: 0.90, wind: 1.00, offshore: 1.00}, unit: ratio, status: assumed, source: [], note: "Price received / average renewable purchase price."}
 
 # ------------------------------------------------------------------ emissions
 emissions:
-  cap_mt: {value: {2027: 172.0, 2030: 145.9, 2035: 78.0}, unit: Mt CO2, status: estimated, source: [NDC_2035, BP11], note: "Limit on coal and LNG generation in the capped runs. 2035: the authors' translation of the official power-sector range of about 70-88 Mt to the model's coal and LNG scope. Within that scope it is on the lenient side, and it is not a central government target. 2030: the official figure for the whole power sector, which is wider than the model scope. 2027: linear from 210 Mt in 2023 and stricter than the official annual path."}
-  cap_excess_penalty_krw_t: {value: 1000000, unit: KRW/t, status: assumed, source: [], note: "Penalty when a cap cannot be met. Not reached in any reference run."}
+  cap_mt: {value: {2027: 172.0, 2030: 145.9, 2035: 78.0}, unit: Mt CO2, status: estimated, source: [NDC_2035, BP11], note: "Limit on coal and LNG generation in the capped runs. 2035: a translation of the official power-sector range of about 70-88 Mt to the model's coal and LNG scope. Within that scope it is on the lenient side, and it is not a central government target. 2030: the official figure for the whole power sector, which is wider than the model scope. 2027: linear from 210 Mt in 2023 and stricter than the official annual path."}
+  cap_excess_penalty_krw_t: {value: 1000000, unit: KRW/t, status: design, source: [], note: "Penalty when a cap cannot be met. Not reached in any published run."}
   price_current_krw_t: {value: 10000, unit: KRW/t, status: assumed, source: [KRX_ETS], note: "Emissions allowance price under current rules. Close to 2024-25 market prices; the market price was 29,200 KRW/t in November 2026, so the value is low."}
-  price_reform_krw_t: {value: {2027: 30000, 2030: 50000, 2035: 80000}, unit: KRW/t, status: assumed, source: [], note: "Price floor under allowance-market reform (K6, K7)."}
+  price_reform_krw_t: {value: {2027: 30000, 2030: 50000, 2035: 80000}, unit: KRW/t, status: design, source: [], note: "Price floor under allowance-market reform (K6, K7)."}
   auction_share_2026: {value: 0.15, unit: share, status: observed, source: [KETS_PLAN4], note: "Power-sector auctioning in 2026."}
   auction_share_2030: {value: 0.50, unit: share, status: observed, source: [KETS_PLAN4], note: "Power-sector auctioning in 2030. Linear between 2026 and 2030; staying at 50% after 2030 is an assumption."}
-  auction_share_reform: {value: {2027: 0.3, 2030: 0.5, 2035: 0.7}, unit: share, status: assumed, source: [], note: "Auctioning under allowance-market reform (K6, K7). The higher of this and the legislated path applies."}
-  reproduce_2026_allowance_issues: {value: true, unit: switch, status: assumed, source: [], note: "Keeps two small errors in 2026 allowance revenue so that the reference results can be reproduced. false = corrected. See docs/known_issues.md, KI-1 and KI-2."}
+  auction_share_reform: {value: {2027: 0.3, 2030: 0.5, 2035: 0.7}, unit: share, status: design, source: [], note: "Auctioning under allowance-market reform (K6, K7). The higher of this and the legislated path applies."}
 
 # ------------------------------------------------------------------ policy bundles
 bundles:
@@ -179,7 +179,7 @@ bundles:
     K6: {contract: true, grant: false, interest_subsidy: false, guarantee: false, policy_loan: false, public_grid: false, ets_reform: true, foreign_capital: true, cost_reflective_tariff: false}
     K7: {contract: true, grant: false, interest_subsidy: false, guarantee: false, policy_loan: false, public_grid: false, ets_reform: true, foreign_capital: true, cost_reflective_tariff: true}
   unit: switches
-  status: assumed
+  status: design
   source: []
   note: "Which instruments each bundle switches on. See docs/scenarios.md."
 
@@ -236,7 +236,7 @@ kepco:
   bond_limit_multiple: {value: {2026: 5, 2027: 5, 2028: 2}, unit: multiple of capital and reserves, status: observed, source: [KEPCO_ACT, NABO_2026], note: "The temporary multiple of 5 ends after 2027 and the limit returns to 2."}
   min_cash_eok: {value: 3000, unit: 100 million KRW, status: assumed, source: [DART_KEPCO], note: "Close to year-end cash in 2024 and 2025."}
   bond_rate: {value: 0.040, unit: rate, status: estimated, source: [KOFIA], note: "Three-year KEPCO bond yield, 2026 average 3.96%."}
-  bond_spread: {value: 0.0, unit: rate points, status: assumed, source: [], note: "Extra spread; can be raised for sensitivity runs."}
+  bond_spread: {value: 0.0, unit: rate points, status: design, source: [], note: "Extra spread; can be raised for sensitivity runs."}
   bond_maturity_years: {value: 4.0, unit: year, status: assumed, source: [NABO_2026], note: "Redemptions were about 26% of the balance in 2024 and 2025."}
   noncash_2025_eok: {value: 55178, unit: 100 million KRW, status: estimated, source: [DART_KEPCO], note: "Depreciation and other non-cash items that reproduce reported 2025 operating cash flow."}
   dividends_received_eok: {value: 9769, unit: 100 million KRW, status: estimated, source: [DART_KEPCO], note: "2015-2025 average, held constant."}
@@ -247,14 +247,14 @@ kepco:
   target_2027_eok: {value: {capital_and_reserves: 316475, bonds: 760489}, unit: 100 million KRW, status: estimated, source: [MOEF_PLAN, NABO_2026], note: "Calibration targets. Equity = planned debt / planned debt ratio, used as a proxy for capital and reserves."}
 
 tariff:
-  pass_through: {value: {low: 0.3, mid: 0.6, high: 1.0}, unit: share, status: assumed, source: [], note: "Share of KEPCO's cash shortfall passed into next year's tariff. Reference runs use mid."}
-  pass_through_cost_reflective: {value: 1.0, unit: share, status: assumed, source: [], note: "Pass-through under cost-reflective tariffs (K7)."}
+  pass_through: {value: {low: 0.3, mid: 0.6, high: 1.0}, unit: share, status: assumed, source: [], note: "Share of KEPCO's cash shortfall passed into next year's tariff. Published runs use mid."}
+  pass_through_cost_reflective: {value: 1.0, unit: share, status: design, source: [], note: "Pass-through under cost-reflective tariffs (K7)."}
   annual_change_limit_krw_kwh: {value: 20.0, unit: KRW/kWh, status: assumed, source: [], note: "Largest tariff change in one year, up or down. This is a modelling assumption and not an official rule. The actual rule keeps the fuel-cost adjustment rate within a band of +/-5 KRW/kWh; base tariffs change by separate decision."}
   cpi_weight: {value: 0.0155, unit: share, status: assumed, source: [], note: "Weight of electricity in consumer prices."}
   cpi_multiplier: {value: 1.6, unit: ratio, status: assumed, source: [], note: "Direct plus indirect price effect."}
   cpi_threshold: {value: 0.003, unit: share, status: assumed, source: [], note: "When the tariff adds more than this to consumer prices, pass-through falls the year after."}
   cpi_damping: {value: 0.5, unit: ratio, status: assumed, source: [], note: "Factor on pass-through in that year."}
-  rebate_rate: {value: 0.5, unit: share, status: assumed, source: [], note: "Share of the tariff rise since 2025 that government refunds to energy-intensive industry (K7)."}
+  rebate_rate: {value: 0.5, unit: share, status: design, source: [], note: "Share of the tariff rise since 2025 that government refunds to energy-intensive industry (K7)."}
   rebate_sales_share: {value: 0.30, unit: share, status: assumed, source: [], note: "Energy-intensive, trade-exposed industry in total sales."}
 
 policy_bank:
@@ -265,5 +265,5 @@ policy_bank:
   other_profit_eok: {value: 15000, unit: 100 million KRW, status: assumed, source: [], note: "Yearly profit excluding the KEPCO stake."}
 
 discounting:
-  base_year: {value: 2026, unit: year, status: assumed, source: [], note: "Base year of present values."}
-  rates: {value: [0.02, 0.045, 0.055], unit: real rate, status: assumed, source: [KDI_PFS], note: "4.5% is the social discount rate in Korean preliminary feasibility guidelines; 2.0% and 5.5% are sensitivities chosen by the authors."}
+  base_year: {value: 2026, unit: year, status: design, source: [], note: "Base year of present values."}
+  rates: {value: [0.02, 0.045, 0.055], unit: real rate, status: design, source: [KDI_PFS], note: "4.5% is the social discount rate in Korean preliminary feasibility guidelines; 2.0% and 5.5% are sensitivities."}

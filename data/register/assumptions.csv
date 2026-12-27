@@ -1,7 +1,7 @@
 key,value,unit,status,sources,varied_in,note
-years.snapshots,"[2027, 2030, 2035]",year,assumed,,,Years solved directly. Years in between are linear interpolations.
-years.ledger_start,2026,year,assumed,,,"First ledger year. 2026 uses 2027 levels, scaled where the item depends on the new load."
-years.ledger_end,2035,year,assumed,,,Last ledger year.
+years.snapshots,"[2027, 2030, 2035]",year,design,,,Years solved directly. Years in between are linear interpolations.
+years.ledger_start,2026,year,design,,,"First ledger year. 2026 uses 2027 levels, scaled where the item depends on the new load."
+years.ledger_end,2035,year,design,,,Last ledger year.
 demand.base_generation_twh,"{""2025"": 603.0, ""2030"": 642.6, ""2035"": 681.3, ""2040"": 707.0}",TWh,estimated,BP11 BP12_DRAFT,,"Generation needed for baseline demand, without the large new loads. 2040 = reported 657.6 TWh consumption in the draft 12th plan x 1.075 (2038 generation/consumption ratio of the 11th plan). 2030 and 2035 follow the 11th plan path because the draft gives no value."
 demand.reference_generation_2023_gwh,588000.0,GWh,observed,BP11,,"National generation in 2023, used for the ratio of KEPCO purchases to generation."
 new_load.semiconductor.gw_2040,21.0,GW,reported,BP12_DRAFT PRESS_CLUSTERS,,"Announced semiconductor cluster load in 2040 (about 15 GW Yongin, about 6 GW Honam)."
@@ -12,15 +12,15 @@ new_load.datacentre.gw_2040,8.0,GW,reported,BP12_DRAFT,,"Data-centre load in 204
 new_load.datacentre.load_factor,0.8,share,assumed,BP11,,The 11th plan implies 0.55 for all data centres; 0.8 is assumed for large new AI sites.
 new_load.datacentre.start_year,2026,year,assumed,,,First phase of AI data-centre programmes. Project schedules were not available.
 new_load.datacentre.province_share,"{""Gyeonggi"": 0.3, ""Seoul"": 0.1, ""Incheon"": 0.05, ""Chungnam"": 0.1, ""Gyeongbuk"": 0.1, ""Jeonnam"": 0.25, ""Jeonbuk"": 0.1}",share,assumed,,,Capital area plus sites near renewables in Honam.
-new_load.ramp_end_year,2040,year,assumed,,,Year in which the announced load is reached; linear ramp from start_year.
-new_load.realisation,"{""low"": 0.5, ""mid"": 0.75, ""high"": 1.0}",share,assumed,,,"Share of the announced load that is built. A scenario choice, not a probability. All reference runs use mid."
-new_load.flexible_share,"{""none"": 0.0, ""some"": 0.1, ""high"": 0.25}",share,assumed,,,Share of data-centre load that can move within a day.
-new_load.flexibility_hours,8.0,h,assumed,,,"Hours of load that can be shifted, modelled as loss-free storage."
-new_load.phased_share,0.5,share,assumed,,,Demand cases D1 and D3: share of the announced load that is delayed.
-new_load.phased_delay_years,2,year,assumed,,,Demand cases D1 and D3: length of the delay.
-new_load.relocated_share,0.5,share,assumed,,,Demand case D3: share of capital-area data-centre load that moves.
-new_load.relocation_target,"{""Jeonnam"": 0.35, ""Jeonbuk"": 0.15, ""Gyeongbuk"": 0.2, ""Gangwon"": 0.15, ""Chungnam"": 0.15}",share,assumed,,,Demand case D3: where the moved load goes.
-new_load.relocation_origin,"[""Seoul"", ""Gyeonggi"", ""Incheon""]",province,assumed,,,Demand case D3: provinces the load leaves.
+new_load.ramp_end_year,2040,year,assumed,,,Linear ramp from the first year.
+new_load.realisation,"{""low"": 0.5, ""mid"": 0.75, ""high"": 1.0}",share,design,,,"A scenario choice, not a probability. All published runs use mid."
+new_load.flexible_share,"{""none"": 0.0, ""some"": 0.1, ""high"": 0.25}",share,design,,,"Cases D0 and D1 use none, D2 and D3 high."
+new_load.flexibility_hours,8.0,h,design,,,Modelled as loss-free storage.
+new_load.phased_share,0.5,share,design,,,Applies to both segments.
+new_load.phased_delay_years,2,year,design,,,Applies to the delayed share only.
+new_load.relocated_share,0.5,share,design,,,National load is unchanged.
+new_load.relocation_target,"{""Jeonnam"": 0.35, ""Jeonbuk"": 0.15, ""Gyeongbuk"": 0.2, ""Gangwon"": 0.15, ""Chungnam"": 0.15}",share,design,,,Provinces with grid headroom.
+new_load.relocation_origin,"[""Seoul"", ""Gyeonggi"", ""Incheon""]",province,design,,,Capital area.
 supply.plan_capacity_gw,"{""2025"": {""nuclear"": 26.0, ""coal"": 37.0, ""lng"": 47.6, ""solar"": 31.0, ""wind"": 3.0, ""other_re"": 3.0, ""new_energy"": 1.8, ""pumped_hydro"": 4.8}, ""2030"": {""nuclear"": 28.9, ""coal"": 31.7, ""lng"": 58.8, ""solar"": 87.0, ""wind"": 10.0, ""other_re"": 3.0, ""new_energy"": 2.9, ""pumped_hydro"": 5.2}, ""2035"": {""nuclear"": 31.7, ""coal"": 25.8, ""lng"": 65.3, ""solar"": 125.0, ""wind"": 34.0, ""other_re"": 4.0, ""new_energy"": 3.6, ""pumped_hydro"": 8.5}, ""2040"": {""nuclear"": 35.2, ""coal"": 15.0, ""lng"": 69.2, ""solar"": 155.0, ""wind"": 61.0, ""other_re"": 4.0, ""new_energy"": 4.0, ""pumped_hydro"": 10.4}}",GW,reported,BP12_DRAFT BP11,,"Planned fleet. Renewables follow press reports of the draft 12th plan. Coal, LNG, pumped hydro and new energy were not published, so the 11th plan path is used. The 2035 solar/wind split lies between the 2030 and 2040 values and is an assumption."
 supply.vre_capacity_2038_gw,"{""solar"": 77.2, ""wind"": 40.7}",GW,observed,BP11,,11th plan 2038 capacity. Scales the within-province congestion factors with deployment.
 supply.coal_province_share_2025,"{""Chungnam"": 0.49, ""Gyeongnam"": 0.21, ""Gangwon"": 0.14, ""Incheon"": 0.13, ""Gyeongbuk"": 0.02, ""Jeonnam"": 0.01}",share,assumed,,,Approximate location of coal plants in 2025. Moves linearly to the network-data distribution in 2038.
@@ -28,22 +28,22 @@ supply.availability,"{""coal"": 0.85, ""lng"": 0.92, ""other_re"": 0.5, ""new_en
 supply.new_energy_min_output,0.7,share,estimated,BP11,,Fuel cells run under renewable obligations: 18.7 TWh from 2.9 GW in 2030 is about 0.74.
 supply.capacity_factor,"{""solar"": 0.135, ""wind"": 0.24, ""offshore"": 0.33}",share,assumed,BP11,,Annual capacity factors of new plants. Solar and onshore wind are back-calculated from 11th plan generation; offshore wind is an assumption.
 supply.max_wind_output,0.95,share,assumed,,,Upper limit on hourly wind output after scaling the profile to the target capacity factor.
-fuel.lng_usd_mmbtu,12.0,USD/MMBtu,assumed,,,"LNG import price, constant."
-fuel.fx_krw_usd,1400.0,KRW/USD,assumed,,,"Exchange rate, constant."
-fuel.coal_usd_t,110.0,USD/t,assumed,,,"Steam coal price, constant."
-fuel.coal_mmbtu_per_t,23.8,MMBtu/t,assumed,,,"Heat content of 6,000 kcal/kg coal."
-fuel.nuclear_krw_mwh,8000.0,KRW/MWh,assumed,,,Nuclear fuel cost.
+fuel.lng_usd_mmbtu,12.0,USD/MMBtu,assumed,,,Constant over all years.
+fuel.fx_krw_usd,1400.0,KRW/USD,assumed,,,Constant over all years.
+fuel.coal_usd_t,110.0,USD/t,assumed,,,Constant over all years.
+fuel.coal_mmbtu_per_t,23.8,MMBtu/t,assumed,,,"6,000 kcal/kg."
+fuel.nuclear_krw_mwh,8000.0,KRW/MWh,assumed,,,Constant over all years.
 tech.nuclear,"{""vom"": 3000}",vom KRW/MWh,assumed,,,Existing and planned plants: only running costs enter.
 tech.coal,"{""heat_rate"": 9.0, ""vom"": 4000, ""co2"": 0.82}","heat rate MMBtu/MWh, vom KRW/MWh, co2 t/MWh",assumed,,,Existing and planned plants.
 tech.lng,"{""capex"": 1300000, ""life"": 30, ""fom"": 0.025, ""heat_rate"": 6.8, ""vom"": 3500, ""co2"": 0.37}","capex KRW/kW, life yr, fom share of capex per yr",assumed,NREL_ATB,,Can be built.
-tech.solar,"{""capex"": {""2027"": 1150000, ""2030"": 1000000, ""2035"": 850000}, ""life"": 25, ""fom"": 0.015}","capex KRW/kW, life yr, fom share of capex per yr",assumed,NREL_ATB,,Can be built. Rounded cost levels adjusted by the authors for Korea.
+tech.solar,"{""capex"": {""2027"": 1150000, ""2030"": 1000000, ""2035"": 850000}, ""life"": 25, ""fom"": 0.015}","capex KRW/kW, life yr, fom share of capex per yr",assumed,NREL_ATB,,Can be built. Rounded and adjusted for Korea.
 tech.wind,"{""capex"": {""2027"": 3200000, ""2030"": 3000000, ""2035"": 2800000}, ""life"": 25, ""fom"": 0.025}","capex KRW/kW, life yr, fom share of capex per yr",assumed,NREL_ATB,,Onshore wind. Can be built.
 tech.offshore,"{""capex"": {""2027"": 6000000, ""2030"": 5300000, ""2035"": 4600000}, ""life"": 25, ""fom"": 0.03}","capex KRW/kW, life yr, fom share of capex per yr",assumed,NREL_ATB,,Offshore wind. Can be built.
 tech.other_re,"{""vom"": 20000}",vom KRW/MWh,assumed,,,"Hydro, bioenergy and other renewables."
 tech.new_energy,"{""vom"": 120000, ""co2"": 0.0}","vom KRW/MWh, co2 t/MWh",assumed,,,Fuel cells and similar. Their emissions are set to zero in the model.
 tech.pumped_hydro,"{""max_hours"": 6, ""efficiency"": 0.75}","h, round-trip share",assumed,,,Existing and planned plants.
 tech.battery,"{""capex_power"": {""2027"": 350000, ""2030"": 300000, ""2035"": 250000}, ""capex_energy_kwh"": {""2027"": 350000, ""2030"": 280000, ""2035"": 220000}, ""max_hours"": 4, ""life"": 15, ""fom"": 0.02, ""efficiency"": 0.88}",capex KRW/kW and KRW/kWh,assumed,NREL_ATB,,Four-hour battery. Can be built.
-unserved_energy_krw_mwh,10000000,KRW/MWh,assumed,,,Penalty for unserved demand.
+unserved_energy_krw_mwh,10000000,KRW/MWh,design,,,Set high enough to prevent planned shortages.
 grid.link_capacity_scale,0.5,share,assumed,,,"Share of the summed thermal capacity between provinces that can be used, to allow for parallel flows and N-1 security."
 grid.build_path,"{""share_2023"": 0.7, ""start_year"": 2023, ""end_year"": 2038}",share,assumed,,,Inter-province capacity rises linearly from 70% (2023) to 100% (2038) of the network data.
 grid.asset_life,40,year,assumed,,,Life of grid assets.
@@ -72,7 +72,7 @@ financing.cfd_risk_transfer_share,0.0,share,assumed,,,Share of the lower risk un
 financing.guarantee_wacc_cut,0.007,rate points,assumed,,,Effect of a partial credit guarantee. Among the weakest-founded inputs.
 financing.policy_loan_wacc_cut,0.004,rate points,assumed,,,Effect of concessional policy loans.
 financing.foreign_capital_wacc_cut,0.005,rate points,assumed,,,"Effect of foreign private capital when a long-term contract exists (K6, K7)."
-financing.interest_subsidy_pp,0.02,rate points,assumed,,,Interest support on project debt.
+financing.interest_subsidy_pp,0.02,rate points,design,,,Interest support on project debt.
 financing.debt_share,0.7,share,assumed,,,Debt share in project finance.
 financing.loan_rate_current,0.06,rate,assumed,,,Project loan rate under current rules.
 financing.loan_tenor,15,year,assumed,,,Loan tenor.
@@ -80,20 +80,19 @@ financing.dscr_target,1.25,ratio,assumed,,,Debt-service coverage lenders require
 financing.cfd_loan_rate_cut,0.01,rate points,assumed,,,Lower loan spread with contracted revenue.
 financing.policy_loan_rate_cut,0.01,rate points,assumed,,,Rate cut on policy loans.
 financing.guarantee_rate_cut,0.01,rate points,assumed,,,Rate cut with a partial guarantee.
-financing.guarantee_share,0.5,share,assumed,,,Share of debt covered by the guarantee.
+financing.guarantee_share,0.5,share,design,,,Share of debt covered by the guarantee.
 financing.guarantee_expected_loss,0.02,share,assumed,,,Expected loss on guaranteed debt over its life.
-financing.max_grant_share,0.6,share of capex,assumed,,,Upper limit of the investment grant.
+financing.max_grant_share,0.6,share of capex,design,,,Upper limit of the investment grant.
 financing.grant_annuity_years,25,year,assumed,,,Period over which a grant lowers the generator's required revenue.
 financing.capture_factor,"{""solar"": 0.9, ""wind"": 1.0, ""offshore"": 1.0}",ratio,assumed,,,Price received / average renewable purchase price.
-emissions.cap_mt,"{""2027"": 172.0, ""2030"": 145.9, ""2035"": 78.0}",Mt CO2,estimated,NDC_2035 BP11,,"Limit on coal and LNG generation in the capped runs. 2035: the authors' translation of the official power-sector range of about 70-88 Mt to the model's coal and LNG scope. Within that scope it is on the lenient side, and it is not a central government target. 2030: the official figure for the whole power sector, which is wider than the model scope. 2027: linear from 210 Mt in 2023 and stricter than the official annual path."
-emissions.cap_excess_penalty_krw_t,1000000,KRW/t,assumed,,,Penalty when a cap cannot be met. Not reached in any reference run.
+emissions.cap_mt,"{""2027"": 172.0, ""2030"": 145.9, ""2035"": 78.0}",Mt CO2,estimated,NDC_2035 BP11,,"Limit on coal and LNG generation in the capped runs. 2035: a translation of the official power-sector range of about 70-88 Mt to the model's coal and LNG scope. Within that scope it is on the lenient side, and it is not a central government target. 2030: the official figure for the whole power sector, which is wider than the model scope. 2027: linear from 210 Mt in 2023 and stricter than the official annual path."
+emissions.cap_excess_penalty_krw_t,1000000,KRW/t,design,,,Penalty when a cap cannot be met. Not reached in any published run.
 emissions.price_current_krw_t,10000,KRW/t,assumed,KRX_ETS,,"Emissions allowance price under current rules. Close to 2024-25 market prices; the market price was 29,200 KRW/t in November 2026, so the value is low."
-emissions.price_reform_krw_t,"{""2027"": 30000, ""2030"": 50000, ""2035"": 80000}",KRW/t,assumed,,,"Price floor under allowance-market reform (K6, K7)."
+emissions.price_reform_krw_t,"{""2027"": 30000, ""2030"": 50000, ""2035"": 80000}",KRW/t,design,,,"Price floor under allowance-market reform (K6, K7)."
 emissions.auction_share_2026,0.15,share,observed,KETS_PLAN4,,Power-sector auctioning in 2026.
 emissions.auction_share_2030,0.5,share,observed,KETS_PLAN4,,Power-sector auctioning in 2030. Linear between 2026 and 2030; staying at 50% after 2030 is an assumption.
-emissions.auction_share_reform,"{""2027"": 0.3, ""2030"": 0.5, ""2035"": 0.7}",share,assumed,,,"Auctioning under allowance-market reform (K6, K7). The higher of this and the legislated path applies."
-emissions.reproduce_2026_allowance_issues,True,switch,assumed,,,"Keeps two small errors in 2026 allowance revenue so that the reference results can be reproduced. false = corrected. See docs/known_issues.md, KI-1 and KI-2."
-bundles,"{""K0"": {""contract"": false, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K1"": {""contract"": false, ""grant"": true, ""interest_subsidy"": true, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K2"": {""contract"": false, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": true, ""policy_loan"": true, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K3"": {""contract"": true, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K4"": {""contract"": true, ""grant"": true, ""interest_subsidy"": true, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K5"": {""contract"": true, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": true, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K6"": {""contract"": true, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": true, ""foreign_capital"": true, ""cost_reflective_tariff"": false}, ""K7"": {""contract"": true, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": true, ""foreign_capital"": true, ""cost_reflective_tariff"": true}}",switches,assumed,,,Which instruments each bundle switches on. See docs/scenarios.md.
+emissions.auction_share_reform,"{""2027"": 0.3, ""2030"": 0.5, ""2035"": 0.7}",share,design,,,"Auctioning under allowance-market reform (K6, K7). The higher of this and the legislated path applies."
+bundles,"{""K0"": {""contract"": false, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K1"": {""contract"": false, ""grant"": true, ""interest_subsidy"": true, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K2"": {""contract"": false, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": true, ""policy_loan"": true, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K3"": {""contract"": true, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K4"": {""contract"": true, ""grant"": true, ""interest_subsidy"": true, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K5"": {""contract"": true, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": true, ""ets_reform"": false, ""foreign_capital"": false, ""cost_reflective_tariff"": false}, ""K6"": {""contract"": true, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": true, ""foreign_capital"": true, ""cost_reflective_tariff"": false}, ""K7"": {""contract"": true, ""grant"": false, ""interest_subsidy"": false, ""guarantee"": false, ""policy_loan"": false, ""public_grid"": false, ""ets_reform"": true, ""foreign_capital"": true, ""cost_reflective_tariff"": true}}",switches,design,,,Which instruments each bundle switches on. See docs/scenarios.md.
 settlement.history_years,"[2021, 2022, 2023, 2024, 2025]",year,observed,NABO_2026,,Years of the series below.
 settlement.volume_gwh,"{""nuclear"": [150179, 167346, 171477, 179061, 174938], ""coal"": [188598, 185723, 178673, 161085, 164130], ""lng"": [166004, 161356, 155572, 164780, 159997], ""oil"": [2113, 1337, 673, 117, 159], ""pumped_hydro"": [3671, 3702, 3774, 4660, 4399], ""renewable"": [41059, 50254, 53339, 59696, 65353], ""other"": [2901, 2079, 2598, 2912, 3604]}",GWh,observed,NABO_2026,,KEPCO power purchases by source.
 settlement.cost_eok,"{""nuclear"": [84519, 87993, 94469, 118847, 138360], ""coal"": [184498, 291090, 249945, 231234, 226217], ""lng"": [202364, 387098, 334505, 290141, 253434], ""oil"": [4586, 4062, 2405, 529, 612], ""pumped_hydro"": [5150, 10285, 9099, 9751, 8706], ""renewable"": [42585, 100865, 89556, 81351, 79777], ""other"": [2738, 4152, 4278, 3815, 4088]}",100 million KRW,observed,NABO_2026,,Cost of KEPCO power purchases by source.
@@ -118,7 +117,7 @@ kepco.reserves_eok,"[426830, 177123, 143136, 148811, 211207]",100 million KRW,ob
 kepco.bond_limit_multiple,"{""2026"": 5, ""2027"": 5, ""2028"": 2}",multiple of capital and reserves,observed,KEPCO_ACT NABO_2026,,The temporary multiple of 5 ends after 2027 and the limit returns to 2.
 kepco.min_cash_eok,3000,100 million KRW,assumed,DART_KEPCO,,Close to year-end cash in 2024 and 2025.
 kepco.bond_rate,0.04,rate,estimated,KOFIA,,"Three-year KEPCO bond yield, 2026 average 3.96%."
-kepco.bond_spread,0.0,rate points,assumed,,,Extra spread; can be raised for sensitivity runs.
+kepco.bond_spread,0.0,rate points,design,,,Extra spread; can be raised for sensitivity runs.
 kepco.bond_maturity_years,4.0,year,assumed,NABO_2026,,Redemptions were about 26% of the balance in 2024 and 2025.
 kepco.noncash_2025_eok,55178,100 million KRW,estimated,DART_KEPCO,,Depreciation and other non-cash items that reproduce reported 2025 operating cash flow.
 kepco.dividends_received_eok,9769,100 million KRW,estimated,DART_KEPCO,,"2015-2025 average, held constant."
@@ -127,19 +126,19 @@ kepco.tax_rate,0.17,share,estimated,DART_KEPCO,,Effective rate in 2024 and 2025.
 kepco.opex_adjustment_eok,17350.332707918264,100 million KRW,estimated,NABO_2026 MOEF_PLAN,,Added to yearly cash operating cost so that the ledger without new loads meets the 2027 targets below. Fitted once and held fixed. `kpfm calibrate` repeats the fit on current runs.
 kepco.base_capex_eok,106235.74820716862,100 million KRW,estimated,NABO_2026 MOEF_PLAN,,Yearly investment without the new loads. Fitted together with opex_adjustment_eok.
 kepco.target_2027_eok,"{""capital_and_reserves"": 316475, ""bonds"": 760489}",100 million KRW,estimated,MOEF_PLAN NABO_2026,,"Calibration targets. Equity = planned debt / planned debt ratio, used as a proxy for capital and reserves."
-tariff.pass_through,"{""low"": 0.3, ""mid"": 0.6, ""high"": 1.0}",share,assumed,,,Share of KEPCO's cash shortfall passed into next year's tariff. Reference runs use mid.
-tariff.pass_through_cost_reflective,1.0,share,assumed,,,Pass-through under cost-reflective tariffs (K7).
+tariff.pass_through,"{""low"": 0.3, ""mid"": 0.6, ""high"": 1.0}",share,assumed,,,Share of KEPCO's cash shortfall passed into next year's tariff. Published runs use mid.
+tariff.pass_through_cost_reflective,1.0,share,design,,,Pass-through under cost-reflective tariffs (K7).
 tariff.annual_change_limit_krw_kwh,20.0,KRW/kWh,assumed,,,"Largest tariff change in one year, up or down. This is a modelling assumption and not an official rule. The actual rule keeps the fuel-cost adjustment rate within a band of +/-5 KRW/kWh; base tariffs change by separate decision."
 tariff.cpi_weight,0.0155,share,assumed,,,Weight of electricity in consumer prices.
 tariff.cpi_multiplier,1.6,ratio,assumed,,,Direct plus indirect price effect.
 tariff.cpi_threshold,0.003,share,assumed,,,"When the tariff adds more than this to consumer prices, pass-through falls the year after."
 tariff.cpi_damping,0.5,ratio,assumed,,,Factor on pass-through in that year.
-tariff.rebate_rate,0.5,share,assumed,,,Share of the tariff rise since 2025 that government refunds to energy-intensive industry (K7).
+tariff.rebate_rate,0.5,share,design,,,Share of the tariff rise since 2025 that government refunds to energy-intensive industry (K7).
 tariff.rebate_sales_share,0.3,share,assumed,,,"Energy-intensive, trade-exposed industry in total sales."
 policy_bank.kepco_stake,0.329,share,observed,DART_KEPCO,,Korea Development Bank stake in KEPCO.
 policy_bank.equity_eok,430000,100 million KRW,assumed,,,"Bank equity, approximate."
 policy_bank.risk_weighted_assets_eok,2900000,100 million KRW,assumed,,,Approximate.
 policy_bank.capital_ratio_floor,0.13,share,assumed,,,Government tops up equity below this ratio.
 policy_bank.other_profit_eok,15000,100 million KRW,assumed,,,Yearly profit excluding the KEPCO stake.
-discounting.base_year,2026,year,assumed,,,Base year of present values.
-discounting.rates,"[0.02, 0.045, 0.055]",real rate,assumed,KDI_PFS,,4.5% is the social discount rate in Korean preliminary feasibility guidelines; 2.0% and 5.5% are sensitivities chosen by the authors.
+discounting.base_year,2026,year,design,,,Base year of present values.
+discounting.rates,"[0.02, 0.045, 0.055]",real rate,design,KDI_PFS,,4.5% is the social discount rate in Korean preliminary feasibility guidelines; 2.0% and 5.5% are sensitivities.

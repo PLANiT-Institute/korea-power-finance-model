@@ -138,7 +138,6 @@ def run(
     scale_2026 = load_twh[2026] / load_twh[2027] if load_twh[2027] else 0.0
     price_2027 = finance.carbon_price(a, bundle, 2027, carbon_path)
     current = a["emissions"]["price_current_krw_t"]
-    compat = a["emissions"]["reproduce_2026_allowance_issues"]
 
     sales_2025 = k["sales_gwh"][-1] / 1000
     other_revenue = k["revenue_total_eok"][-1] - k["electricity_sales_eok"][-1]
@@ -163,9 +162,6 @@ def run(
         # emission allowances
         auction = auction_revenue(a, bundle, x, y, price_2027)
         auction_ref = auction_revenue(a, None, ref, y, current)
-        if compat and y == 2026 and carbon_path:  # docs/known_issues.md, KI-1 and KI-2
-            auction_ref *= current / price_2027
-            auction = 0.0 if bundle["ets_reform"] else auction
 
         # support for new solar and wind
         grant = new_debt = 0.0

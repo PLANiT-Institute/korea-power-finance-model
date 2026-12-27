@@ -4,11 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kpfm"
-version = "0.1.0"
-description = "Korea power-finance model: cost, emissions and who pays when large new electricity loads connect"
+version = "1.0.0"
+description = "Capacity expansion and institutional finance model of the Korean power system"
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
+authors = [{ name = "Jinsu Park" }]
+keywords = ["energy system model", "power system", "climate policy", "energy finance", "Korea", "PyPSA"]
 license-files = ["LICENSE"]
 dependencies = [
     "pypsa==1.4.0",
@@ -23,6 +25,9 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest==9.1.1", "ruff==0.17.8"]
 fetch = ["openpyxl==3.1.5"]
+
+[project.urls]
+Repository = "https://github.com/PLANiT-Institute/korea-power-finance-model"
 
 [project.scripts]
 kpfm = "kpfm.cli:main"
@@ -47,3 +52,4 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 
 [tool.ruff.lint.per-file-ignores]
 "pipelines/fetch/*.py" = ["E501"]
+"scripts/build_docs.py" = ["E501"]

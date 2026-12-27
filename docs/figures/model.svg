@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 372" font-family="-apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif" font-size="13" fill="#191919" role="img" aria-label="Model structure: inputs feed a power-system optimisation, whose results feed institutional ledgers">
+  <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8z" fill="#666"/></marker></defs>
+  <rect width="1000" height="372" fill="#fff"/>
+  <g font-size="12" font-weight="600" fill="#666" letter-spacing=".6"><text x="24" y="30">INPUTS</text><text x="296" y="30">POWER SYSTEM</text><text x="664" y="30">INSTITUTIONS</text></g>
+  <g fill="#f6f7f9" stroke="#d9dce1"><rect x="24" y="46" width="208" height="82" rx="8"/><rect x="24" y="144" width="208" height="82" rx="8"/><rect x="24" y="242" width="208" height="82" rx="8"/></g>
+  <g font-weight="600" font-size="14"><text x="40" y="72">Demand</text><text x="40" y="170">Technology, fuel, grid</text><text x="40" y="268">Policy bundle K0-K7</text></g>
+  <g fill="#555"><text x="40" y="93">National path, semiconductor</text><text x="40" y="111">and data-centre loads</text><text x="40" y="191">Costs, planned fleet, hosting</text><text x="40" y="209">limits and expansion tiers</text><text x="40" y="289">Cost of capital, grid finance,</text><text x="40" y="307">allowance market, tariffs</text></g>
+  <rect x="296" y="46" width="304" height="278" rx="8" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+  <text x="316" y="76" font-size="16" font-weight="600">Least-cost optimisation</text>
+  <g fill="#444"><text x="316" y="100">17 provinces · 13 representative days, hourly</text><text x="316" y="119">2027 → 2030 → 2035, solved in sequence</text></g>
+  <path d="M316 136H580" stroke="#bcd3f3"/>
+  <text x="316" y="160" font-weight="600">Chooses</text><g fill="#444"><text x="316" y="180">New solar, wind, LNG and batteries</text><text x="316" y="199">Grid expansion, dispatch, storage, flows</text></g>
+  <text x="316" y="230" font-weight="600">Subject to</text><g fill="#444"><text x="316" y="250">Hourly balance, link and plant limits</text><text x="316" y="269">Grid hosting capacity by region</text><text x="316" y="288">Emissions cap, or common carbon price</text></g>
+  <rect x="664" y="46" width="312" height="278" rx="8" fill="#fef3ec" stroke="#f47230" stroke-width="1.5"/>
+  <text x="684" y="76" font-size="16" font-weight="600">Yearly ledgers, 2026-35</text>
+  <g font-weight="600"><text x="684" y="106">KEPCO</text><text x="684" y="156">Government</text><text x="684" y="206">Policy bank</text><text x="684" y="256">Electricity users</text></g>
+  <g fill="#444"><text x="684" y="125">Power purchase, investment, bonds</text><text x="684" y="175">Grants, grid finance, auction revenue</text><text x="684" y="225">Concessional loans, guarantees, capital</text><text x="684" y="275">Tariffs, bills, connection payments</text></g>
+  <g stroke="#666" stroke-width="1.5" fill="none" marker-end="url(#a)"><path d="M232 87H292"/><path d="M232 185H292"/><path d="M232 283H292"/><path d="M600 185H660"/><path d="M128 324V348H820V328"/></g>
+  <text x="474" y="342" text-anchor="middle" fill="#666" font-size="12">instruments that act on institutions directly</text>
+</svg>

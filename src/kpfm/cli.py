@@ -1,4 +1,4 @@
-"""Command line: kpfm list | run | analyze | calibrate | register."""
+"""Command line: kpfm list | run | analyze | calibrate."""
 
 from __future__ import annotations
 
@@ -50,13 +50,6 @@ def _calibrate(_args) -> None:
         print(f"{key}: {value:,.1f}{used}")
 
 
-def _register(_args) -> None:
-    from . import register
-
-    for f in register.build():
-        print(f)
-
-
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="kpfm", description="Korea power-finance model")
     sub = parser.add_subparsers(required=True)
@@ -70,9 +63,6 @@ def main(argv: list[str] | None = None) -> int:
     run.set_defaults(go=_run)
     sub.add_parser("analyze", help="write result tables from stored runs").set_defaults(go=_analyze)
     sub.add_parser("calibrate", help="repeat the KEPCO calibration on the stored REF run").set_defaults(go=_calibrate)
-    reg = sub.add_parser("register", help="assumption register")
-    reg.add_argument("action", choices=["build-docs"])
-    reg.set_defaults(go=_register)
     args = parser.parse_args(argv)
     try:
         args.go(args)

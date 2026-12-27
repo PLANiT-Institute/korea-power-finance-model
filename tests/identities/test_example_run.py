@@ -100,15 +100,10 @@ def test_who_pays_for_the_grid(runs):
     assert sum(r["gov_grid"] for r in k5) == pytest.approx(spent)
 
 
-def test_2026_allowance_correction(runs):
-    """KI-1: with the switch off, reform bundles also sell allowances at the current price in 2026."""
-    a = assumptions.load()
-    assert analyze.ledger_of("K7", a)["rows"][0]["auction_revenue"] == 0
-    a["emissions"]["reproduce_2026_allowance_issues"] = False
-    corrected = analyze.ledger_of("K7", a)["rows"][0]["auction_revenue"]
+def test_2026_allowances_are_sold_at_the_current_price(runs):
     price = runs["K7"]["carbon_path"][2027]
-    expected = runs["K7"]["years"][2027]["allowance_cost_bn"] * 10 * 0.15 * 10_000 / price
-    assert corrected == pytest.approx(expected)
+    sold = runs["K7"]["years"][2027]["allowance_cost_bn"] * 10 * 0.15
+    assert analyze.ledger_of("K7")["rows"][0]["auction_revenue"] == pytest.approx(sold * 10_000 / price)
 
 
 def test_calibration_converges(runs):
@@ -119,4 +114,11 @@ def test_calibration_converges(runs):
 
 def test_tables_are_written(runs):
     written = {f.name for f in analyze.write_all()}
-    assert {"comparison.csv", "ledger.csv", "ledger_summary.csv", "ledger_flows.csv", "carbon_path.csv"} <= written
+    assert {
+        "runs.csv",
+        "comparison.csv",
+        "ledger.csv",
+        "ledger_summary.csv",
+        "ledger_flows.csv",
+        "carbon_path.csv",
+    } <= written

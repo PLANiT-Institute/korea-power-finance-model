@@ -1,89 +1,82 @@
-# korea-power-finance-model
+# Korea Power-Finance Model
 
-[한국어](README.ko.md)
+[![CI](https://github.com/PLANiT-Institute/korea-power-finance-model/actions/workflows/ci.yml/badge.svg)](https://github.com/PLANiT-Institute/korea-power-finance-model/actions/workflows/ci.yml)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-An open model of the Korean power system and of the institutions that pay for it. It asks one question: when large
-semiconductor and data-centre loads connect, how do different policy bundles change **what is built, what it costs, how
-much CO2 is emitted, and who pays**?
+An open model of the Korean power system and the institutions that finance it. It compares policy bundles for connecting large semiconductor and
+data-centre loads: what gets built, what it costs, how much CO₂ is emitted, and **who pays**.
 
-The model has two steps:
+![Model structure](docs/figures/model.svg)
 
-1. **Power system.** A linear optimisation (PyPSA, HiGHS) chooses new plants, batteries and grid expansion and runs the
-   system in 17 provinces for 2027, 2030 and 2035.
-2. **Ledgers.** The results are turned into yearly accounts for 2026-2035: KEPCO (the single buyer), government, the
-   policy bank and electricity users, including KEPCO's bonds and its legal bond limit.
+- **Power system.** Least-cost expansion and hourly dispatch of 17 provinces in 2027, 2030 and 2035, including storage and priced grid expansion. Built on
+  [PyPSA](https://pypsa.org) and solved with [HiGHS](https://highs.dev).
+- **Institutions.** Yearly ledgers to 2035 for KEPCO, government, the policy bank and electricity users, with tariffs, bonds and the statutory bond limit.
+- **Policy.** Eight bundles that combine long-term contracts, grants, policy finance, public grid finance, allowance-market reform and tariff reform.
 
-## What you can and cannot reproduce
+## Documentation
 
-| | With this repository alone |
+| | |
 |---|---|
-| Run every scenario on a **synthetic example** network | Yes. The numbers have no meaning; they show that the model works |
-| Read and change every assumption | Yes: [`data/inputs/assumptions.yaml`](data/inputs/assumptions.yaml) |
-| Reproduce the tables in [`reference/`](reference/SOURCE.md) | **No.** They need province-level network data that we cannot redistribute. With that data, `pytest tests/regression` checks every number |
-| Use your own network data | Yes: eight files, described in [`docs/network_data.md`](docs/network_data.md) |
+| [**Model formulation**](docs/model.md) | Equations, notation, and where each equation is in the code |
+| [**Data and assumptions**](docs/assumptions.md) | Every input with unit, value, evidence status and source |
+| [**Scenarios**](docs/scenarios.md) | Policy bundles, demand cases and all 58 runs |
+| [**Results**](docs/results.md) | Power system, cost, who pays, sensitivity |
+| [**Limitations**](docs/limitations.md) | What the model leaves out and which inputs are weak |
+
+## Main results
+
+![Emissions and cost by bundle](docs/figures/headline.svg)
+
+All bundles K0-K7 face the same carbon price. K0 keeps current rules; K1 and K2 add subsidies or policy finance; K3-K7 are built on long-term contracts.
+On a social basis, only the bundles with long-term contracts cost less than K0. For investors every bundle is cheaper, because subsidies and policy finance move cost to others.
+Read these as comparisons under the listed assumptions, not as forecasts: [80 of the 143 inputs](docs/assumptions.md#evidence) are judgement-based.
 
 ## Quick start
 
-Needs Python 3.12 or newer.
-
 ```bash
-python -m venv .venv
-source .venv/bin/activate            # Windows: .venv\Scripts\activate
+git clone https://github.com/PLANiT-Institute/korea-power-finance-model
+cd korea-power-finance-model
+python -m venv .venv && source .venv/bin/activate    # Python 3.12 or newer
 pip install -e ".[dev]"
 
-kpfm list                            # scenario sets
-kpfm run --ids REF,S1,K0,K3 --workers 4   # also solves K0_cap, which sets the carbon price
-kpfm analyze                         # tables in output/tables
-pytest tests/unit                    # quick checks, no solving
+kpfm run --ids REF,S1,K0,K3 --workers 4               # about five minutes on four cores
+kpfm analyze                                          # tables in output/tables
 ```
 
-The five runs take about five minutes on four cores. One run (three years) takes about two to four minutes on one core, about ten with 25 representative days. Stored runs are used again as long as inputs, network data
-and scenario stay the same.
+This uses the synthetic network in `data/example`, so the numbers have no meaning. `kpfm list` shows all scenarios.
 
-## Policy bundles
+**Change an assumption:** copy `data/inputs/assumptions.yaml`, edit it, and set `KPFM_ASSUMPTIONS` to the copy.
+**Use your own network data:** follow [docs/network-data.md](docs/network-data.md) and set `KPFM_NETWORK_DATA`.
 
-| Bundle | What changes against K0 |
+## Reproducibility
+
+| | Available here |
 |---|---|
-| K0 | Current rules |
-| K1 | Investment grants and interest support |
-| K2 | Policy loans and credit guarantees |
-| K3 | Long-term fixed-price contracts for new solar and wind |
-| K4 | K3 + investment grants and interest support |
-| K5 | K3 + government pays for grid expansion |
-| K6 | K3 + emissions-trading reform and foreign capital |
-| K7 | K6 + cost-reflective tariffs with a rebate for energy-intensive industry |
+| Code, all assumptions, all scenario definitions | Yes |
+| Published result tables | Yes, in [`results/`](results/README.md) |
+| Running every scenario on synthetic data | Yes |
+| Recomputing the published tables | Requires provincial network data from a third party that cannot be redistributed |
 
-In the main comparison all bundles face the same carbon price and no emissions cap, so differences come from the
-bundle. All 58 scenarios are in [`docs/scenarios.md`](docs/scenarios.md).
+With the network data, `pytest tests/regression` compares every published table with a new run. Unit tests and a solve on the synthetic data run in CI.
 
-## Read before using results
+## Repository
 
-Of the 144 documented inputs, 105 are assumptions and 88 of those have no source. The most important ones are grid expansion costs, the
-cost of capital under each policy, and the assumed 4.5% rate for public grid finance. Results show how the parts fit
-together under these assumptions; they are not forecasts. See [`docs/limitations.md`](docs/limitations.md) and
-[`docs/known_issues.md`](docs/known_issues.md).
+```
+data/inputs/assumptions.yaml   all inputs, one file
+data/register/                 generated input register, list of sources
+data/example/network/          synthetic network data
+src/kpfm/                      model: network, optimise, finance, settlement, ledger, analyze
+results/                       published tables
+docs/                          documentation; assumptions, scenarios and results are generated
+scripts/                       build_docs.py, make_example_data.py
+pipelines/fetch/               download scripts for public statistics (optional)
+tests/                         unit, identity and regression tests
+```
 
-## Contents
+## Citation and license
 
-| Folder | |
-|---|---|
-| `src/kpfm` | The model. `network.py` and `optimise.py` = power system, `settlement.py` and `ledger.py` = accounts |
-| `data/inputs` | One file with every assumption: value, unit, status, source, note |
-| `data/register` | Assumption table (generated) and list of sources |
-| `data/example` | Synthetic network data |
-| `reference` | Result tables used as the target of the regression test |
-| `pipelines/fetch` | Scripts that download public statistics. Not needed to run the model |
-| `docs` | [Method](docs/methodology.md), [scenarios](docs/scenarios.md), [assumptions](docs/assumptions.md), [limitations](docs/limitations.md), [known issues](docs/known_issues.md), [network data](docs/network_data.md) |
+Jinsu Park (2026). *Korea Power-Finance Model*, version 1.0.0. See [`CITATION.cff`](CITATION.cff).
 
-## Changing assumptions
-
-Copy `data/inputs/assumptions.yaml`, change values, and point `KPFM_ASSUMPTIONS` at the copy. To change the file in the
-repository, edit it and run `kpfm register build-docs`; a test checks that the generated table is up to date. Variants
-of single inputs can also be written as scenarios in `src/kpfm/scenarios.yaml` (`changes:`).
-
-## Licence and citation
-
-Code: MIT. Documentation, input values and tables: CC BY 4.0. Synthetic example: CC0. See [`LICENSE`](LICENSE) and
-[`LICENSE-DATA.md`](LICENSE-DATA.md). To cite, use [`CITATION.cff`](CITATION.cff).
-
-The code was written with the help of an AI coding assistant.
+Code is released under the [MIT License](LICENSE). Documentation, input values and result tables are under CC BY 4.0, and the synthetic data under CC0; see
+[`LICENSE-DATA.md`](LICENSE-DATA.md). Contributions are welcome: [`CONTRIBUTING.md`](CONTRIBUTING.md).

@@ -1,8 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this model, please cite it as below."
-title: "korea-power-finance-model: cost, emissions and who pays when large new electricity loads connect"
-version: 0.1.0
-date-released: 2026-12-24
+message: "If you use this model or its results, please cite it as below."
+type: software
+title: "Korea Power-Finance Model"
+abstract: "Open capacity-expansion and institutional finance model of the Korean power system. It compares policy bundles for connecting large semiconductor and data-centre loads by cost, emissions and who pays."
+version: 1.0.0
+date-released: 2026-12-27
 license: MIT
+repository-code: "https://github.com/PLANiT-Institute/korea-power-finance-model"
 authors:
-  - name: "The korea-power-finance-model authors"
+  - family-names: Park
+    given-names: Jinsu

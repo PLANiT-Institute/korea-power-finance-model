@@ -1,16 +1,24 @@
-from kpfm import assumptions, register
+import csv
+import re
+import sys
+
+import pytest
+
+from kpfm import assumptions, paths
+
+sys.path.insert(0, str(paths.ROOT / "scripts"))
+import build_docs  # noqa: E402
 
 
 def test_every_input_is_documented():
-    known = set(register.sources())
-    keys = set()
+    known, keys = set(build_docs.sources()), set()
     for e in assumptions.entries():
         assert set(e) == {"key", "value", "unit", "status", "source", "note"}, e["key"]
         assert e["status"] in assumptions.STATUSES, e["key"]
         assert e["unit"], e["key"]
         assert e["note"], e["key"]
         assert set(e["source"]) <= known, e["key"]
-        assert e["source"] or e["status"] == "assumed", f"{e['key']}: only assumptions may lack a source"
+        assert e["source"] or e["status"] in ("assumed", "design"), f"{e['key']}: needs a source"
         assert e["key"] not in keys
         keys.add(e["key"])
 
@@ -30,11 +38,22 @@ def test_no_undocumented_values():
 
 def test_every_source_is_used():
     used = {s for e in assumptions.entries() for s in e["source"]}
-    assert used == set(register.sources())
+    assert used == set(build_docs.sources())
 
 
-def test_generated_files_are_current():
-    hint = "run: kpfm register build-docs"
-    assert register.CSV_FILE.read_text(encoding="utf-8") == register.csv_text(), hint
-    assert register.DOC_FILE.read_text(encoding="utf-8") == register.doc_text(), hint
-    assert register.SCENARIO_FILE.read_text(encoding="utf-8") == register.scenario_text(), hint
+@pytest.mark.parametrize("file", list(build_docs.pages()), ids=lambda f: f.name)
+def test_generated_pages_are_current(file):
+    assert file.read_text(encoding="utf-8") == build_docs.pages()[file], "run: python scripts/build_docs.py"
+
+
+def test_internal_links():
+    for page in [*paths.ROOT.glob("*.md"), *paths.ROOT.glob("docs/*.md"), *paths.ROOT.glob("results/*.md")]:
+        for link in re.findall(r"\]\(([^)#\s]+)[^)]*\)", page.read_text(encoding="utf-8")):
+            assert link.startswith("http") or (page.parent / link).exists(), f"{page.name}: {link}"
+
+
+def test_result_tables_name_known_runs():
+    from kpfm import scenarios
+
+    with (paths.ROOT / "results" / "comparison.csv").open(encoding="utf-8") as f:
+        assert {r["run"] for r in csv.DictReader(f)} == set(scenarios.all_scenarios())
