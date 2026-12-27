@@ -11,6 +11,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -68,6 +69,13 @@ def sources() -> dict[str, dict]:
         return {r["id"]: r for r in csv.DictReader(f)}
 
 
+def _repeats(note: str, label: str) -> bool:
+    """True if a note says nothing beyond the label and unit next to it."""
+    filler = {"a", "an", "and", "by", "for", "in", "its", "of", "on", "over", "the", "to", "when", "which", "with"}
+    words = [{w.rstrip("s") for w in re.findall(r"[a-z0-9]+", s.lower())} - filler for s in (note, label)]
+    return words[0] <= words[1]
+
+
 def table(header: list, rows: list[list], align: str = "") -> list[str]:
     """Markdown table. `align` has one letter per column: l or r."""
     align = align or "l" + "r" * (len(header) - 1)
@@ -114,7 +122,8 @@ class Register:
             v = self.value(key)
             if text is None:
                 text = f"{v:,}" if isinstance(v, int) else f"{v:g}"
-            out.append([label, text, unit, self.basis(key), self.note(key)])
+            note = self.note(key)
+            out.append([label, text, unit, self.basis(key), "" if _repeats(note, f"{label} {unit}") else note])
         return table(["Parameter", "Value", "Unit", "Basis", "Note"], out, "lrlll")
 
 
@@ -849,7 +858,8 @@ def _settings(s: dict) -> str:
 
 def scenarios_md() -> str:
     a, runs = assumptions.load(), scenarios.all_scenarios()
-    marks = [[name, *("●" if b[k] else "" for k in SWITCHES)] for name, b in a["bundles"].items()]
+    bundles = a["bundles"]
+    marks = [[v[0].upper() + v[1:], *("●" if b[k] else "" for b in bundles.values())] for k, v in SWITCHES.items()]
     out = [
         "# Scenarios",
         "",
@@ -857,7 +867,7 @@ def scenarios_md() -> str:
         "",
         "## Policy bundles",
         "",
-        *table(["Bundle", *(v[0].upper() + v[1:] for v in SWITCHES.values())], marks, "l" + "l" * len(SWITCHES)),
+        *table(["Instrument", *bundles], marks, "l" * (len(bundles) + 1)),
         "How each instrument enters the model is described in [model.md](model.md#3-cost-of-capital-and-policy-bundles).",
         "",
         "## Demand cases",
@@ -917,7 +927,7 @@ def _axes(columns: int, size: tuple[float, float], **kw):
     axes = [axes] if columns == 1 else list(axes)
     for ax in axes:
         ax.spines[["top", "right", "left"]].set_visible(False)
-        ax.tick_params(length=0)
+        ax.tick_params(length=0, pad=7)
         ax.set_axisbelow(True)
     return fig, axes
 

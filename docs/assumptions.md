@@ -151,7 +151,7 @@ Limits are multiples of the hosting limit in the same region and year.
 |---|---:|---|---|---|
 | Rate, KEPCO-financed grid | 6.0% | real | Assumed | Rate for annualising grid investment when KEPCO finances it. Equal to financing.wacc_thermal; a shock to that rate shifts it by the same amount. |
 | Rate, government-financed grid | 4.5% | real | Assumed (KDI_PFS) | Rate when government finances the grid (bundle K5), set equal to the social discount rate. That government finance is cheaper than KEPCO finance is an assumption and the reason K5 builds more grid. |
-| Life of grid assets | 40 | years | Assumed | Life of grid assets. |
+| Life of grid assets | 40 | years | Assumed |  |
 | Usable inter-provincial capacity | 50% | of thermal rating | Assumed | Share of the summed thermal capacity between provinces that can be used, to allow for parallel flows and N-1 security. |
 | Inter-provincial build-out | 70% to 100% | 2023 to 2038 | Assumed | Inter-province capacity rises linearly from 70% (2023) to 100% (2038) of the network data. |
 | Offshore limit by region | Honam 60%, Yeong 40% |  | Assumed | Regional split of the offshore connection limit. |
@@ -195,10 +195,10 @@ Used in the ledgers for grants, interest support and policy-bank cost.
 |---|---:|---|---|---|
 | Debt share | 70% | of capex | Assumed | Debt share in project finance. |
 | Loan rate under current rules | 6.0% |  | Assumed | Project loan rate under current rules. |
-| Loan tenor | 15 | years | Assumed | Loan tenor. |
+| Loan tenor | 15 | years | Assumed |  |
 | Debt-service coverage | 1.25 | ratio | Assumed | Debt-service coverage lenders require. |
 | Loan-rate cut: contract | 1.0 | points | Assumed | Lower loan spread with contracted revenue. |
-| Loan-rate cut: policy loan | 1.0 | points | Assumed | Rate cut on policy loans. |
+| Loan-rate cut: policy loan | 1.0 | points | Assumed |  |
 | Loan-rate cut: guarantee | 1.0 | points | Assumed | Rate cut with a partial guarantee. |
 | Guaranteed share | 50% | of debt | Design | Share of debt covered by the guarantee. |
 | Expected loss on guarantees | 2% | of guaranteed debt | Assumed | Expected loss on guaranteed debt over its life. |
@@ -251,7 +251,7 @@ Limit on coal and LNG generation in the capped runs. 2035: a translation of the 
 | Parameter | Value | Unit | Basis | Note |
 |---|---:|---|---|---|
 | Response of SMP to the solar and wind share | -0.5 |  | Assumed | SMP falls 0.5% when the solar and wind share rises by one point. |
-| Solar and wind share in 2025 | 9% | of generation | Assumed | Solar and wind share of generation in 2025. |
+| Solar and wind share in 2025 | 9% | of generation | Assumed |  |
 | Tariff of new large users | 1.05 | x average tariff | Assumed | Tariff of large industrial users / average tariff. |
 
 ## KEPCO
@@ -273,7 +273,7 @@ Limit on coal and LNG generation in the capped runs. 2035: a translation of the 
 
 | Parameter | Value | Unit | Basis | Note |
 |---|---:|---|---|---|
-| Paid-in capital | 3.21 | trn KRW | Observed (NABO_2026) | Paid-in capital. |
+| Paid-in capital | 3.21 | trn KRW | Observed (NABO_2026) |  |
 | Statutory bond limit | 5 / 2 | x capital and reserves, to 2027 / from 2028 | Observed (KEPCO_ACT, NABO_2026) | The temporary multiple of 5 ends after 2027 and the limit returns to 2. |
 | Bond yield | 4.0% |  | Estimated (KOFIA) | Three-year KEPCO bond yield, 2026 average 3.96%. |
 | Additional spread | 0.0 | points | Design | Extra spread; can be raised for sensitivity runs. |
@@ -317,8 +317,8 @@ Limit on coal and LNG generation in the capped runs. 2035: a translation of the 
 |---|---:|---|---|---|
 | Solution years | 2027, 2030, 2035 |  | Design | Years solved directly. Years in between are linear interpolations. |
 | First ledger year | 2026 |  | Design | First ledger year. 2026 uses 2027 levels, scaled where the item depends on the new load. |
-| Last ledger year | 2035 |  | Design | Last ledger year. |
-| Base year of present values | 2026 |  | Design | Base year of present values. |
+| Last ledger year | 2035 |  | Design |  |
+| Base year of present values | 2026 |  | Design |  |
 | Discount rates | 2.0% / 4.5% / 5.5% | real | Design (KDI_PFS) | 4.5% is the social discount rate in Korean preliminary feasibility guidelines; 2.0% and 5.5% are sensitivities. |
 
 ## Sources

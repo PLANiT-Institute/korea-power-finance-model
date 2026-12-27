@@ -91,8 +91,10 @@ Output of planned solar and wind is reduced by province-level bottlenecks, which
 level must be the same at the end of every day $`d`$:
 
 ```math
-e_{p,s,t} = e_{p,s,t-1} + \sqrt{\eta_s}\, h^{+}_{p,s,t} - \frac{h^{-}_{p,s,t}}{\sqrt{\eta_s}}, \qquad
-0 \le h^{\pm}_{p,s,t} \le K_{p,s}, \qquad 0 \le e_{p,s,t} \le H_s K_{p,s}, \qquad e_{p,s,\text{end}(d)} = e_{p,s,\text{end}(d-1)}
+\begin{gathered}
+e_{p,s,t} = e_{p,s,t-1} + \sqrt{\eta_s}\, h^{+}_{p,s,t} - \frac{h^{-}_{p,s,t}}{\sqrt{\eta_s}}, \qquad e_{p,s,\text{end}(d)} = e_{p,s,\text{end}(d-1)} \\
+0 \le h^{\pm}_{p,s,t} \le K_{p,s}, \qquad 0 \le e_{p,s,t} \le H_s K_{p,s}
+\end{gathered}
 \tag{6}
 ```
 
@@ -208,8 +210,10 @@ The wholesale price (SMP) moves with the LNG fuel cost $`g_y`$ and falls with th
 to 2021-2025:
 
 ```math
-\text{SMP}_y = \left[\text{SMP}_{25} + b\,(g_y - g_{25})\right]\left[1 + \epsilon\,(v_y - v_{25})\right], \qquad
-P^{\text{ref}}_y = \sum_c Q_{c,y} \left[\bar u_c + b_c (\text{SMP}_y - \text{SMP}_{25})\right] + \text{adjustments}_y
+\begin{aligned}
+\text{SMP}_y &= \left[\text{SMP}_{25} + b\,(g_y - g_{25})\right]\left[1 + \epsilon\,(v_y - v_{25})\right] \\
+P^{\text{ref}}_y &= \sum_c Q_{c,y} \left[\bar u_c + b_c (\text{SMP}_y - \text{SMP}_{25})\right] + \text{adjustments}_y
+\end{aligned}
 \tag{15}
 ```
 

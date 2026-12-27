@@ -16,7 +16,7 @@ data-centre loads: what gets built, what it costs, how much CO₂ is emitted, an
 
 ## Documentation
 
-| | |
+| Document | Contents |
 |---|---|
 | [**Model formulation**](docs/model.md) | Equations, notation, and where each equation is in the code |
 | [**Data and assumptions**](docs/assumptions.md) | Every input with unit, value, evidence status and source |
@@ -51,7 +51,7 @@ This uses the synthetic network in `data/example`, so the numbers have no meanin
 
 ## Reproducibility
 
-| | Available here |
+| Item | Available here |
 |---|---|
 | Code, all assumptions, all scenario definitions | Yes |
 | Published result tables | Yes, in [`results/`](results/README.md) |

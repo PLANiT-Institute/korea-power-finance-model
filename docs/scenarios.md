@@ -4,16 +4,17 @@
 
 ## Policy bundles
 
-| Bundle | Long-term contracts | Investment grants | Interest support | Credit guarantees | Policy loans | Government-financed grid | Allowance-market reform | Foreign capital | Cost-reflective tariffs with industry rebate |
-|---|---|---|---|---|---|---|---|---|---|
-| K0 |  |  |  |  |  |  |  |  |  |
-| K1 |  | ● | ● |  |  |  |  |  |  |
-| K2 |  |  |  | ● | ● |  |  |  |  |
-| K3 | ● |  |  |  |  |  |  |  |  |
-| K4 | ● | ● | ● |  |  |  |  |  |  |
-| K5 | ● |  |  |  |  | ● |  |  |  |
-| K6 | ● |  |  |  |  |  | ● | ● |  |
-| K7 | ● |  |  |  |  |  | ● | ● | ● |
+| Instrument | K0 | K1 | K2 | K3 | K4 | K5 | K6 | K7 |
+|---|---|---|---|---|---|---|---|---|
+| Long-term contracts |  |  |  | ● | ● | ● | ● | ● |
+| Investment grants |  | ● |  |  | ● |  |  |  |
+| Interest support |  | ● |  |  | ● |  |  |  |
+| Credit guarantees |  |  | ● |  |  |  |  |  |
+| Policy loans |  |  | ● |  |  |  |  |  |
+| Government-financed grid |  |  |  |  |  | ● |  |  |
+| Allowance-market reform |  |  |  |  |  |  | ● | ● |
+| Foreign capital |  |  |  |  |  |  | ● | ● |
+| Cost-reflective tariffs with industry rebate |  |  |  |  |  |  |  | ● |
 
 How each instrument enters the model is described in [model.md](model.md#3-cost-of-capital-and-policy-bundles).
 
