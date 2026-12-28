@@ -30,7 +30,7 @@ data-centre loads: what gets built, what it costs, how much CO₂ is emitted, an
 
 All bundles K0-K7 face the same carbon price. K0 keeps current rules; K1 and K2 add subsidies or policy finance; K3-K7 are built on long-term contracts.
 On a social basis, only the bundles with long-term contracts cost less than K0. For investors every bundle is cheaper, because subsidies and policy finance move cost to others.
-Read these as comparisons under the listed assumptions, not as forecasts: [80 of the 143 inputs](docs/assumptions.md#evidence) are judgement-based.
+Read these as comparisons under the listed assumptions, not as forecasts: [80 of the 142 inputs](docs/assumptions.md#evidence) are judgement-based.
 
 ## Quick start
 
@@ -76,7 +76,7 @@ tests/                         unit, identity and regression tests
 
 ## Citation and license
 
-Jinsu Park (2026). *Korea Power-Finance Model*, version 1.0.0. See [`CITATION.cff`](CITATION.cff).
+Jinsu Park (2026). *Korea Power-Finance Model*, version 1.1.0. See [`CITATION.cff`](CITATION.cff).
 
 Code is released under the [MIT License](LICENSE). Documentation, input values and result tables are under CC BY 4.0, and the synthetic data under CC0; see
 [`LICENSE-DATA.md`](LICENSE-DATA.md). Contributions are welcome: [`CONTRIBUTING.md`](CONTRIBUTING.md).

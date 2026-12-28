@@ -9,7 +9,10 @@ from pathlib import Path
 import yaml
 
 FILE = Path(__file__).with_name("scenarios.yaml")
-SHOCKED = ("wacc_re_current_rules", "wacc_re_cfd", "wacc_storage", "wacc_thermal")
+SHOCKED = {  # rates raised by wacc_shock
+    "financing": ("wacc_re_current_rules", "wacc_re_cfd", "wacc_storage", "wacc_thermal"),
+    "grid": ("rate_kepco", "rate_public"),
+}
 
 
 @lru_cache(maxsize=1)
@@ -74,8 +77,9 @@ def apply(scenario: dict, a: dict) -> dict:
         if last not in node:
             raise KeyError(f"{scenario['id']}: unknown input {key}")
         node[last] = copy.deepcopy(value)
-    for key in SHOCKED:
-        a["financing"][key] += scenario["wacc_shock"]
+    for section, keys in SHOCKED.items():
+        for key in keys:
+            a[section][key] += scenario["wacc_shock"]
     return a
 
 

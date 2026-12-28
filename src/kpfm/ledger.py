@@ -65,15 +65,16 @@ def project_support(a: dict, bundle: dict, run: dict, s1: dict, settled: dict) -
     """
     f = a["financing"]
     wacc, rate = finance.wacc_investor(a, bundle), loan_rate(a, bundle)
-    before = dict.fromkeys(TECHS, 0.0)
+    supported = dict.fromkeys(TECHS, 0.0)
     out = {}
     for y in ledger_years(a):
         row = {"capex": 0.0, "grant": 0.0, "debt": 0.0}
         for t in TECHS:
             extra = run[f"new_{t}_gw"][y] - s1[f"new_{t}_gw"][y]
-            added, before[t] = max(0.0, extra - before[t]), extra
+            added = extra - supported[t]
             if added <= 0:
                 continue
+            supported[t] = extra
             tech = a["tech"][t]
             capex_kw = finance.capex_at(tech["capex"], y)
             if bundle["contract"]:
@@ -133,7 +134,7 @@ def run(
     cal = settlement.calibrate(a)
     settled, settled_ref = settlement.settle(a, x, cal), settlement.settle(a, ref, cal)
     support = project_support(a, bundle, x, base, settled) if bundle else None
-    grid = grid_investment_eok(a, x) if bundle else dict.fromkeys(years, 0.0)
+    grid = grid_investment_eok(a, x)
     load_twh = {y: demand.total_twh(a, y, realisation) if new_load else 0.0 for y in years}
     scale_2026 = load_twh[2026] / load_twh[2027] if load_twh[2027] else 0.0
     price_2027 = finance.carbon_price(a, bundle, 2027, carbon_path)

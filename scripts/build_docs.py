@@ -50,6 +50,7 @@ TIERS = {
     "t2": "Long-distance transmission",
     "offshore": "Offshore connection",
 }
+SCALES = (1, 100, 1e-3, 1e-4)  # share as %, MWh as kWh, eok as trillion
 SWITCHES = {
     "contract": "long-term contracts",
     "grant": "investment grants",
@@ -122,6 +123,13 @@ class Register:
             v = self.value(key)
             if text is None:
                 text = f"{v:,}" if isinstance(v, int) else f"{v:g}"
+            elif isinstance(v, int | float):
+                digits = text.strip("%").replace(",", "")
+                rounding = 0.5001 * 10 ** -len(digits.partition(".")[2])
+                if not any(
+                    abs(float(digits) - v * scale) <= rounding and (v == 0 or float(digits)) for scale in SCALES
+                ):
+                    raise ValueError(f"{key} is {v}, but the page shows {text}")
             note = self.note(key)
             out.append([label, text, unit, self.basis(key), "" if _repeats(note, f"{label} {unit}") else note])
         return table(["Parameter", "Value", "Unit", "Basis", "Note"], out, "lrlll")
@@ -601,7 +609,7 @@ def assumptions_md() -> str:
                 [
                     "Auctioned share, current law",
                     *(f"{finance.auction_share(a, None, y):.0%}" for y in (2027, 2030, 2035)),
-                    r.basis("emissions.auction_share_2030"),
+                    r.basis("emissions.auction_share"),
                 ],
                 [
                     "Auctioned share, K6 and K7",
@@ -616,8 +624,12 @@ def assumptions_md() -> str:
         *r.parameters(
             [
                 ("emissions.price_current_krw_t", "Current allowance price", "10,000", "KRW/t"),
-                ("emissions.auction_share_2026", "Auctioned share in 2026", "15%", ""),
-                ("emissions.auction_share_2030", "Auctioned share from 2030", "50%", ""),
+                (
+                    "emissions.auction_share",
+                    "Auctioned share, 2026 to 2030",
+                    " / ".join(f"{v:.0%}" for v in r.value("emissions.auction_share").values()),
+                    "by year",
+                ),
                 ("emissions.cap_excess_penalty_krw_t", "Penalty above the cap", "1,000,000", "KRW/t"),
             ]
         ),
@@ -977,7 +989,7 @@ def figure_headline() -> None:
     right.axvline(0, color=MUTED, linewidth=0.8)
     right.set(
         title="Cost including emissions, difference to K0\n(trn KRW, 2027-35)",
-        xlim=(-11.5, 3.5),
+        xlim=(-13, 3.5),
         yticks=range(len(names)),
         yticklabels=names,
     )

@@ -21,11 +21,28 @@ STATUSES = ("observed", "reported", "estimated", "assumed", "design")
 
 @lru_cache(maxsize=4)
 def _raw(path: Path) -> dict:
-    return yaml.safe_load(path.read_text(encoding="utf-8"))
+    try:
+        raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError as error:
+        raise ValueError(f"{path} is not valid YAML: {error}") from error
+    if path != paths.DEFAULT_ASSUMPTIONS:
+        expected, found = _keys(_raw(paths.DEFAULT_ASSUMPTIONS)), _keys(raw)
+        if expected != found:
+            differ = [f"missing {k}" for k in sorted(expected - found)] + [
+                f"unknown {k}" for k in sorted(found - expected)
+            ]
+            raise ValueError(f"{path}: {', '.join(differ)}")
+    return raw
 
 
 def _is_entry(node) -> bool:
     return isinstance(node, dict) and "value" in node and "status" in node
+
+
+def _keys(node, prefix: str = "") -> set[str]:
+    if _is_entry(node) or not isinstance(node, dict):
+        return {prefix}
+    return {key for k, v in node.items() for key in _keys(v, f"{prefix}.{k}" if prefix else str(k))}
 
 
 def _values(node):

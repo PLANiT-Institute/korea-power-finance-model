@@ -120,7 +120,7 @@ grid:
     offshore:
       max_share: {value: {2027: 0.0, 2030: 0.0, 2035: 1.0}, unit: multiple of offshore limit, status: assumed, source: [], note: "Shared offshore connection."}
       cost_krw_per_gw: {value: 1000000000000, unit: KRW/GW, status: assumed, source: [], note: "No direct source."}
-  rate_kepco: {value: 0.06, unit: real rate, status: assumed, source: [], note: "Rate for annualising grid investment when KEPCO finances it. Equal to financing.wacc_thermal; a shock to that rate shifts it by the same amount."}
+  rate_kepco: {value: 0.06, unit: real rate, status: assumed, source: [], note: "Rate for annualising grid investment when KEPCO finances it. Set equal to financing.wacc_thermal."}
   rate_public: {value: 0.045, unit: real rate, status: assumed, source: [KDI_PFS], note: "Rate when government finances the grid (bundle K5), set equal to the social discount rate. That government finance is cheaper than KEPCO finance is an assumption and the reason K5 builds more grid."}
   new_load_projects:
     value:
@@ -163,8 +163,7 @@ emissions:
   cap_excess_penalty_krw_t: {value: 1000000, unit: KRW/t, status: design, source: [], note: "Penalty when a cap cannot be met. Not reached in any published run."}
   price_current_krw_t: {value: 10000, unit: KRW/t, status: assumed, source: [KRX_ETS], note: "Emissions allowance price under current rules. Close to 2024-25 market prices; the market price was 29,200 KRW/t in November 2026, so the value is low."}
   price_reform_krw_t: {value: {2027: 30000, 2030: 50000, 2035: 80000}, unit: KRW/t, status: design, source: [], note: "Price floor under allowance-market reform (K6, K7)."}
-  auction_share_2026: {value: 0.15, unit: share, status: observed, source: [KETS_PLAN4], note: "Power-sector auctioning in 2026."}
-  auction_share_2030: {value: 0.50, unit: share, status: observed, source: [KETS_PLAN4], note: "Power-sector auctioning in 2030. Linear between 2026 and 2030; staying at 50% after 2030 is an assumption."}
+  auction_share: {value: {2026: 0.15, 2027: 0.20, 2028: 0.30, 2029: 0.40, 2030: 0.50}, unit: share, status: observed, source: [KETS_PLAN4], note: "Power-sector auctioning in the fourth plan period. Staying at 50% after 2030 is an assumption."}
   auction_share_reform: {value: {2027: 0.3, 2030: 0.5, 2035: 0.7}, unit: share, status: design, source: [], note: "Auctioning under allowance-market reform (K6, K7). The higher of this and the legislated path applies."}
 
 # ------------------------------------------------------------------ policy bundles
@@ -242,8 +241,8 @@ kepco:
   dividends_received_eok: {value: 9769, unit: 100 million KRW, status: estimated, source: [DART_KEPCO], note: "2015-2025 average, held constant."}
   interest_received_eok: {value: 881, unit: 100 million KRW, status: observed, source: [DART_KEPCO], note: "2025 value, held constant."}
   tax_rate: {value: 0.17, unit: share, status: estimated, source: [DART_KEPCO], note: "Effective rate in 2024 and 2025. Applies only in years with a profit."}
-  opex_adjustment_eok: {value: 17350.332707918264, unit: 100 million KRW, status: estimated, source: [NABO_2026, MOEF_PLAN], note: "Added to yearly cash operating cost so that the ledger without new loads meets the 2027 targets below. Fitted once and held fixed. `kpfm calibrate` repeats the fit on current runs."}
-  base_capex_eok: {value: 106235.74820716862, unit: 100 million KRW, status: estimated, source: [NABO_2026, MOEF_PLAN], note: "Yearly investment without the new loads. Fitted together with opex_adjustment_eok."}
+  opex_adjustment_eok: {value: 18389.69, unit: 100 million KRW, status: estimated, source: [NABO_2026, MOEF_PLAN], note: "Added to yearly cash operating cost so that the ledger without new loads meets the 2027 targets below. Fitted to the published REF run. Repeat with `kpfm calibrate` when inputs change."}
+  base_capex_eok: {value: 102298.29, unit: 100 million KRW, status: estimated, source: [NABO_2026, MOEF_PLAN], note: "Yearly investment without the new loads. Fitted together with opex_adjustment_eok."}
   target_2027_eok: {value: {capital_and_reserves: 316475, bonds: 760489}, unit: 100 million KRW, status: estimated, source: [MOEF_PLAN, NABO_2026], note: "Calibration targets. Equity = planned debt / planned debt ratio, used as a proxy for capital and reserves."}
 
 tariff:

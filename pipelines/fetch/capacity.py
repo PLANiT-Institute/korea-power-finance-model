@@ -8,6 +8,7 @@ Output: data/raw/epsis/capacity_province.csv, utilization.csv; raw responses
 from __future__ import annotations
 
 import csv
+import datetime as dt
 import re
 import time
 import urllib.parse
@@ -95,7 +96,7 @@ def utilization():
                 {
                     "selDate": sel,
                     "beginDate": "2018",
-                    "endDate": "2025",
+                    "endDate": str(dt.date.today().year),
                     "beginMonth": "01",
                     "endMonth": "12",
                     "mapCd": "0",

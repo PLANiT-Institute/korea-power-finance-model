@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 EXAMPLE_NETWORK = ROOT / "data" / "example" / "network"
+DEFAULT_ASSUMPTIONS = ROOT / "data" / "inputs" / "assumptions.yaml"
 REGISTER = ROOT / "data" / "register"
 
 
@@ -20,7 +21,7 @@ def _env(name: str, default: Path) -> Path:
 
 
 def assumptions_file() -> Path:
-    return _env("KPFM_ASSUMPTIONS", ROOT / "data" / "inputs" / "assumptions.yaml")
+    return _env("KPFM_ASSUMPTIONS", DEFAULT_ASSUMPTIONS)
 
 
 def network_data() -> Path:

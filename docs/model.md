@@ -127,8 +127,8 @@ D^{\text{new}}_{p,t} = \sum_j s_{j,p}\, L_{j,y} \times
 ```
 
 A year is represented by 13 days: for every month the day closest to its mean demand, plus the day of the annual peak. The `days25` runs split
-every month in two and use 25 days. Solar and wind profiles are rescaled so that their mean over the
-chosen days matches the annual mean.
+every month in two and use 25 days. Profiles of planned solar and wind are rescaled so that their mean over the chosen days matches the annual mean.
+New plants keep the provincial hourly pattern, scaled to the capacity factors in [assumptions.md](assumptions.md#existing-and-planned-supply).
 
 ## 3. Cost of capital and policy bundles
 
@@ -275,9 +275,15 @@ falls below the floor $`\underline{\chi}`$:
 Government net spending is grid support, grants, interest support, bank capital and tariff rebates, less auction revenue. Every flow has a payer and a payee in
 [`results/ledger_flows.csv`](../results/ledger_flows.csv).
 
+### The year 2026
+
+2026 has no solution of its own and uses that of 2027, with three adjustments: the extra generation cost is scaled by the ratio of new load in 2026 to 2027, allowances
+are sold at the current price, and half of the hosting expansion of 2027 is spent in 2026.
+
 ### Calibration
 
 Two constants, a yearly operating-cost adjustment and baseline investment, are set so that the ledger without new loads meets KEPCO's published 2027 plan for equity and bonds.
+Investment in hosting expansion of that run counts towards the plan, so scenarios add only what they build beyond it.
 
 ## 7. Equation-to-code map
 

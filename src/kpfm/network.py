@@ -16,6 +16,33 @@ DISPATCHABLE = ("nuclear", "coal", "lng", "other_re", "new_energy")
 CARRIERS = (*DISPATCHABLE, "solar", "wind", "offshore", "pumped_hydro", "battery", "dc_flex", "shed")
 
 
+def check_inputs(a: dict, data: NetworkData) -> None:
+    """Stop if assumptions and network data do not fit together; the model would otherwise drop load or plants."""
+    problems = []
+    load, grid, supply = a["new_load"], a["grid"], a["supply"]
+    shares = {f"new_load.{s}.province_share": load[s]["province_share"] for s in demand.SEGMENTS}
+    shares["new_load.relocation_target"] = load["relocation_target"]
+    shares["supply.coal_province_share_2025"] = supply["coal_province_share_2025"]
+    for key, values in shares.items():
+        if abs(sum(values.values()) - 1) > 1e-6:
+            problems.append(f"{key} adds up to {sum(values.values()):.3f} instead of 1")
+        if unknown := set(values) - set(data.provinces):
+            problems.append(f"{key} names unknown provinces: {', '.join(sorted(unknown))}")
+    if unknown := set(grid["offshore_provinces"]) - set(data.provinces):
+        problems.append(f"grid.offshore_provinces names unknown provinces: {', '.join(sorted(unknown))}")
+    by_year = {"emissions.cap_mt": a["emissions"]["cap_mt"], "grid.hosting_limit_gw": grid["hosting_limit_gw"]}
+    by_year["grid.offshore_connection_gw"] = grid["offshore_connection_gw"]
+    by_year |= {f"grid.tiers.{t}.max_share": v["max_share"] for t, v in grid["tiers"].items()}
+    for key, values in by_year.items():
+        if missing := set(a["years"]["snapshots"]) - set(values):
+            problems.append(f"{key} lacks {', '.join(map(str, sorted(missing)))}")
+    for year, limits in grid["hosting_limit_gw"].items():
+        if missing := set(data.region.values()) - set(limits):
+            problems.append(f"grid.hosting_limit_gw lacks {', '.join(sorted(missing))} in {year}")
+    if problems:
+        raise ValueError("inputs: " + "; ".join(problems))
+
+
 def plan_capacity(a: dict, year: int) -> dict:
     plan = a["supply"]["plan_capacity_gw"]
     return {c: interpolate({y: v[c] for y, v in plan.items()}, year) for c in plan[2030]}

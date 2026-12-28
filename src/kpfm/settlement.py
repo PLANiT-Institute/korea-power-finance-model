@@ -76,7 +76,7 @@ def settle(a: dict, series: dict, cal: dict) -> dict[int, dict]:
     for y in ledger_years(a):
         gen = {c: series[f"gen_{c}"][y] for c in SOURCE_OF}
         total = sum(gen.values())
-        vre_share = (gen["solar"] + gen["wind"]) / total
+        vre_share = (gen["solar"] + gen["wind"] + gen["offshore"]) / total
         smp = cal["smp_2025"] + cal["smp_slope"] * (lng - cal["lng_2025"])
         smp *= 1 + s["vre_smp_elasticity"] * (vre_share - s["vre_share_2025"])
         unit = {c: p + cal["slope"][c] * (smp - cal["smp_2025"]) for c, p in cal["unit_2025"].items()}

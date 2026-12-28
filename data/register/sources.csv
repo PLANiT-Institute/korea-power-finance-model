@@ -8,7 +8,7 @@ GRID_PLAN_2026,Government measures to expand grid hosting capacity,Government of
 KDI_PFS,General guidelines for preliminary feasibility studies,Korea Development Institute,,,Social discount rate 4.5%
 KEA,Fixed-price contract auction results and renewable deployment statistics,Korea Energy Agency,2019-2024,,
 KEPCO_ACT,Korea Electric Power Corporation Act: article 16,Republic of Korea,,,Bond limit and its temporary extension to the end of 2027
-KETS_PLAN4,Fourth phase national allocation plan of the Korean emissions trading scheme,Government of Korea,2025-11-11,,Power-sector auction share 15% in 2026 to 50% in 2030
+KETS_PLAN4,Fourth phase national allocation plan of the Korean emissions trading scheme,Government of Korea,2025-11-11,,Power-sector auction share 15% (2026) 20% 30% 40% and 50% (2030)
 KOFIA,Final quotation yields,Korea Financial Investment Association bond information service,2015-2026,https://www.kofiabond.or.kr,Fetch script: pipelines/fetch/bond_yields.py
 KRX_ETS,Emission allowance prices,Korea Exchange,2015-2026,https://ets.krx.co.kr,Fetch script: pipelines/fetch/fuel_fx_carbon.py
 LEE_PARK_2025,Economic assessment of a Korean offshore wind project from the perspectives of its participants,Journal of the Korean Society of Mineral and Energy Resources Engineers 62(1) 1-11,2025,https://doi.org/10.32390/ksmer.2025.62.1.001,One project; title translated

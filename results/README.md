@@ -1,6 +1,6 @@
 # Published results
 
-Tables of version 1.0.0, discussed in [docs/results.md](../docs/results.md). Units are in the column names: `trn` and `bn` are trillion and billion KRW in constant 2025 prices.
+Tables of version 1.1.0, discussed in [docs/results.md](../docs/results.md). Units are in the column names: `trn` and `bn` are trillion and billion KRW in constant 2025 prices.
 
 | File | Content |
 |---|---|

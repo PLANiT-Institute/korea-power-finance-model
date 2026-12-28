@@ -116,10 +116,12 @@ def runs_table(ids: list[str]) -> pd.DataFrame:
 
 def comparison(ids: list[str]) -> pd.DataFrame:
     rows = {rid: comparison_row(rid) for rid in ids}
+    every = scenarios.all_scenarios()
     s1 = {r["demand_case"]: r for rid, r in rows.items() if rid.startswith("S1")}
     for r in rows.values():
         ref = rows.get(r["compare_to"])
-        if r["demand_case"] in s1:
+        same_settings = r["days"] == every["S1"]["days"] and not every[r["run"]]["wacc_shock"]
+        if r["demand_case"] in s1 and same_settings:
             r["diff_S1_cost_common_trn"] = r["cost_common_trn"] - s1[r["demand_case"]]["cost_common_trn"]
         if not ref:
             continue
@@ -251,6 +253,9 @@ def write_all() -> list[Path]:
     ids = _solved()
     if not ids:
         raise FileNotFoundError("no stored runs; start with: kpfm run --set bundles")
+    stale = [r for r in ids if not runner.is_current(r)]
+    if stale:
+        raise ValueError(f"inputs changed since these runs were solved: {', '.join(stale)}; repeat kpfm run for them")
     synthetic = {runner.read(r)["synthetic_data"] for r in ids}
     if len(synthetic) > 1:
         raise ValueError("the output folder mixes runs on synthetic and real network data; use separate KPFM_OUTPUT")

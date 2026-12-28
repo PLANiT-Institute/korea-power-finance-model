@@ -17,12 +17,12 @@
 
 ## Method
 
-- **Time.** 13 representative days understate storage: with 25 days the model builds about twice as many batteries. Results have not been checked against a full year of hours.
+- **Time.** 13 representative days understate storage: with 25 days the model builds about twice as many batteries, and emissions in 2035 are 4-5 Mt higher in K0, K3 and K5. Results have not been checked against a full year of hours.
 - **Grid physics.** Provinces are linked by transport capacities. There is no power flow, unit commitment, reserve or inertia requirement.
 - **Foresight.** Solution years are solved one after the other, without anticipation. Years in between are interpolated.
 - **Grants** enter the ledgers but not the investment decision, so K1 and K4 may understate what grants would build.
 - **Demand does not respond to tariffs**, and there is no link to the wider economy. K7 therefore shares its power system with K6.
-- **KEPCO calibration** was fitted once to the published 2027 plan and is held fixed.
+- **KEPCO calibration** meets the published 2027 plan in the run without new loads. The two fitted constants are held fixed to 2035 and in every scenario.
 - **Curtailment is not unique**: surplus output can be curtailed or lost in storage at equal cost. Values can differ by up to 0.2 TWh between computers.
 
 ## Reproduction

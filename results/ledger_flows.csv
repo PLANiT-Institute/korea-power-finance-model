@@ -2,1127 +2,1127 @@ run,year,flow,payer,payee,amount_trn
 K0,2026,electricity bills,consumers,kepco,94.8336023
 K0,2026,electricity bills,new_users,kepco,0
 K0,2026,grid for new loads,new_users,kepco,0.0181
-K0,2026,power purchase,kepco,generators,78.3962129
+K0,2026,power purchase,kepco,generators,78.5247409
 K0,2026,grid support,government,kepco,0
 K0,2026,investment grant,government,generators,0
 K0,2026,interest support,government,generators,0
 K0,2026,bank capital,government,policy_bank,0
 K0,2026,tariff rebate,government,consumers,0
-K0,2026,allowance auction,generators,government,0.24838679
+K0,2026,allowance auction,generators,government,0.250637299
 K0,2026,loan concession,policy_bank,generators,0
 K0,2026,guarantee losses,policy_bank,generators,0
-K0,2026,net bond issue,bondholders,kepco,2.56041614
+K0,2026,net bond issue,bondholders,kepco,2.36128866
 K0,2026,bond interest,kepco,bondholders,2.94114
-K0,2027,electricity bills,consumers,kepco,97.6139083
-K0,2027,electricity bills,new_users,kepco,0.545952865
+K0,2027,electricity bills,consumers,kepco,97.4928829
+K0,2027,electricity bills,new_users,kepco,0.545275973
 K0,2027,grid for new loads,new_users,kepco,0.0236
-K0,2027,power purchase,kepco,generators,84.3548996
+K0,2027,power purchase,kepco,generators,83.8487685
 K0,2027,grid support,government,kepco,0
 K0,2027,investment grant,government,generators,0
 K0,2027,interest support,government,generators,0
 K0,2027,bank capital,government,policy_bank,0
 K0,2027,tariff rebate,government,consumers,0
-K0,2027,allowance auction,generators,government,4.16514012
+K0,2027,allowance auction,generators,government,3.539266
 K0,2027,loan concession,policy_bank,generators,0
 K0,2027,guarantee losses,policy_bank,generators,0
-K0,2027,net bond issue,bondholders,kepco,4.87656034
-K0,2027,bond interest,kepco,bondholders,3.04355665
-K0,2028,electricity bills,consumers,kepco,101.810866
-K0,2028,electricity bills,new_users,kepco,2.81318161
+K0,2027,net bond issue,bondholders,kepco,4.24674111
+K0,2027,bond interest,kepco,bondholders,3.03559155
+K0,2028,electricity bills,consumers,kepco,101.307592
+K0,2028,electricity bills,new_users,kepco,2.79927542
 K0,2028,grid for new loads,new_users,kepco,0.7513
-K0,2028,power purchase,kepco,generators,88.2981109
+K0,2028,power purchase,kepco,generators,88.1297595
 K0,2028,grid support,government,kepco,0
 K0,2028,investment grant,government,generators,0
 K0,2028,interest support,government,generators,0
 K0,2028,bank capital,government,policy_bank,0
 K0,2028,tariff rebate,government,consumers,0
-K0,2028,allowance auction,generators,government,5.43448225
+K0,2028,allowance auction,generators,government,5.0800526
 K0,2028,loan concession,policy_bank,generators,0
 K0,2028,guarantee losses,policy_bank,generators,0
-K0,2028,net bond issue,bondholders,kepco,3.28946892
-K0,2028,bond interest,kepco,bondholders,3.23861906
-K0,2029,electricity bills,consumers,kepco,105.044766
-K0,2029,electricity bills,new_users,kepco,5.15978721
+K0,2028,net bond issue,bondholders,kepco,3.07353042
+K0,2028,bond interest,kepco,bondholders,3.20546119
+K0,2029,electricity bills,consumers,kepco,104.407296
+K0,2029,electricity bills,new_users,kepco,5.12847475
 K0,2029,grid for new loads,new_users,kepco,0.7567
-K0,2029,power purchase,kepco,generators,92.1085585
+K0,2029,power purchase,kepco,generators,92.2702079
 K0,2029,grid support,government,kepco,0
 K0,2029,investment grant,government,generators,0
 K0,2029,interest support,government,generators,0
 K0,2029,bank capital,government,policy_bank,0
 K0,2029,tariff rebate,government,consumers,0
-K0,2029,allowance auction,generators,government,6.56103344
+K0,2029,allowance auction,generators,government,6.46827492
 K0,2029,loan concession,policy_bank,generators,0
 K0,2029,guarantee losses,policy_bank,generators,0
-K0,2029,net bond issue,bondholders,kepco,2.052962
-K0,2029,bond interest,kepco,bondholders,3.37019782
-K0,2030,electricity bills,consumers,kepco,107.547004
-K0,2030,electricity bills,new_users,kepco,7.53674808
+K0,2029,net bond issue,bondholders,kepco,2.23200708
+K0,2029,bond interest,kepco,bondholders,3.32840241
+K0,2030,electricity bills,consumers,kepco,107.005486
+K0,2030,electricity bills,new_users,kepco,7.49879922
 K0,2030,grid for new loads,new_users,kepco,0.9134
-K0,2030,power purchase,kepco,generators,95.7863538
+K0,2030,power purchase,kepco,generators,96.2701643
 K0,2030,grid support,government,kepco,0
 K0,2030,investment grant,government,generators,0
 K0,2030,interest support,government,generators,0
 K0,2030,bank capital,government,policy_bank,0
 K0,2030,tariff rebate,government,consumers,0
-K0,2030,allowance auction,generators,government,7.54479368
+K0,2030,allowance auction,generators,government,7.70393296
 K0,2030,loan concession,policy_bank,generators,0
 K0,2030,guarantee losses,policy_bank,generators,0
-K0,2030,net bond issue,bondholders,kepco,1.24738577
-K0,2030,bond interest,kepco,bondholders,3.4523163
-K0,2031,electricity bills,consumers,kepco,109.552444
-K0,2031,electricity bills,new_users,kepco,9.92020522
+K0,2030,net bond issue,bondholders,kepco,1.62805941
+K0,2030,bond interest,kepco,bondholders,3.41768269
+K0,2031,electricity bills,consumers,kepco,109.221096
+K0,2031,electricity bills,new_users,kepco,9.89020098
 K0,2031,grid for new loads,new_users,kepco,1.1924
-K0,2031,power purchase,kepco,generators,98.1349729
+K0,2031,power purchase,kepco,generators,98.5501251
 K0,2031,grid support,government,kepco,0
 K0,2031,investment grant,government,generators,0
 K0,2031,interest support,government,generators,0
 K0,2031,bank capital,government,policy_bank,0
 K0,2031,tariff rebate,government,consumers,0
-K0,2031,allowance auction,generators,government,7.95596424
+K0,2031,allowance auction,generators,government,7.90653526
 K0,2031,loan concession,policy_bank,generators,0
 K0,2031,guarantee losses,policy_bank,generators,0
-K0,2031,net bond issue,bondholders,kepco,2.70810504
-K0,2031,bond interest,kepco,bondholders,3.50221173
-K0,2032,electricity bills,consumers,kepco,112.369941
-K0,2032,electricity bills,new_users,kepco,12.4218211
+K0,2031,net bond issue,bondholders,kepco,3.13384064
+K0,2031,bond interest,kepco,bondholders,3.48280507
+K0,2032,electricity bills,consumers,kepco,112.27261
+K0,2032,electricity bills,new_users,kepco,12.4110617
 K0,2032,grid for new loads,new_users,kepco,1.2337
-K0,2032,power purchase,kepco,generators,100.474753
+K0,2032,power purchase,kepco,generators,100.823407
 K0,2032,grid support,government,kepco,0
 K0,2032,investment grant,government,generators,0
 K0,2032,interest support,government,generators,0
 K0,2032,bank capital,government,policy_bank,0
 K0,2032,tariff rebate,government,consumers,0
-K0,2032,allowance auction,generators,government,8.36713479
+K0,2032,allowance auction,generators,government,8.10913756
 K0,2032,loan concession,policy_bank,generators,0
 K0,2032,guarantee losses,policy_bank,generators,0
-K0,2032,net bond issue,bondholders,kepco,0.43457122
-K0,2032,bond interest,kepco,bondholders,3.61053593
-K0,2033,electricity bills,consumers,kepco,113.93026
-K0,2033,electricity bills,new_users,kepco,14.8190293
+K0,2032,net bond issue,bondholders,kepco,0.610319202
+K0,2032,bond interest,kepco,bondholders,3.60815869
+K0,2033,electricity bills,consumers,kepco,113.928311
+K0,2033,electricity bills,new_users,kepco,14.8187757
 K0,2033,grid for new loads,new_users,kepco,1.4357
-K0,2033,power purchase,kepco,generators,102.806065
+K0,2033,power purchase,kepco,generators,103.090289
 K0,2033,grid support,government,kepco,0
 K0,2033,investment grant,government,generators,0
 K0,2033,interest support,government,generators,0
 K0,2033,bank capital,government,policy_bank,0
 K0,2033,tariff rebate,government,consumers,0
-K0,2033,allowance auction,generators,government,8.77830535
+K0,2033,allowance auction,generators,government,8.31173986
 K0,2033,loan concession,policy_bank,generators,0
 K0,2033,guarantee losses,policy_bank,generators,0
-K0,2033,net bond issue,bondholders,kepco,-0.791355596
-K0,2033,bond interest,kepco,bondholders,3.62791878
-K0,2034,electricity bills,consumers,kepco,114.827283
-K0,2034,electricity bills,new_users,kepco,17.1264146
+K0,2033,net bond issue,bondholders,kepco,-0.749858141
+K0,2033,bond interest,kepco,bondholders,3.63257146
+K0,2034,electricity bills,consumers,kepco,114.847723
+K0,2034,electricity bills,new_users,kepco,17.1294631
 K0,2034,grid for new loads,new_users,kepco,1.4357
-K0,2034,power purchase,kepco,generators,105.129259
+K0,2034,power purchase,kepco,generators,105.351035
 K0,2034,grid support,government,kepco,0
 K0,2034,investment grant,government,generators,0
 K0,2034,interest support,government,generators,0
 K0,2034,bank capital,government,policy_bank,0
 K0,2034,tariff rebate,government,consumers,0
-K0,2034,allowance auction,generators,government,9.1894759
+K0,2034,allowance auction,generators,government,8.51434216
 K0,2034,loan concession,policy_bank,generators,0
 K0,2034,guarantee losses,policy_bank,generators,0
-K0,2034,net bond issue,bondholders,kepco,-1.43963241
-K0,2034,bond interest,kepco,bondholders,3.59626455
-K0,2035,electricity bills,consumers,kepco,115.38175
-K0,2035,electricity bills,new_users,kepco,19.3603837
+K0,2034,net bond issue,bondholders,kepco,-1.46863421
+K0,2034,bond interest,kepco,bondholders,3.60257714
+K0,2035,electricity bills,consumers,kepco,115.387012
+K0,2035,electricity bills,new_users,kepco,19.3612667
 K0,2035,grid for new loads,new_users,kepco,1.4357
-K0,2035,power purchase,kepco,generators,107.444668
+K0,2035,power purchase,kepco,generators,107.605896
 K0,2035,grid support,government,kepco,0
 K0,2035,investment grant,government,generators,0
 K0,2035,interest support,government,generators,0
 K0,2035,bank capital,government,policy_bank,0
 K0,2035,tariff rebate,government,consumers,0
-K0,2035,allowance auction,generators,government,9.60064645
+K0,2035,allowance auction,generators,government,8.71694445
 K0,2035,loan concession,policy_bank,generators,0
 K0,2035,guarantee losses,policy_bank,generators,0
-K0,2035,net bond issue,bondholders,kepco,-1.77063727
-K0,2035,bond interest,kepco,bondholders,3.53867926
+K0,2035,net bond issue,bondholders,kepco,-1.83518368
+K0,2035,bond interest,kepco,bondholders,3.54383177
 K1,2026,electricity bills,consumers,kepco,94.8336023
 K1,2026,electricity bills,new_users,kepco,0
 K1,2026,grid for new loads,new_users,kepco,0.0181
-K1,2026,power purchase,kepco,generators,78.3962129
+K1,2026,power purchase,kepco,generators,78.5247409
 K1,2026,grid support,government,kepco,0
 K1,2026,investment grant,government,generators,0
-K1,2026,interest support,government,generators,0
+K1,2026,interest support,government,generators,0.00805
 K1,2026,bank capital,government,policy_bank,0
 K1,2026,tariff rebate,government,consumers,0
-K1,2026,allowance auction,generators,government,0.24838679
+K1,2026,allowance auction,generators,government,0.250637299
 K1,2026,loan concession,policy_bank,generators,0
 K1,2026,guarantee losses,policy_bank,generators,0
-K1,2026,net bond issue,bondholders,kepco,2.56041614
+K1,2026,net bond issue,bondholders,kepco,2.36128866
 K1,2026,bond interest,kepco,bondholders,2.94114
-K1,2027,electricity bills,consumers,kepco,97.6139083
-K1,2027,electricity bills,new_users,kepco,0.545952865
+K1,2027,electricity bills,consumers,kepco,97.4928829
+K1,2027,electricity bills,new_users,kepco,0.545275973
 K1,2027,grid for new loads,new_users,kepco,0.0236
-K1,2027,power purchase,kepco,generators,84.2569409
+K1,2027,power purchase,kepco,generators,83.7508098
 K1,2027,grid support,government,kepco,0
 K1,2027,investment grant,government,generators,0
-K1,2027,interest support,government,generators,0
+K1,2027,interest support,government,generators,0.00751333333
 K1,2027,bank capital,government,policy_bank,0
 K1,2027,tariff rebate,government,consumers,0
-K1,2027,allowance auction,generators,government,4.16514012
+K1,2027,allowance auction,generators,government,3.539266
 K1,2027,loan concession,policy_bank,generators,0
 K1,2027,guarantee losses,policy_bank,generators,0
-K1,2027,net bond issue,bondholders,kepco,4.79525464
-K1,2027,bond interest,kepco,bondholders,3.04355665
-K1,2028,electricity bills,consumers,kepco,101.76172
-K1,2028,electricity bills,new_users,kepco,2.81182364
+K1,2027,net bond issue,bondholders,kepco,4.1654354
+K1,2027,bond interest,kepco,bondholders,3.03559155
+K1,2028,electricity bills,consumers,kepco,101.258446
+K1,2028,electricity bills,new_users,kepco,2.79791744
 K1,2028,grid for new loads,new_users,kepco,0.7513
-K1,2028,power purchase,kepco,generators,88.143267
+K1,2028,power purchase,kepco,generators,87.9596426
 K1,2028,grid support,government,kepco,0
-K1,2028,investment grant,government,generators,0
-K1,2028,interest support,government,generators,0.0204152522
+K1,2028,investment grant,government,generators,0.915321176
+K1,2028,interest support,government,generators,0.0580341522
 K1,2028,bank capital,government,policy_bank,0
 K1,2028,tariff rebate,government,consumers,0
-K1,2028,allowance auction,generators,government,5.42741139
+K1,2028,allowance auction,generators,government,5.05016614
 K1,2028,loan concession,policy_bank,generators,0
 K1,2028,guarantee losses,policy_bank,generators,0
-K1,2028,net bond issue,bondholders,kepco,3.41348221
-K1,2028,bond interest,kepco,bondholders,3.23536683
-K1,2029,electricity bills,consumers,kepco,105.068415
-K1,2029,electricity bills,new_users,kepco,5.16094886
+K1,2028,net bond issue,bondholders,kepco,3.32882174
+K1,2028,bond interest,kepco,bondholders,3.20220896
+K1,2029,electricity bills,consumers,kepco,104.508662
+K1,2029,electricity bills,new_users,kepco,5.13345385
 K1,2029,grid for new loads,new_users,kepco,0.7567
-K1,2029,power purchase,kepco,generators,91.8930221
+K1,2029,power purchase,kepco,generators,92.0116359
 K1,2029,grid support,government,kepco,0
-K1,2029,investment grant,government,generators,0
-K1,2029,interest support,government,generators,0.0385415216
+K1,2029,investment grant,government,generators,0.864807091
+K1,2029,interest support,government,generators,0.103963315
 K1,2029,bank capital,government,policy_bank,0
 K1,2029,tariff rebate,government,consumers,0
-K1,2029,allowance auction,generators,government,6.54308432
+K1,2029,allowance auction,generators,government,6.3885777
 K1,2029,loan concession,policy_bank,generators,0
 K1,2029,guarantee losses,policy_bank,generators,0
-K1,2029,net bond issue,bondholders,kepco,2.06729596
-K1,2029,bond interest,kepco,bondholders,3.37190612
-K1,2030,electricity bills,consumers,kepco,107.579267
-K1,2030,electricity bills,new_users,kepco,7.53900902
+K1,2029,net bond issue,bondholders,kepco,2.29064655
+K1,2029,bond interest,kepco,bondholders,3.33536183
+K1,2030,electricity bills,consumers,kepco,107.142147
+K1,2030,electricity bills,new_users,kepco,7.5083763
 K1,2030,grid for new loads,new_users,kepco,0.9134
-K1,2030,power purchase,kepco,generators,95.5063175
+K1,2030,power purchase,kepco,generators,95.9069837
 K1,2030,grid support,government,kepco,0
-K1,2030,investment grant,government,generators,0
-K1,2030,interest support,government,generators,0.0544406725
+K1,2030,investment grant,government,generators,0.812293735
+K1,2030,interest support,government,generators,0.145408
 K1,2030,bank capital,government,policy_bank,0
 K1,2030,tariff rebate,government,consumers,0
-K1,2030,allowance auction,generators,government,7.51215892
+K1,2030,allowance auction,generators,government,7.55450068
 K1,2030,loan concession,policy_bank,generators,0
 K1,2030,guarantee losses,policy_bank,generators,0
-K1,2030,net bond issue,bondholders,kepco,1.19968847
-K1,2030,bond interest,kepco,bondholders,3.45459796
-K1,2031,electricity bills,consumers,kepco,109.557944
-K1,2031,electricity bills,new_users,kepco,9.9207033
+K1,2030,net bond issue,bondholders,kepco,1.567184
+K1,2030,bond interest,kepco,bondholders,3.42698769
+K1,2031,electricity bills,consumers,kepco,109.324751
+K1,2031,electricity bills,new_users,kepco,9.8995872
 K1,2031,grid for new loads,new_users,kepco,1.1924
-K1,2031,power purchase,kepco,generators,97.1207542
+K1,2031,power purchase,kepco,generators,97.3697261
 K1,2031,grid support,government,kepco,0
-K1,2031,investment grant,government,generators,8.09448718
-K1,2031,interest support,government,generators,0.29495509
+K1,2031,investment grant,government,generators,8.77169467
+K1,2031,interest support,government,generators,0.430219616
 K1,2031,bank capital,government,policy_bank,0
 K1,2031,tariff rebate,government,consumers,0
-K1,2031,allowance auction,generators,government,7.73546821
+K1,2031,allowance auction,generators,government,7.65338667
 K1,2031,loan concession,policy_bank,generators,0
 K1,2031,guarantee losses,policy_bank,generators,0
-K1,2031,net bond issue,bondholders,kepco,3.38802321
-K1,2031,bond interest,kepco,bondholders,3.5025855
-K1,2032,electricity bills,consumers,kepco,112.755539
-K1,2032,electricity bills,new_users,kepco,12.4644467
+K1,2031,net bond issue,bondholders,kepco,2.64211303
+K1,2031,bond interest,kepco,bondholders,3.48967505
+K1,2032,electricity bills,consumers,kepco,112.102654
+K1,2032,electricity bills,new_users,kepco,12.3922741
 K1,2032,grid for new loads,new_users,kepco,1.2337
-K1,2032,power purchase,kepco,generators,98.722824
+K1,2032,power purchase,kepco,generators,98.8178906
 K1,2032,grid support,government,kepco,0
-K1,2032,investment grant,government,generators,8.14361549
-K1,2032,interest support,government,generators,0.513301947
+K1,2032,investment grant,government,generators,8.88169134
+K1,2032,interest support,government,generators,0.688152631
 K1,2032,bank capital,government,policy_bank,0
 K1,2032,tariff rebate,government,consumers,0
-K1,2032,allowance auction,generators,government,7.9587775
+K1,2032,allowance auction,generators,government,7.75227266
 K1,2032,loan concession,policy_bank,generators,0
 K1,2032,guarantee losses,policy_bank,generators,0
-K1,2032,net bond issue,bondholders,kepco,0.167789859
-K1,2032,bond interest,kepco,bondholders,3.63810643
-K1,2033,electricity bills,consumers,kepco,114.173868
-K1,2033,electricity bills,new_users,kepco,14.8507156
+K1,2032,net bond issue,bondholders,kepco,-0.334577503
+K1,2032,bond interest,kepco,bondholders,3.59535958
+K1,2033,electricity bills,consumers,kepco,113.237387
+K1,2033,electricity bills,new_users,kepco,14.7289065
 K1,2033,grid for new loads,new_users,kepco,1.4357
-K1,2033,power purchase,kepco,generators,100.315157
+K1,2033,power purchase,kepco,generators,100.25439
 K1,2033,grid support,government,kepco,0
-K1,2033,investment grant,government,generators,8.16128859
-K1,2033,interest support,government,generators,0.710313178
+K1,2033,investment grant,government,generators,8.95502533
+K1,2033,interest support,government,generators,0.920199677
 K1,2033,bank capital,government,policy_bank,0
 K1,2033,tariff rebate,government,consumers,0
-K1,2033,allowance auction,generators,government,8.18208679
+K1,2033,allowance auction,generators,government,7.85115864
 K1,2033,loan concession,policy_bank,generators,0
 K1,2033,guarantee losses,policy_bank,generators,0
-K1,2033,net bond issue,bondholders,kepco,-1.55994216
-K1,2033,bond interest,kepco,bondholders,3.64481802
-K1,2034,electricity bills,consumers,kepco,114.658631
-K1,2034,electricity bills,new_users,kepco,17.1012602
+K1,2033,net bond issue,bondholders,kepco,-1.92642072
+K1,2033,bond interest,kepco,bondholders,3.58197648
+K1,2034,electricity bills,consumers,kepco,113.513338
+K1,2034,electricity bills,new_users,kepco,16.9304405
 K1,2034,grid for new loads,new_users,kepco,1.4357
-K1,2034,power purchase,kepco,generators,101.90017
+K1,2034,power purchase,kepco,generators,101.6819
 K1,2034,grid support,government,kepco,0
-K1,2034,investment grant,government,generators,8.15017534
-K1,2034,interest support,government,generators,0.886753996
+K1,2034,investment grant,government,generators,8.99475091
+K1,2034,interest support,government,generators,1.12727641
 K1,2034,bank capital,government,policy_bank,0
 K1,2034,tariff rebate,government,consumers,0
-K1,2034,allowance auction,generators,government,8.40539609
+K1,2034,allowance auction,generators,government,7.95004463
 K1,2034,loan concession,policy_bank,generators,0
 K1,2034,guarantee losses,policy_bank,generators,0
-K1,2034,net bond issue,bondholders,kepco,-2.46359913
-K1,2034,bond interest,kepco,bondholders,3.58242033
-K1,2035,electricity bills,consumers,kepco,114.667014
-K1,2035,electricity bills,new_users,kepco,19.2404552
+K1,2034,net bond issue,bondholders,kepco,-2.75365317
+K1,2034,bond interest,kepco,bondholders,3.50491965
+K1,2035,electricity bills,consumers,kepco,113.354423
+K1,2035,electricity bills,new_users,kepco,19.0202101
 K1,2035,grid for new loads,new_users,kepco,1.4357
-K1,2035,power purchase,kepco,generators,103.480091
+K1,2035,power purchase,kepco,generators,103.10289
 K1,2035,grid support,government,kepco,0
-K1,2035,investment grant,government,generators,8.11265094
-K1,2035,interest support,government,generators,1.0433295
+K1,2035,investment grant,government,generators,9.00359224
+K1,2035,interest support,government,generators,1.31022898
 K1,2035,bank capital,government,policy_bank,0
 K1,2035,tariff rebate,government,consumers,0
-K1,2035,allowance auction,generators,government,8.62870538
+K1,2035,allowance auction,generators,government,8.04893062
 K1,2035,loan concession,policy_bank,generators,0
 K1,2035,guarantee losses,policy_bank,generators,0
-K1,2035,net bond issue,bondholders,kepco,-2.91366816
-K1,2035,bond interest,kepco,bondholders,3.48387637
+K1,2035,net bond issue,bondholders,kepco,-3.16005786
+K1,2035,bond interest,kepco,bondholders,3.39477352
 K2,2026,electricity bills,consumers,kepco,94.8336023
 K2,2026,electricity bills,new_users,kepco,0
 K2,2026,grid for new loads,new_users,kepco,0.0181
-K2,2026,power purchase,kepco,generators,78.3962129
+K2,2026,power purchase,kepco,generators,78.5247409
 K2,2026,grid support,government,kepco,0
 K2,2026,investment grant,government,generators,0
 K2,2026,interest support,government,generators,0
 K2,2026,bank capital,government,policy_bank,0
 K2,2026,tariff rebate,government,consumers,0
-K2,2026,allowance auction,generators,government,0.24838679
-K2,2026,loan concession,policy_bank,generators,0
-K2,2026,guarantee losses,policy_bank,generators,0
-K2,2026,net bond issue,bondholders,kepco,2.56041614
+K2,2026,allowance auction,generators,government,0.250637299
+K2,2026,loan concession,policy_bank,generators,0.004025
+K2,2026,guarantee losses,policy_bank,generators,0.004025
+K2,2026,net bond issue,bondholders,kepco,2.36128866
 K2,2026,bond interest,kepco,bondholders,2.94114
-K2,2027,electricity bills,consumers,kepco,97.6139083
-K2,2027,electricity bills,new_users,kepco,0.545952865
+K2,2027,electricity bills,consumers,kepco,97.4928829
+K2,2027,electricity bills,new_users,kepco,0.545275973
 K2,2027,grid for new loads,new_users,kepco,0.0236
-K2,2027,power purchase,kepco,generators,84.2774353
+K2,2027,power purchase,kepco,generators,83.7713043
 K2,2027,grid support,government,kepco,0
 K2,2027,investment grant,government,generators,0
 K2,2027,interest support,government,generators,0
 K2,2027,bank capital,government,policy_bank,0
 K2,2027,tariff rebate,government,consumers,0
-K2,2027,allowance auction,generators,government,4.16514012
-K2,2027,loan concession,policy_bank,generators,0
+K2,2027,allowance auction,generators,government,3.539266
+K2,2027,loan concession,policy_bank,generators,0.00375666667
 K2,2027,guarantee losses,policy_bank,generators,0
-K2,2027,net bond issue,bondholders,kepco,4.81226502
-K2,2027,bond interest,kepco,bondholders,3.04355665
-K2,2028,electricity bills,consumers,kepco,101.772002
-K2,2028,electricity bills,new_users,kepco,2.81210775
+K2,2027,net bond issue,bondholders,kepco,4.18244579
+K2,2027,bond interest,kepco,bondholders,3.03559155
+K2,2028,electricity bills,consumers,kepco,101.268728
+K2,2028,electricity bills,new_users,kepco,2.79820155
 K2,2028,grid for new loads,new_users,kepco,0.7513
-K2,2028,power purchase,kepco,generators,88.1763893
+K2,2028,power purchase,kepco,generators,88.0132175
 K2,2028,grid support,government,kepco,0
 K2,2028,investment grant,government,generators,0
 K2,2028,interest support,government,generators,0
 K2,2028,bank capital,government,policy_bank,0
 K2,2028,tariff rebate,government,consumers,0
-K2,2028,allowance auction,generators,government,5.42856971
-K2,2028,loan concession,policy_bank,generators,0.00936342197
-K2,2028,guarantee losses,policy_bank,generators,0.00936342197
-K2,2028,net bond issue,bondholders,kepco,3.3945587
-K2,2028,bond interest,kepco,bondholders,3.23604725
-K2,2029,electricity bills,consumers,kepco,105.067624
-K2,2029,electricity bills,new_users,kepco,5.16091002
+K2,2028,allowance auction,generators,government,5.07622193
+K2,2028,loan concession,policy_bank,generators,0.0167367051
+K2,2028,guarantee losses,policy_bank,generators,0.0132304828
+K2,2028,net bond issue,bondholders,kepco,3.13086613
+K2,2028,bond interest,kepco,bondholders,3.20288938
+K2,2029,electricity bills,consumers,kepco,104.401883
+K2,2029,electricity bills,new_users,kepco,5.12820891
 K2,2029,grid for new loads,new_users,kepco,0.7567
-K2,2029,power purchase,kepco,generators,91.939396
+K2,2029,power purchase,kepco,generators,92.1120344
 K2,2029,grid support,government,kepco,0
 K2,2029,investment grant,government,generators,0
 K2,2029,interest support,government,generators,0
 K2,2029,bank capital,government,policy_bank,0
 K2,2029,tariff rebate,government,consumers,0
-K2,2029,allowance auction,generators,government,6.54602468
-K2,2029,loan concession,policy_bank,generators,0.0176770057
-K2,2029,guarantee losses,policy_bank,generators,0.00893781188
-K2,2029,net bond issue,bondholders,kepco,2.0683646
-K2,2029,bond interest,kepco,bondholders,3.37182959
-K2,2030,electricity bills,consumers,kepco,107.579086
-K2,2030,electricity bills,new_users,kepco,7.53899637
+K2,2029,allowance auction,generators,government,6.45805981
+K2,2029,loan concession,policy_bank,generators,0.028250022
+K2,2029,guarantee losses,policy_bank,generators,0.0126290973
+K2,2029,net bond issue,bondholders,kepco,2.22773133
+K2,2029,bond interest,kepco,bondholders,3.32812402
+K2,2030,electricity bills,consumers,kepco,106.997525
+K2,2030,electricity bills,new_users,kepco,7.49824132
 K2,2030,grid for new loads,new_users,kepco,0.9134
-K2,2030,power purchase,kepco,generators,95.5665667
+K2,2030,power purchase,kepco,generators,96.0678056
 K2,2030,grid support,government,kepco,0
 K2,2030,investment grant,government,generators,0
 K2,2030,interest support,government,generators,0
 K2,2030,bank capital,government,policy_bank,0
 K2,2030,tariff rebate,government,consumers,0
-K2,2030,allowance auction,generators,government,7.51750502
-K2,2030,loan concession,policy_bank,generators,0.0250107405
-K2,2030,guarantee losses,policy_bank,generators,0.00851220179
-K2,2030,net bond issue,bondholders,kepco,1.21194387
-K2,2030,bond interest,kepco,bondholders,3.45456418
-K2,2031,electricity bills,consumers,kepco,109.564738
-K2,2031,electricity bills,new_users,kepco,9.92131848
+K2,2030,allowance auction,generators,government,7.68477965
+K2,2030,loan concession,policy_bank,generators,0.0383943989
+K2,2030,guarantee losses,policy_bank,generators,0.0120277117
+K2,2030,net bond issue,bondholders,kepco,1.58880073
+K2,2030,bond interest,kepco,bondholders,3.41723328
+K2,2031,electricity bills,consumers,kepco,109.190692
+K2,2031,electricity bills,new_users,kepco,9.8874478
 K2,2031,grid for new loads,new_users,kepco,1.1924
-K2,2031,power purchase,kepco,generators,97.8106932
+K2,2031,power purchase,kepco,generators,98.2366247
 K2,2031,grid support,government,kepco,0
 K2,2031,investment grant,government,generators,0
 K2,2031,interest support,government,generators,0
 K2,2031,bank capital,government,policy_bank,0
 K2,2031,tariff rebate,government,consumers,0
-K2,2031,allowance auction,generators,government,7.74892216
-K2,2031,loan concession,policy_bank,generators,0.201469405
-K2,2031,guarantee losses,policy_bank,generators,0.178126047
-K2,2031,net bond issue,bondholders,kepco,3.94567963
-K2,2031,bond interest,kepco,bondholders,3.50304193
-K2,2032,electricity bills,consumers,kepco,113.074109
-K2,2032,electricity bills,new_users,kepco,12.4996627
+K2,2031,allowance auction,generators,government,7.7970868
+K2,2031,loan concession,policy_bank,generators,0.243802864
+K2,2031,guarantee losses,policy_bank,generators,0.207968092
+K2,2031,net bond issue,bondholders,kepco,2.98363341
+K2,2031,bond interest,kepco,bondholders,3.48078531
+K2,2032,electricity bills,consumers,kepco,112.157887
+K2,2032,electricity bills,new_users,kepco,12.3983798
 K2,2032,grid for new loads,new_users,kepco,1.2337
-K2,2032,power purchase,kepco,generators,100.045981
+K2,2032,power purchase,kepco,generators,100.398765
 K2,2032,grid support,government,kepco,0
 K2,2032,investment grant,government,generators,0
 K2,2032,interest support,government,generators,0
 K2,2032,bank capital,government,policy_bank,0
 K2,2032,tariff rebate,government,consumers,0
-K2,2032,allowance auction,generators,government,7.98033929
-K2,2032,loan concession,policy_bank,generators,0.363650311
-K2,2032,guarantee losses,policy_bank,generators,0.175612199
-K2,2032,net bond issue,bondholders,kepco,0.98207967
-K2,2032,bond interest,kepco,bondholders,3.66086912
-K2,2033,electricity bills,consumers,kepco,114.94342
-K2,2033,electricity bills,new_users,kepco,14.9508121
+K2,2032,allowance auction,generators,government,7.90939395
+K2,2032,loan concession,policy_bank,generators,0.432707052
+K2,2032,guarantee losses,policy_bank,generators,0.205157712
+K2,2032,net bond issue,bondholders,kepco,0.440736754
+K2,2032,bond interest,kepco,bondholders,3.60013064
+K2,2033,electricity bills,consumers,kepco,113.719098
+K2,2033,electricity bills,new_users,kepco,14.7915632
 K2,2033,grid for new loads,new_users,kepco,1.4357
-K2,2033,power purchase,kepco,generators,102.2728
+K2,2033,power purchase,kepco,generators,102.554505
 K2,2033,grid support,government,kepco,0
 K2,2033,investment grant,government,generators,0
 K2,2033,interest support,government,generators,0
 K2,2033,bank capital,government,policy_bank,0
 K2,2033,tariff rebate,government,consumers,0
-K2,2033,allowance auction,generators,government,8.21175643
-K2,2033,loan concession,policy_bank,generators,0.512505308
-K2,2033,guarantee losses,policy_bank,generators,0.173098352
-K2,2033,net bond issue,bondholders,kepco,-0.620118458
-K2,2033,bond interest,kepco,bondholders,3.70015231
-K2,2034,electricity bills,consumers,kepco,115.944701
-K2,2034,electricity bills,new_users,kepco,17.2930768
+K2,2033,allowance auction,generators,government,8.0217011
+K2,2033,loan concession,policy_bank,generators,0.606207248
+K2,2033,guarantee losses,policy_bank,generators,0.202347333
+K2,2033,net bond issue,bondholders,kepco,-0.927197355
+K2,2033,bond interest,kepco,bondholders,3.61776011
+K2,2034,electricity bills,consumers,kepco,114.540302
+K2,2034,electricity bills,new_users,kepco,17.0836116
 K2,2034,grid for new loads,new_users,kepco,1.4357
-K2,2034,power purchase,kepco,generators,104.491502
+K2,2034,power purchase,kepco,generators,104.70411
 K2,2034,grid support,government,kepco,0
 K2,2034,investment grant,government,generators,0
 K2,2034,interest support,government,generators,0
 K2,2034,bank capital,government,policy_bank,0
 K2,2034,tariff rebate,government,consumers,0
-K2,2034,allowance auction,generators,government,8.44317356
-K2,2034,loan concession,policy_bank,generators,0.648922792
-K2,2034,guarantee losses,policy_bank,generators,0.170584504
-K2,2034,net bond issue,bondholders,kepco,-1.47140829
-K2,2034,bond interest,kepco,bondholders,3.67534757
-K2,2035,electricity bills,consumers,kepco,116.495123
-K2,2035,electricity bills,new_users,kepco,19.5472011
+K2,2034,allowance auction,generators,government,8.13400825
+K2,2034,loan concession,policy_bank,generators,0.765330384
+K2,2034,guarantee losses,policy_bank,generators,0.199536953
+K2,2034,net bond issue,bondholders,kepco,-1.64749143
+K2,2034,bond interest,kepco,bondholders,3.58067222
+K2,2035,electricity bills,consumers,kepco,114.981013
+K2,2035,electricity bills,new_users,kepco,19.2931424
 K2,2035,grid for new loads,new_users,kepco,1.4357
-K2,2035,power purchase,kepco,generators,106.702417
+K2,2035,power purchase,kepco,generators,106.847829
 K2,2035,grid support,government,kepco,0
 K2,2035,investment grant,government,generators,0
 K2,2035,interest support,government,generators,0
 K2,2035,bank capital,government,policy_bank,0
 K2,2035,tariff rebate,government,consumers,0
-K2,2035,allowance auction,generators,government,8.6745907
-K2,2035,loan concession,policy_bank,generators,0.773731928
-K2,2035,guarantee losses,policy_bank,generators,0.168070656
-K2,2035,net bond issue,bondholders,kepco,-1.91005305
-K2,2035,bond interest,kepco,bondholders,3.61649124
+K2,2035,allowance auction,generators,government,8.2463154
+K2,2035,loan concession,policy_bank,generators,0.911034932
+K2,2035,guarantee losses,policy_bank,generators,0.196726573
+K2,2035,net bond issue,bondholders,kepco,-2.01228537
+K2,2035,bond interest,kepco,bondholders,3.51477256
 K3,2026,electricity bills,consumers,kepco,94.8336023
 K3,2026,electricity bills,new_users,kepco,0
 K3,2026,grid for new loads,new_users,kepco,0.0181
-K3,2026,power purchase,kepco,generators,78.3962129
+K3,2026,power purchase,kepco,generators,78.5247409
 K3,2026,grid support,government,kepco,0
 K3,2026,investment grant,government,generators,0
 K3,2026,interest support,government,generators,0
 K3,2026,bank capital,government,policy_bank,0
 K3,2026,tariff rebate,government,consumers,0
-K3,2026,allowance auction,generators,government,0.24838679
+K3,2026,allowance auction,generators,government,0.250637299
 K3,2026,loan concession,policy_bank,generators,0
 K3,2026,guarantee losses,policy_bank,generators,0
-K3,2026,net bond issue,bondholders,kepco,2.56041614
+K3,2026,net bond issue,bondholders,kepco,2.36128866
 K3,2026,bond interest,kepco,bondholders,2.94114
-K3,2027,electricity bills,consumers,kepco,97.6139083
-K3,2027,electricity bills,new_users,kepco,0.545952865
+K3,2027,electricity bills,consumers,kepco,97.4928829
+K3,2027,electricity bills,new_users,kepco,0.545275973
 K3,2027,grid for new loads,new_users,kepco,0.0236
-K3,2027,power purchase,kepco,generators,84.2829475
+K3,2027,power purchase,kepco,generators,83.7768164
 K3,2027,grid support,government,kepco,0
 K3,2027,investment grant,government,generators,0
 K3,2027,interest support,government,generators,0
 K3,2027,bank capital,government,policy_bank,0
 K3,2027,tariff rebate,government,consumers,0
-K3,2027,allowance auction,generators,government,4.16514012
+K3,2027,allowance auction,generators,government,3.539266
 K3,2027,loan concession,policy_bank,generators,0
 K3,2027,guarantee losses,policy_bank,generators,0
-K3,2027,net bond issue,bondholders,kepco,4.8168401
-K3,2027,bond interest,kepco,bondholders,3.04355665
-K3,2028,electricity bills,consumers,kepco,101.774768
-K3,2028,electricity bills,new_users,kepco,2.81218416
+K3,2027,net bond issue,bondholders,kepco,4.18702086
+K3,2027,bond interest,kepco,bondholders,3.03559155
+K3,2028,electricity bills,consumers,kepco,101.271493
+K3,2028,electricity bills,new_users,kepco,2.79827796
 K3,2028,grid for new loads,new_users,kepco,0.7513
-K3,2028,power purchase,kepco,generators,88.1852455
+K3,2028,power purchase,kepco,generators,88.0216772
 K3,2028,grid support,government,kepco,0
 K3,2028,investment grant,government,generators,0
 K3,2028,interest support,government,generators,0
 K3,2028,bank capital,government,policy_bank,0
 K3,2028,tariff rebate,government,consumers,0
-K3,2028,allowance auction,generators,government,5.42953159
+K3,2028,allowance auction,generators,government,5.07641203
 K3,2028,loan concession,policy_bank,generators,0
 K3,2028,guarantee losses,policy_bank,generators,0
-K3,2028,net bond issue,bondholders,kepco,3.36913074
-K3,2028,bond interest,kepco,bondholders,3.23623025
-K3,2029,electricity bills,consumers,kepco,105.055371
-K3,2029,electricity bills,new_users,kepco,5.16030815
+K3,2028,net bond issue,bondholders,kepco,3.12876116
+K3,2028,bond interest,kepco,bondholders,3.20307238
+K3,2029,electricity bills,consumers,kepco,104.403438
+K3,2029,electricity bills,new_users,kepco,5.12828525
 K3,2029,grid for new loads,new_users,kepco,0.7567
-K3,2029,power purchase,kepco,generators,91.9521141
+K3,2029,power purchase,kepco,generators,92.1235683
 K3,2029,grid support,government,kepco,0
 K3,2029,investment grant,government,generators,0
 K3,2029,interest support,government,generators,0
 K3,2029,bank capital,government,policy_bank,0
 K3,2029,tariff rebate,government,consumers,0
-K3,2029,allowance auction,generators,government,6.54846638
+K3,2029,allowance auction,generators,government,6.45856674
 K3,2029,loan concession,policy_bank,generators,0
 K3,2029,guarantee losses,policy_bank,generators,0
-K3,2029,net bond issue,bondholders,kepco,2.05845662
-K3,2029,bond interest,kepco,bondholders,3.37099548
-K3,2030,electricity bills,consumers,kepco,107.56093
-K3,2030,electricity bills,new_users,kepco,7.53772403
+K3,2029,net bond issue,bondholders,kepco,2.22914298
+K3,2029,bond interest,kepco,bondholders,3.32822283
+K3,2030,electricity bills,consumers,kepco,106.999917
+K3,2030,electricity bills,new_users,kepco,7.49840901
 K3,2030,grid for new loads,new_users,kepco,0.9134
-K3,2030,power purchase,kepco,generators,95.5836646
+K3,2030,power purchase,kepco,generators,96.0825404
 K3,2030,grid support,government,kepco,0
 K3,2030,investment grant,government,generators,0
 K3,2030,interest support,government,generators,0
 K3,2030,bank capital,government,policy_bank,0
 K3,2030,tariff rebate,government,consumers,0
-K3,2030,allowance auction,generators,government,7.52194448
+K3,2030,allowance auction,generators,government,7.68573013
 K3,2030,loan concession,policy_bank,generators,0
 K3,2030,guarantee losses,policy_bank,generators,0
-K3,2030,net bond issue,bondholders,kepco,1.21092861
-K3,2030,bond interest,kepco,bondholders,3.45333374
-K3,2031,electricity bills,consumers,kepco,109.545785
-K3,2031,electricity bills,new_users,kepco,9.91960228
+K3,2030,net bond issue,bondholders,kepco,1.5921737
+K3,2030,bond interest,kepco,bondholders,3.41738855
+K3,2031,electricity bills,consumers,kepco,109.195033
+K3,2031,electricity bills,new_users,kepco,9.88784096
 K3,2031,grid for new loads,new_users,kepco,1.1924
-K3,2031,power purchase,kepco,generators,97.8399339
+K3,2031,power purchase,kepco,generators,98.2648333
 K3,2031,grid support,government,kepco,0
 K3,2031,investment grant,government,generators,0
 K3,2031,interest support,government,generators,0
 K3,2031,bank capital,government,policy_bank,0
 K3,2031,tariff rebate,government,consumers,0
-K3,2031,allowance auction,generators,government,7.75521115
+K3,2031,allowance auction,generators,government,7.8023843
 K3,2031,loan concession,policy_bank,generators,0
 K3,2031,guarantee losses,policy_bank,generators,0
-K3,2031,net bond issue,bondholders,kepco,3.99050871
-K3,2031,bond interest,kepco,bondholders,3.50177089
-K3,2032,electricity bills,consumers,kepco,113.079988
-K3,2032,electricity bills,new_users,kepco,12.5003125
+K3,2031,net bond issue,bondholders,kepco,2.97132961
+K3,2031,bond interest,kepco,bondholders,3.48107549
+K3,2032,electricity bills,consumers,kepco,112.155403
+K3,2032,electricity bills,new_users,kepco,12.3981053
 K3,2032,grid for new loads,new_users,kepco,1.2337
-K3,2032,power purchase,kepco,generators,100.087364
+K3,2032,power purchase,kepco,generators,100.440447
 K3,2032,grid support,government,kepco,0
 K3,2032,investment grant,government,generators,0
 K3,2032,interest support,government,generators,0
 K3,2032,bank capital,government,policy_bank,0
 K3,2032,tariff rebate,government,consumers,0
-K3,2032,allowance auction,generators,government,7.98847782
+K3,2032,allowance auction,generators,government,7.91903846
 K3,2032,loan concession,policy_bank,generators,0
 K3,2032,guarantee losses,policy_bank,generators,0
-K3,2032,net bond issue,bondholders,kepco,1.01588454
-K3,2032,bond interest,kepco,bondholders,3.66139124
-K3,2033,electricity bills,consumers,kepco,114.967935
-K3,2033,electricity bills,new_users,kepco,14.9540007
+K3,2032,net bond issue,bondholders,kepco,0.445564062
+K3,2032,bond interest,kepco,bondholders,3.59992868
+K3,2033,electricity bills,consumers,kepco,113.719237
+K3,2033,electricity bills,new_users,kepco,14.7915812
 K3,2033,grid for new loads,new_users,kepco,1.4357
-K3,2033,power purchase,kepco,generators,102.326326
+K3,2033,power purchase,kepco,generators,102.609661
 K3,2033,grid support,government,kepco,0
 K3,2033,investment grant,government,generators,0
 K3,2033,interest support,government,generators,0
 K3,2033,bank capital,government,policy_bank,0
 K3,2033,tariff rebate,government,consumers,0
-K3,2033,allowance auction,generators,government,8.2217445
+K3,2033,allowance auction,generators,government,8.03569263
 K3,2033,loan concession,policy_bank,generators,0
 K3,2033,guarantee losses,policy_bank,generators,0
-K3,2033,net bond issue,bondholders,kepco,-0.592705166
-K3,2033,bond interest,kepco,bondholders,3.70202662
-K3,2034,electricity bills,consumers,kepco,115.984306
-K3,2034,electricity bills,new_users,kepco,17.2989838
+K3,2033,net bond issue,bondholders,kepco,-0.913308629
+K3,2033,bond interest,kepco,bondholders,3.61775124
+K3,2034,electricity bills,consumers,kepco,114.547943
+K3,2034,electricity bills,new_users,kepco,17.0847512
 K3,2034,grid for new loads,new_users,kepco,1.4357
-K3,2034,power purchase,kepco,generators,104.557171
+K3,2034,power purchase,kepco,generators,104.77274
 K3,2034,grid support,government,kepco,0
 K3,2034,investment grant,government,generators,0
 K3,2034,interest support,government,generators,0
 K3,2034,bank capital,government,policy_bank,0
 K3,2034,tariff rebate,government,consumers,0
-K3,2034,allowance auction,generators,government,8.45501117
+K3,2034,allowance auction,generators,government,8.15234679
 K3,2034,loan concession,policy_bank,generators,0
 K3,2034,guarantee losses,policy_bank,generators,0
-K3,2034,net bond issue,bondholders,kepco,-1.44780484
-K3,2034,bond interest,kepco,bondholders,3.67831841
-K3,2035,electricity bills,consumers,kepco,116.547725
-K3,2035,electricity bills,new_users,kepco,19.5560276
+K3,2034,net bond issue,bondholders,kepco,-1.62897933
+K3,2034,bond interest,kepco,bondholders,3.5812189
+K3,2035,electricity bills,consumers,kepco,114.998579
+K3,2035,electricity bills,new_users,kepco,19.2960899
 K3,2035,grid for new loads,new_users,kepco,1.4357
-K3,2035,power purchase,kepco,generators,106.780229
+K3,2035,power purchase,kepco,generators,106.929933
 K3,2035,grid support,government,kepco,0
 K3,2035,investment grant,government,generators,0
 K3,2035,interest support,government,generators,0
 K3,2035,bank capital,government,policy_bank,0
 K3,2035,tariff rebate,government,consumers,0
-K3,2035,allowance auction,generators,government,8.68827784
+K3,2035,allowance auction,generators,government,8.26900096
 K3,2035,loan concession,policy_bank,generators,0
 K3,2035,guarantee losses,policy_bank,generators,0
-K3,2035,net bond issue,bondholders,kepco,-1.88881652
-K3,2035,bond interest,kepco,bondholders,3.62040622
+K3,2035,net bond issue,bondholders,kepco,-1.99157688
+K3,2035,bond interest,kepco,bondholders,3.51605972
 K4,2026,electricity bills,consumers,kepco,94.8336023
 K4,2026,electricity bills,new_users,kepco,0
 K4,2026,grid for new loads,new_users,kepco,0.0181
-K4,2026,power purchase,kepco,generators,78.3962129
+K4,2026,power purchase,kepco,generators,78.5203737
 K4,2026,grid support,government,kepco,0
-K4,2026,investment grant,government,generators,0
-K4,2026,interest support,government,generators,0
+K4,2026,investment grant,government,generators,0.0675089565
+K4,2026,interest support,government,generators,0.00710487461
 K4,2026,bank capital,government,policy_bank,0
 K4,2026,tariff rebate,government,consumers,0
-K4,2026,allowance auction,generators,government,0.24838679
+K4,2026,allowance auction,generators,government,0.250637299
 K4,2026,loan concession,policy_bank,generators,0
 K4,2026,guarantee losses,policy_bank,generators,0
-K4,2026,net bond issue,bondholders,kepco,2.56041614
+K4,2026,net bond issue,bondholders,kepco,2.3576639
 K4,2026,bond interest,kepco,bondholders,2.94114
-K4,2027,electricity bills,consumers,kepco,97.6139083
-K4,2027,electricity bills,new_users,kepco,0.545952865
+K4,2027,electricity bills,consumers,kepco,97.4906798
+K4,2027,electricity bills,new_users,kepco,0.545263651
 K4,2027,grid for new loads,new_users,kepco,0.0236
-K4,2027,power purchase,kepco,generators,84.18941
+K4,2027,power purchase,kepco,generators,83.6789118
 K4,2027,grid support,government,kepco,0
 K4,2027,investment grant,government,generators,0
-K4,2027,interest support,government,generators,0
+K4,2027,interest support,government,generators,0.0066312163
 K4,2027,bank capital,government,policy_bank,0
 K4,2027,tariff rebate,government,consumers,0
-K4,2027,allowance auction,generators,government,4.16514012
+K4,2027,allowance auction,generators,government,3.539266
 K4,2027,loan concession,policy_bank,generators,0
 K4,2027,guarantee losses,policy_bank,generators,0
-K4,2027,net bond issue,bondholders,kepco,4.739204
-K4,2027,bond interest,kepco,bondholders,3.04355665
-K4,2028,electricity bills,consumers,kepco,101.72784
-K4,2028,electricity bills,new_users,kepco,2.81088748
+K4,2027,net bond issue,bondholders,kepco,4.10747843
+K4,2027,bond interest,kepco,bondholders,3.03544656
+K4,2028,electricity bills,consumers,kepco,101.221182
+K4,2028,electricity bills,new_users,kepco,2.79688779
 K4,2028,grid for new loads,new_users,kepco,0.7513
-K4,2028,power purchase,kepco,generators,88.0415736
+K4,2028,power purchase,kepco,generators,87.8983163
 K4,2028,grid support,government,kepco,0
-K4,2028,investment grant,government,generators,0.623992352
-K4,2028,interest support,government,generators,0.0656710997
+K4,2028,investment grant,government,generators,1.18626175
+K4,2028,interest support,government,generators,0.131003822
 K4,2028,bank capital,government,policy_bank,0
 K4,2028,tariff rebate,government,consumers,0
-K4,2028,allowance auction,generators,government,5.38833774
+K4,2028,allowance auction,generators,government,4.99588146
 K4,2028,loan concession,policy_bank,generators,0
 K4,2028,guarantee losses,policy_bank,generators,0
-K4,2028,net bond issue,bondholders,kepco,3.65852848
-K4,2028,bond interest,kepco,bondholders,3.23312481
-K4,2029,electricity bills,consumers,kepco,105.179174
-K4,2029,electricity bills,new_users,kepco,5.16638936
+K4,2028,net bond issue,bondholders,kepco,3.6416071
+K4,2028,bond interest,kepco,bondholders,3.19974569
+K4,2029,electricity bills,consumers,kepco,104.656097
+K4,2029,electricity bills,new_users,kepco,5.14069584
 K4,2029,grid for new loads,new_users,kepco,0.7567
-K4,2029,power purchase,kepco,generators,91.7371402
+K4,2029,power purchase,kepco,generators,91.9227355
 K4,2029,grid support,government,kepco,0
-K4,2029,investment grant,government,generators,0.608323569
-K4,2029,interest support,government,generators,0.12531509
+K4,2029,investment grant,government,generators,1.16042612
+K4,2029,interest support,government,generators,0.244334312
 K4,2029,bank capital,government,policy_bank,0
 K4,2029,tariff rebate,government,consumers,0
-K4,2029,allowance auction,generators,government,6.44389736
+K4,2029,allowance auction,generators,government,6.24381855
 K4,2029,loan concession,policy_bank,generators,0
 K4,2029,guarantee losses,policy_bank,generators,0
-K4,2029,net bond issue,bondholders,kepco,2.14886672
-K4,2029,bond interest,kepco,bondholders,3.37946595
-K4,2030,electricity bills,consumers,kepco,107.738747
-K4,2030,electricity bills,new_users,kepco,7.55018519
+K4,2029,net bond issue,bondholders,kepco,2.42933899
+K4,2029,bond interest,kepco,bondholders,3.34540998
+K4,2030,electricity bills,consumers,kepco,107.371911
+K4,2030,electricity bills,new_users,kepco,7.52447781
 K4,2030,grid for new loads,new_users,kepco,0.9134
-K4,2030,power purchase,kepco,generators,95.276221
+K4,2030,power purchase,kepco,generators,95.75222
 K4,2030,grid support,government,kepco,0
-K4,2030,investment grant,government,generators,0.592654786
-K4,2030,interest support,government,generators,0.179041905
+K4,2030,investment grant,government,generators,1.13459049
+K4,2030,interest support,government,generators,0.346803957
 K4,2030,bank capital,government,policy_bank,0
 K4,2030,tariff rebate,government,consumers,0
-K4,2030,allowance auction,generators,government,7.331819
+K4,2030,allowance auction,generators,government,7.28307727
 K4,2030,loan concession,policy_bank,generators,0
 K4,2030,guarantee losses,policy_bank,generators,0
-K4,2030,net bond issue,bondholders,kepco,1.17587967
-K4,2030,bond interest,kepco,bondholders,3.46542061
-K4,2031,electricity bills,consumers,kepco,109.705793
-K4,2031,electricity bills,new_users,kepco,9.9340913
+K4,2030,net bond issue,bondholders,kepco,1.57870313
+K4,2030,bond interest,kepco,bondholders,3.44258354
+K4,2031,electricity bills,consumers,kepco,109.563839
+K4,2031,electricity bills,new_users,kepco,9.92123713
 K4,2031,grid for new loads,new_users,kepco,1.1924
-K4,2031,power purchase,kepco,generators,97.1058291
+K4,2031,power purchase,kepco,generators,97.42975
 K4,2031,grid support,government,kepco,0
-K4,2031,investment grant,government,generators,3.22214604
-K4,2031,interest support,government,generators,0.505347216
+K4,2031,investment grant,government,generators,3.63119029
+K4,2031,interest support,government,generators,0.704063798
 K4,2031,bank capital,government,policy_bank,0
 K4,2031,tariff rebate,government,consumers,0
-K4,2031,allowance auction,generators,government,7.5137005
+K4,2031,allowance auction,generators,government,7.35064102
 K4,2031,loan concession,policy_bank,generators,0
 K4,2031,guarantee losses,policy_bank,generators,0
-K4,2031,net bond issue,bondholders,kepco,3.36654591
-K4,2031,bond interest,kepco,bondholders,3.5124558
-K4,2032,electricity bills,consumers,kepco,112.893143
-K4,2032,electricity bills,new_users,kepco,12.479658
+K4,2031,net bond issue,bondholders,kepco,2.68848172
+K4,2031,bond interest,kepco,bondholders,3.50573166
+K4,2032,electricity bills,consumers,kepco,112.370505
+K4,2032,electricity bills,new_users,kepco,12.4218834
 K4,2032,grid for new loads,new_users,kepco,1.2337
-K4,2032,power purchase,kepco,generators,98.9298418
+K4,2032,power purchase,kepco,generators,99.1039276
 K4,2032,grid support,government,kepco,0
-K4,2032,investment grant,government,generators,3.17200335
-K4,2032,interest support,government,generators,0.803768023
+K4,2032,investment grant,government,generators,3.5797629
+K4,2032,interest support,government,generators,1.03043398
 K4,2032,bank capital,government,policy_bank,0
 K4,2032,tariff rebate,government,consumers,0
-K4,2032,allowance auction,generators,government,7.69558199
+K4,2032,allowance auction,generators,government,7.41820477
 K4,2032,loan concession,policy_bank,generators,0
 K4,2032,guarantee losses,policy_bank,generators,0
-K4,2032,net bond issue,bondholders,kepco,0.336288134
-K4,2032,bond interest,kepco,bondholders,3.64711764
-K4,2033,electricity bills,consumers,kepco,114.405635
-K4,2033,electricity bills,new_users,kepco,14.8808618
+K4,2032,net bond issue,bondholders,kepco,-0.130428127
+K4,2032,bond interest,kepco,bondholders,3.61327093
+K4,2033,electricity bills,consumers,kepco,113.620513
+K4,2033,electricity bills,new_users,kepco,14.7787402
 K4,2033,grid for new loads,new_users,kepco,1.4357
-K4,2033,power purchase,kepco,generators,100.74863
+K4,2033,power purchase,kepco,generators,100.775032
 K4,2033,grid support,government,kepco,0
-K4,2033,investment grant,government,generators,3.12186067
-K4,2033,interest support,government,generators,1.07465614
+K4,2033,investment grant,government,generators,3.52833551
+K4,2033,interest support,government,generators,1.32627533
 K4,2033,bank capital,government,policy_bank,0
 K4,2033,tariff rebate,government,consumers,0
-K4,2033,allowance auction,generators,government,7.87746349
+K4,2033,allowance auction,generators,government,7.48576852
 K4,2033,loan concession,policy_bank,generators,0
 K4,2033,guarantee losses,policy_bank,generators,0
-K4,2033,net bond issue,bondholders,kepco,-1.28895697
-K4,2033,bond interest,kepco,bondholders,3.66056916
-K4,2034,electricity bills,consumers,kepco,115.039444
-K4,2034,electricity bills,new_users,kepco,17.1580582
+K4,2033,net bond issue,bondholders,kepco,-1.63410631
+K4,2033,bond interest,kepco,bondholders,3.60805381
+K4,2034,electricity bills,consumers,kepco,114.058789
+K4,2034,electricity bills,new_users,kepco,17.0117942
 K4,2034,grid for new loads,new_users,kepco,1.4357
-K4,2034,power purchase,kepco,generators,102.562545
+K4,2034,power purchase,kepco,generators,102.443329
 K4,2034,grid support,government,kepco,0
-K4,2034,investment grant,government,generators,3.07171798
-K4,2034,interest support,government,generators,1.31836338
+K4,2034,investment grant,government,generators,3.47690813
+K4,2034,interest support,government,generators,1.59194868
 K4,2034,bank capital,government,policy_bank,0
 K4,2034,tariff rebate,government,consumers,0
-K4,2034,allowance auction,generators,government,8.05934499
+K4,2034,allowance auction,generators,government,7.55333226
 K4,2034,loan concession,policy_bank,generators,0
 K4,2034,guarantee losses,policy_bank,generators,0
-K4,2034,net bond issue,bondholders,kepco,-2.13997197
-K4,2034,bond interest,kepco,bondholders,3.60901088
-K4,2035,electricity bills,consumers,kepco,115.224181
-K4,2035,electricity bills,new_users,kepco,19.3339446
+K4,2034,net bond issue,bondholders,kepco,-2.4135434
+K4,2034,bond interest,kepco,bondholders,3.54268955
+K4,2035,electricity bills,consumers,kepco,114.08688
+K4,2035,electricity bills,new_users,kepco,19.143112
 K4,2035,grid for new loads,new_users,kepco,1.4357
-K4,2035,power purchase,kepco,generators,104.371917
+K4,2035,power purchase,kepco,generators,104.109066
 K4,2035,grid support,government,kepco,0
-K4,2035,investment grant,government,generators,3.0215753
-K4,2035,interest support,government,generators,1.53524155
+K4,2035,investment grant,government,generators,3.42548074
+K4,2035,interest support,government,generators,1.82781485
 K4,2035,bank capital,government,policy_bank,0
 K4,2035,tariff rebate,government,consumers,0
-K4,2035,allowance auction,generators,government,8.24122648
+K4,2035,allowance auction,generators,government,7.62089601
 K4,2035,loan concession,policy_bank,generators,0
 K4,2035,guarantee losses,policy_bank,generators,0
-K4,2035,net bond issue,bondholders,kepco,-2.56619466
-K4,2035,bond interest,kepco,bondholders,3.523412
+K4,2035,net bond issue,bondholders,kepco,-2.79608621
+K4,2035,bond interest,kepco,bondholders,3.44614782
 K5,2026,electricity bills,consumers,kepco,94.8336023
 K5,2026,electricity bills,new_users,kepco,0
 K5,2026,grid for new loads,new_users,kepco,0.0181
-K5,2026,power purchase,kepco,generators,78.3962129
+K5,2026,power purchase,kepco,generators,78.5247409
 K5,2026,grid support,government,kepco,0.48125
 K5,2026,investment grant,government,generators,0
 K5,2026,interest support,government,generators,0
 K5,2026,bank capital,government,policy_bank,0
 K5,2026,tariff rebate,government,consumers,0
-K5,2026,allowance auction,generators,government,0.24838679
+K5,2026,allowance auction,generators,government,0.250637299
 K5,2026,loan concession,policy_bank,generators,0
 K5,2026,guarantee losses,policy_bank,generators,0
-K5,2026,net bond issue,bondholders,kepco,2.08121146
+K5,2026,net bond issue,bondholders,kepco,1.88208397
 K5,2026,bond interest,kepco,bondholders,2.94114
-K5,2027,electricity bills,consumers,kepco,97.322658
-K5,2027,electricity bills,new_users,kepco,0.544323908
+K5,2027,electricity bills,consumers,kepco,97.2016326
+K5,2027,electricity bills,new_users,kepco,0.543647015
 K5,2027,grid for new loads,new_users,kepco,0.0236
-K5,2027,power purchase,kepco,generators,84.2829475
+K5,2027,power purchase,kepco,generators,83.7768164
 K5,2027,grid support,government,kepco,0.48125
 K5,2027,investment grant,government,generators,0
 K5,2027,interest support,government,generators,0
 K5,2027,bank capital,government,policy_bank,0
 K5,2027,tariff rebate,government,consumers,0
-K5,2027,allowance auction,generators,government,4.16514012
+K5,2027,allowance auction,generators,government,3.539266
 K5,2027,loan concession,policy_bank,generators,0
 K5,2027,guarantee losses,policy_bank,generators,0
-K5,2027,net bond issue,bondholders,kepco,4.56686089
-K5,2027,bond interest,kepco,bondholders,3.02438846
-K5,2028,electricity bills,consumers,kepco,101.328688
-K5,2028,electricity bills,new_users,kepco,2.79985833
+K5,2027,net bond issue,bondholders,kepco,3.93704166
+K5,2027,bond interest,kepco,bondholders,3.01642336
+K5,2028,electricity bills,consumers,kepco,100.825413
+K5,2028,electricity bills,new_users,kepco,2.78595213
 K5,2028,grid for new loads,new_users,kepco,0.7513
-K5,2028,power purchase,kepco,generators,88.1852699
-K5,2028,grid support,government,kepco,0.916694303
+K5,2028,power purchase,kepco,generators,88.0224824
+K5,2028,grid support,government,kepco,0.71943526
 K5,2028,investment grant,government,generators,0
 K5,2028,interest support,government,generators,0
 K5,2028,bank capital,government,policy_bank,0
 K5,2028,tariff rebate,government,consumers,0
-K5,2028,allowance auction,generators,government,5.42737406
+K5,2028,allowance auction,generators,government,5.07403035
 K5,2028,loan concession,policy_bank,generators,0
 K5,2028,guarantee losses,policy_bank,generators,0
-K5,2028,net bond issue,bondholders,kepco,2.88672081
-K5,2028,bond interest,kepco,bondholders,3.20706289
-K5,2029,electricity bills,consumers,kepco,104.318066
-K5,2029,electricity bills,new_users,kepco,5.12409181
+K5,2028,net bond issue,bondholders,kepco,2.85088707
+K5,2028,bond interest,kepco,bondholders,3.17390503
+K5,2029,electricity bills,consumers,kepco,103.787219
+K5,2029,electricity bills,new_users,kepco,5.09801664
 K5,2029,grid for new loads,new_users,kepco,0.7567
-K5,2029,power purchase,kepco,generators,91.9510011
-K5,2029,grid support,government,kepco,0.916694303
+K5,2029,power purchase,kepco,generators,92.1235909
+K5,2029,grid support,government,kepco,0.71943526
 K5,2029,investment grant,government,generators,0
 K5,2029,interest support,government,generators,0
 K5,2029,bank capital,government,policy_bank,0
 K5,2029,tariff rebate,government,consumers,0
-K5,2029,allowance auction,generators,government,6.54298956
+K5,2029,allowance auction,generators,government,6.45221558
 K5,2029,loan concession,policy_bank,generators,0
 K5,2029,guarantee losses,policy_bank,generators,0
-K5,2029,net bond issue,bondholders,kepco,1.82422962
-K5,2029,bond interest,kepco,bondholders,3.32253173
-K5,2030,electricity bills,consumers,kepco,106.678494
-K5,2030,electricity bills,new_users,kepco,7.47588408
+K5,2029,net bond issue,bondholders,kepco,2.10022882
+K5,2029,bond interest,kepco,bondholders,3.28794051
+K5,2030,electricity bills,consumers,kepco,106.301195
+K5,2030,electricity bills,new_users,kepco,7.44944349
 K5,2030,grid for new loads,new_users,kepco,0.9134
-K5,2030,power purchase,kepco,generators,95.5802525
-K5,2030,grid support,government,kepco,0.916694303
+K5,2030,power purchase,kepco,generators,96.0801927
+K5,2030,grid support,government,kepco,0.71943526
 K5,2030,investment grant,government,generators,0
 K5,2030,interest support,government,generators,0
 K5,2030,bank capital,government,policy_bank,0
 K5,2030,tariff rebate,government,consumers,0
-K5,2030,allowance auction,generators,government,7.51198662
+K5,2030,allowance auction,generators,government,7.67382171
 K5,2030,loan concession,policy_bank,generators,0
 K5,2030,guarantee losses,policy_bank,generators,0
-K5,2030,net bond issue,bondholders,kepco,1.11234096
-K5,2030,bond interest,kepco,bondholders,3.39550091
-K5,2031,electricity bills,consumers,kepco,108.596601
-K5,2031,electricity bills,new_users,kepco,9.8336516
+K5,2030,net bond issue,bondholders,kepco,1.54373544
+K5,2030,bond interest,kepco,bondholders,3.37194966
+K5,2031,electricity bills,consumers,kepco,108.460322
+K5,2031,electricity bills,new_users,kepco,9.82131129
 K5,2031,grid for new loads,new_users,kepco,1.1924
-K5,2031,power purchase,kepco,generators,97.8291574
-K5,2031,grid support,government,kepco,5.49499598
+K5,2031,power purchase,kepco,generators,98.256883
+K5,2031,grid support,government,kepco,4.84961647
 K5,2031,investment grant,government,generators,0
 K5,2031,interest support,government,generators,0
 K5,2031,bank capital,government,policy_bank,0
 K5,2031,tariff rebate,government,consumers,0
-K5,2031,allowance auction,generators,government,7.74000531
+K5,2031,allowance auction,generators,government,7.74040883
 K5,2031,loan concession,policy_bank,generators,0
 K5,2031,guarantee losses,policy_bank,generators,0
-K5,2031,net bond issue,bondholders,kepco,-0.407965585
-K5,2031,bond interest,kepco,bondholders,3.43999455
-K5,2032,electricity bills,consumers,kepco,109.661032
-K5,2032,electricity bills,new_users,kepco,12.1223675
+K5,2031,net bond issue,bondholders,kepco,-0.232263719
+K5,2031,bond interest,kepco,bondholders,3.43369908
+K5,2032,electricity bills,consumers,kepco,109.621338
+K5,2032,electricity bills,new_users,kepco,12.1179796
 K5,2032,grid for new loads,new_users,kepco,1.2337
-K5,2032,power purchase,kepco,generators,100.069223
-K5,2032,grid support,government,kepco,5.49499598
+K5,2032,power purchase,kepco,generators,100.426894
+K5,2032,grid support,government,kepco,4.84961647
 K5,2032,investment grant,government,generators,0
 K5,2032,interest support,government,generators,0
 K5,2032,bank capital,government,policy_bank,0
 K5,2032,tariff rebate,government,consumers,0
-K5,2032,allowance auction,generators,government,7.96802401
+K5,2032,allowance auction,generators,government,7.80699595
 K5,2032,loan concession,policy_bank,generators,0
 K5,2032,guarantee losses,policy_bank,generators,0
-K5,2032,net bond issue,bondholders,kepco,-1.22021936
-K5,2032,bond interest,kepco,bondholders,3.42367593
-K5,2033,electricity bills,consumers,kepco,110.280623
-K5,2033,electricity bills,new_users,kepco,14.3443172
+K5,2032,net bond issue,bondholders,kepco,-1.18192183
+K5,2032,bond interest,kepco,bondholders,3.42440853
+K5,2033,electricity bills,consumers,kepco,110.261497
+K5,2033,electricity bills,new_users,kepco,14.3418294
 K5,2033,grid for new loads,new_users,kepco,1.4357
-K5,2033,power purchase,kepco,generators,102.300821
-K5,2033,grid support,government,kepco,5.49499598
+K5,2033,power purchase,kepco,generators,102.590506
+K5,2033,grid support,government,kepco,4.84961647
 K5,2033,investment grant,government,generators,0
 K5,2033,interest support,government,generators,0
 K5,2033,bank capital,government,policy_bank,0
 K5,2033,tariff rebate,government,consumers,0
-K5,2033,allowance auction,generators,government,8.1960427
+K5,2033,allowance auction,generators,government,7.87358307
 K5,2033,loan concession,policy_bank,generators,0
 K5,2033,guarantee losses,policy_bank,generators,0
-K5,2033,net bond issue,bondholders,kepco,-1.64183538
-K5,2033,bond interest,kepco,bondholders,3.37486715
-K5,2034,electricity bills,consumers,kepco,110.6759
-K5,2034,electricity bills,new_users,kepco,16.5072384
+K5,2033,net bond issue,bondholders,kepco,-1.67566965
+K5,2033,bond interest,kepco,bondholders,3.37713166
+K5,2034,electricity bills,consumers,kepco,110.638278
+K5,2034,electricity bills,new_users,kepco,16.5016272
 K5,2034,grid for new loads,new_users,kepco,1.4357
-K5,2034,power purchase,kepco,generators,104.524301
-K5,2034,grid support,government,kepco,5.49499598
+K5,2034,power purchase,kepco,generators,104.747981
+K5,2034,grid support,government,kepco,4.84961647
 K5,2034,investment grant,government,generators,0
 K5,2034,interest support,government,generators,0
 K5,2034,bank capital,government,policy_bank,0
 K5,2034,tariff rebate,government,consumers,0
-K5,2034,allowance auction,generators,government,8.4240614
+K5,2034,allowance auction,generators,government,7.94017019
 K5,2034,loan concession,policy_bank,generators,0
 K5,2034,guarantee losses,policy_bank,generators,0
-K5,2034,net bond issue,bondholders,kepco,-1.84901165
-K5,2034,bond interest,kepco,bondholders,3.30919374
-K5,2035,electricity bills,consumers,kepco,110.965114
-K5,2035,electricity bills,new_users,kepco,18.619298
+K5,2034,net bond issue,bondholders,kepco,-1.91913573
+K5,2034,bond interest,kepco,bondholders,3.31010487
+K5,2035,electricity bills,consumers,kepco,110.889795
+K5,2035,electricity bills,new_users,kepco,18.60666
 K5,2035,grid for new loads,new_users,kepco,1.4357
-K5,2035,power purchase,kepco,generators,106.739995
-K5,2035,grid support,government,kepco,5.49499598
+K5,2035,power purchase,kepco,generators,106.899572
+K5,2035,grid support,government,kepco,4.84961647
 K5,2035,investment grant,government,generators,0
 K5,2035,interest support,government,generators,0
 K5,2035,bank capital,government,policy_bank,0
 K5,2035,tariff rebate,government,consumers,0
-K5,2035,allowance auction,generators,government,8.65208009
+K5,2035,allowance auction,generators,government,8.00675732
 K5,2035,loan concession,policy_bank,generators,0
 K5,2035,guarantee losses,policy_bank,generators,0
-K5,2035,net bond issue,bondholders,kepco,-1.93928194
-K5,2035,bond interest,kepco,bondholders,3.23523327
+K5,2035,net bond issue,bondholders,kepco,-2.02614615
+K5,2035,bond interest,kepco,bondholders,3.23333944
 K6,2026,electricity bills,consumers,kepco,94.8336023
 K6,2026,electricity bills,new_users,kepco,0
 K6,2026,grid for new loads,new_users,kepco,0.0181
-K6,2026,power purchase,kepco,generators,78.3962129
+K6,2026,power purchase,kepco,generators,78.5247409
 K6,2026,grid support,government,kepco,0
 K6,2026,investment grant,government,generators,0
 K6,2026,interest support,government,generators,0
 K6,2026,bank capital,government,policy_bank,0
 K6,2026,tariff rebate,government,consumers,0
-K6,2026,allowance auction,generators,government,0.24838679
+K6,2026,allowance auction,generators,government,0.250637299
 K6,2026,loan concession,policy_bank,generators,0
 K6,2026,guarantee losses,policy_bank,generators,0
-K6,2026,net bond issue,bondholders,kepco,2.56041614
+K6,2026,net bond issue,bondholders,kepco,2.36128866
 K6,2026,bond interest,kepco,bondholders,2.94114
-K6,2027,electricity bills,consumers,kepco,97.6139083
-K6,2027,electricity bills,new_users,kepco,0.545952865
+K6,2027,electricity bills,consumers,kepco,97.4928829
+K6,2027,electricity bills,new_users,kepco,0.545275973
 K6,2027,grid for new loads,new_users,kepco,0.0236
-K6,2027,power purchase,kepco,generators,85.3449114
+K6,2027,power purchase,kepco,generators,85.5123239
 K6,2027,grid support,government,kepco,0
 K6,2027,investment grant,government,generators,0
 K6,2027,interest support,government,generators,0
 K6,2027,bank capital,government,policy_bank,0
 K6,2027,tariff rebate,government,consumers,0
-K6,2027,allowance auction,generators,government,5.26122963
+K6,2027,allowance auction,generators,government,5.30889901
 K6,2027,loan concession,policy_bank,generators,0
 K6,2027,guarantee losses,policy_bank,generators,0
-K6,2027,net bond issue,bondholders,kepco,5.7782719
-K6,2027,bond interest,kepco,bondholders,3.04355665
-K6,2028,electricity bills,consumers,kepco,102.355914
-K6,2028,electricity bills,new_users,kepco,2.82824207
+K6,2027,net bond issue,bondholders,kepco,5.76961144
+K6,2027,bond interest,kepco,bondholders,3.03559155
+K6,2028,electricity bills,consumers,kepco,102.228105
+K6,2028,electricity bills,new_users,kepco,2.82471052
 K6,2028,grid for new loads,new_users,kepco,0.7513
-K6,2028,power purchase,kepco,generators,88.825979
+K6,2028,power purchase,kepco,generators,89.1625456
 K6,2028,grid support,government,kepco,0
 K6,2028,investment grant,government,generators,0
 K6,2028,interest support,government,generators,0
 K6,2028,bank capital,government,policy_bank,0
 K6,2028,tariff rebate,government,consumers,0
-K6,2028,allowance auction,generators,government,6.12323336
+K6,2028,allowance auction,generators,government,6.14786104
 K6,2028,loan concession,policy_bank,generators,0
 K6,2028,guarantee losses,policy_bank,generators,0
-K6,2028,net bond issue,bondholders,kepco,3.50596123
-K6,2028,bond interest,kepco,bondholders,3.27468752
-K6,2029,electricity bills,consumers,kepco,105.724865
-K6,2029,electricity bills,new_users,kepco,5.19319361
+K6,2028,net bond issue,bondholders,kepco,3.73202185
+K6,2028,bond interest,kepco,bondholders,3.266376
+K6,2029,electricity bills,consumers,kepco,105.729269
+K6,2029,electricity bills,new_users,kepco,5.19340995
 K6,2029,grid for new loads,new_users,kepco,0.7567
-K6,2029,power purchase,kepco,generators,92.2053799
+K6,2029,power purchase,kepco,generators,92.7008642
 K6,2029,grid support,government,kepco,0
 K6,2029,investment grant,government,generators,0
 K6,2029,interest support,government,generators,0
 K6,2029,bank capital,government,policy_bank,0
 K6,2029,tariff rebate,government,consumers,0
-K6,2029,allowance auction,generators,government,6.87354312
+K6,2029,allowance auction,generators,government,6.86289825
 K6,2029,loan concession,policy_bank,generators,0
 K6,2029,guarantee losses,policy_bank,generators,0
-K6,2029,net bond issue,bondholders,kepco,1.79064273
-K6,2029,bond interest,kepco,bondholders,3.41492597
-K6,2030,electricity bills,consumers,kepco,108.083356
-K6,2030,electricity bills,new_users,kepco,7.57433491
+K6,2029,net bond issue,bondholders,kepco,2.04430802
+K6,2029,bond interest,kepco,bondholders,3.41565688
+K6,2030,electricity bills,consumers,kepco,108.235027
+K6,2030,electricity bills,new_users,kepco,7.5849638
 K6,2030,grid for new loads,new_users,kepco,0.9134
-K6,2030,power purchase,kepco,generators,95.4832255
+K6,2030,power purchase,kepco,generators,96.1273303
 K6,2030,grid support,government,kepco,0
 K6,2030,investment grant,government,generators,0
 K6,2030,interest support,government,generators,0
 K6,2030,bank capital,government,policy_bank,0
 K6,2030,tariff rebate,government,consumers,0
-K6,2030,allowance auction,generators,government,7.51215892
+K6,2030,allowance auction,generators,government,7.45401061
 K6,2030,loan concession,policy_bank,generators,0
 K6,2030,guarantee losses,policy_bank,generators,0
-K6,2030,net bond issue,bondholders,kepco,0.759329195
-K6,2030,bond interest,kepco,bondholders,3.48655168
-K6,2031,electricity bills,consumers,kepco,109.817437
-K6,2031,electricity bills,new_users,kepco,9.94420093
+K6,2030,net bond issue,bondholders,kepco,1.01494317
+K6,2030,bond interest,kepco,bondholders,3.4974292
+K6,2031,electricity bills,consumers,kepco,110.116439
+K6,2031,electricity bills,new_users,kepco,9.97127622
 K6,2031,grid for new loads,new_users,kepco,1.1924
-K6,2031,power purchase,kepco,generators,98.277594
+K6,2031,power purchase,kepco,generators,98.7912702
 K6,2031,grid support,government,kepco,0
 K6,2031,investment grant,government,generators,0
 K6,2031,interest support,government,generators,0
 K6,2031,bank capital,government,policy_bank,0
 K6,2031,tariff rebate,government,consumers,0
-K6,2031,allowance auction,generators,government,8.34817042
+K6,2031,allowance auction,generators,government,8.17021544
 K6,2031,loan concession,policy_bank,generators,0
 K6,2031,guarantee losses,policy_bank,generators,0
-K6,2031,net bond issue,bondholders,kepco,4.16142919
-K6,2031,bond interest,kepco,bondholders,3.51692485
-K6,2032,electricity bills,consumers,kepco,113.450407
-K6,2032,electricity bills,new_users,kepco,12.5412601
+K6,2031,net bond issue,bondholders,kepco,3.14392975
+K6,2031,bond interest,kepco,bondholders,3.53802693
+K6,2032,electricity bills,consumers,kepco,113.184248
+K6,2032,electricity bills,new_users,kepco,12.5118379
 K6,2032,grid for new loads,new_users,kepco,1.2337
-K6,2032,power purchase,kepco,generators,101.097944
+K6,2032,power purchase,kepco,generators,101.466292
 K6,2032,grid support,government,kepco,0
 K6,2032,investment grant,government,generators,0
 K6,2032,interest support,government,generators,0
 K6,2032,bank capital,government,policy_bank,0
 K6,2032,tariff rebate,government,consumers,0
-K6,2032,allowance auction,generators,government,9.21900249
+K6,2032,allowance auction,generators,government,8.90418086
 K6,2032,loan concession,policy_bank,generators,0
 K6,2032,guarantee losses,policy_bank,generators,0
-K6,2032,net bond issue,bondholders,kepco,1.5722781
-K6,2032,bond interest,kepco,bondholders,3.68338202
-K6,2033,electricity bills,consumers,kepco,115.6483
-K6,2033,electricity bills,new_users,kepco,15.0424966
+K6,2032,net bond issue,bondholders,kepco,0.921829166
+K6,2032,bond interest,kepco,bondholders,3.66378412
+K6,2033,electricity bills,consumers,kepco,115.021763
+K6,2033,electricity bills,new_users,kepco,14.9610022
 K6,2033,grid for new loads,new_users,kepco,1.4357
-K6,2033,power purchase,kepco,generators,103.944646
+K6,2033,power purchase,kepco,generators,104.152674
 K6,2033,grid support,government,kepco,0
 K6,2033,investment grant,government,generators,0
 K6,2033,interest support,government,generators,0
 K6,2033,bank capital,government,policy_bank,0
 K6,2033,tariff rebate,government,consumers,0
-K6,2033,allowance auction,generators,government,10.1246551
+K6,2033,allowance auction,generators,government,9.65590687
 K6,2033,loan concession,policy_bank,generators,0
 K6,2033,guarantee losses,policy_bank,generators,0
-K6,2033,net bond issue,bondholders,kepco,0.189685621
-K6,2033,bond interest,kepco,bondholders,3.74627314
-K6,2034,electricity bills,consumers,kepco,117.095128
-K6,2034,electricity bills,new_users,kepco,17.4646622
+K6,2033,net bond issue,bondholders,kepco,-0.267611564
+K6,2033,bond interest,kepco,bondholders,3.70065728
+K6,2034,electricity bills,consumers,kepco,116.214334
+K6,2034,electricity bills,new_users,kepco,17.3332923
 K6,2034,grid for new loads,new_users,kepco,1.4357
-K6,2034,power purchase,kepco,generators,106.818052
+K6,2034,power purchase,kepco,generators,106.850681
 K6,2034,grid support,government,kepco,0
 K6,2034,investment grant,government,generators,0
 K6,2034,interest support,government,generators,0
 K6,2034,bank capital,government,policy_bank,0
 K6,2034,tariff rebate,government,consumers,0
-K6,2034,allowance auction,generators,government,11.0651283
+K6,2034,allowance auction,generators,government,10.4253935
 K6,2034,loan concession,policy_bank,generators,0
 K6,2034,guarantee losses,policy_bank,generators,0
-K6,2034,net bond issue,bondholders,kepco,-0.527632303
-K6,2034,bond interest,kepco,bondholders,3.75386056
-K6,2035,electricity bills,consumers,kepco,118.160301
-K6,2035,electricity bills,new_users,kepco,19.8266083
+K6,2034,net bond issue,bondholders,kepco,-0.887784199
+K6,2034,bond interest,kepco,bondholders,3.68995282
+K6,2035,electricity bills,consumers,kepco,117.077997
+K6,2035,electricity bills,new_users,kepco,19.6450041
 K6,2035,grid for new loads,new_users,kepco,1.4357
-K6,2035,power purchase,kepco,generators,109.718491
+K6,2035,power purchase,kepco,generators,109.560564
 K6,2035,grid support,government,kepco,0
 K6,2035,investment grant,government,generators,0
 K6,2035,interest support,government,generators,0
 K6,2035,bank capital,government,policy_bank,0
 K6,2035,tariff rebate,government,consumers,0
-K6,2035,allowance auction,generators,government,12.0404221
+K6,2035,allowance auction,generators,government,11.2126407
 K6,2035,loan concession,policy_bank,generators,0
 K6,2035,guarantee losses,policy_bank,generators,0
-K6,2035,net bond issue,bondholders,kepco,-0.879570348
-K6,2035,bond interest,kepco,bondholders,3.73275527
+K6,2035,net bond issue,bondholders,kepco,-1.19541655
+K6,2035,bond interest,kepco,bondholders,3.65444145
 K7,2026,electricity bills,consumers,kepco,94.8336023
 K7,2026,electricity bills,new_users,kepco,0
 K7,2026,grid for new loads,new_users,kepco,0.0181
-K7,2026,power purchase,kepco,generators,78.3962129
+K7,2026,power purchase,kepco,generators,78.5247409
 K7,2026,grid support,government,kepco,0
 K7,2026,investment grant,government,generators,0
 K7,2026,interest support,government,generators,0
 K7,2026,bank capital,government,policy_bank,0
 K7,2026,tariff rebate,government,consumers,0
-K7,2026,allowance auction,generators,government,0.24838679
+K7,2026,allowance auction,generators,government,0.250637299
 K7,2026,loan concession,policy_bank,generators,0
 K7,2026,guarantee losses,policy_bank,generators,0
-K7,2026,net bond issue,bondholders,kepco,2.56041614
+K7,2026,net bond issue,bondholders,kepco,2.36128866
 K7,2026,bond interest,kepco,bondholders,2.94114
-K7,2027,electricity bills,consumers,kepco,98.6478269
-K7,2027,electricity bills,new_users,kepco,0.551735554
+K7,2027,electricity bills,consumers,kepco,98.446118
+K7,2027,electricity bills,new_users,kepco,0.5506074
 K7,2027,grid for new loads,new_users,kepco,0.0236
-K7,2027,power purchase,kepco,generators,85.3449114
+K7,2027,power purchase,kepco,generators,85.5123239
 K7,2027,grid support,government,kepco,0
 K7,2027,investment grant,government,generators,0
 K7,2027,interest support,government,generators,0
 K7,2027,bank capital,government,policy_bank,0
-K7,2027,tariff rebate,government,consumers,0.38771951
-K7,2027,allowance auction,generators,government,5.26122963
+K7,2027,tariff rebate,government,consumers,0.357463162
+K7,2027,allowance auction,generators,government,5.30889901
 K7,2027,loan concession,policy_bank,generators,0
 K7,2027,guarantee losses,policy_bank,generators,0
-K7,2027,net bond issue,bondholders,kepco,4.83531804
-K7,2027,bond interest,kepco,bondholders,3.04355665
-K7,2028,electricity bills,consumers,kepco,104.781589
-K7,2028,electricity bills,new_users,kepco,2.89526699
+K7,2027,net bond issue,bondholders,kepco,4.83188183
+K7,2027,bond interest,kepco,bondholders,3.03559155
+K7,2028,electricity bills,consumers,kepco,104.573837
+K7,2028,electricity bills,new_users,kepco,2.8895265
 K7,2028,grid for new loads,new_users,kepco,0.7513
-K7,2028,power purchase,kepco,generators,88.825979
+K7,2028,power purchase,kepco,generators,89.1625456
 K7,2028,grid support,government,kepco,0
 K7,2028,investment grant,government,generators,0
 K7,2028,interest support,government,generators,0
 K7,2028,bank capital,government,policy_bank,0
-K7,2028,tariff rebate,government,consumers,1.12336964
-K7,2028,allowance auction,generators,government,6.12323336
+K7,2028,tariff rebate,government,consumers,1.09220681
+K7,2028,allowance auction,generators,government,6.14786104
 K7,2028,loan concession,policy_bank,generators,0
 K7,2028,guarantee losses,policy_bank,generators,0
-K7,2028,net bond issue,bondholders,kepco,1.40571397
-K7,2028,bond interest,kepco,bondholders,3.23696937
-K7,2029,electricity bills,consumers,kepco,107.492631
-K7,2029,electricity bills,new_users,kepco,5.28002607
+K7,2028,net bond issue,bondholders,kepco,1.70013418
+K7,2028,bond interest,kepco,bondholders,3.22886682
+K7,2029,electricity bills,consumers,kepco,107.572749
+K7,2029,electricity bills,new_users,kepco,5.28396149
 K7,2029,grid for new loads,new_users,kepco,0.7567
-K7,2029,power purchase,kepco,generators,92.2053799
+K7,2029,power purchase,kepco,generators,92.7008642
 K7,2029,grid support,government,kepco,0
 K7,2029,investment grant,government,generators,0
 K7,2029,interest support,government,generators,0
 K7,2029,bank capital,government,policy_bank,0
-K7,2029,tariff rebate,government,consumers,1.3456117
-K7,2029,allowance auction,generators,government,6.87354312
+K7,2029,tariff rebate,government,consumers,1.35762948
+K7,2029,allowance auction,generators,government,6.86289825
 K7,2029,loan concession,policy_bank,generators,0
 K7,2029,guarantee losses,policy_bank,generators,0
-K7,2029,net bond issue,bondholders,kepco,0.150291855
-K7,2029,bond interest,kepco,bondholders,3.29319793
-K7,2030,electricity bills,consumers,kepco,108.979369
-K7,2030,electricity bills,new_users,kepco,7.6371263
+K7,2029,net bond issue,bondholders,kepco,0.340470467
+K7,2029,bond interest,kepco,bondholders,3.29687219
+K7,2030,electricity bills,consumers,kepco,109.244434
+K7,2030,electricity bills,new_users,kepco,7.6557017
 K7,2030,grid for new loads,new_users,kepco,0.9134
-K7,2030,power purchase,kepco,generators,95.4832255
+K7,2030,power purchase,kepco,generators,96.1273303
 K7,2030,grid support,government,kepco,0
 K7,2030,investment grant,government,generators,0
 K7,2030,interest support,government,generators,0
 K7,2030,bank capital,government,policy_bank,0
-K7,2030,tariff rebate,government,consumers,1.38420826
-K7,2030,allowance auction,generators,government,7.51215892
+K7,2030,tariff rebate,government,consumers,1.423968
+K7,2030,allowance auction,generators,government,7.45401061
 K7,2030,loan concession,policy_bank,generators,0
 K7,2030,guarantee losses,policy_bank,generators,0
-K7,2030,net bond issue,bondholders,kepco,-0.191972632
-K7,2030,bond interest,kepco,bondholders,3.2992096
-K7,2031,electricity bills,consumers,kepco,110.109877
-K7,2031,electricity bills,new_users,kepco,9.97068193
+K7,2030,net bond issue,bondholders,kepco,-0.0367360033
+K7,2030,bond interest,kepco,bondholders,3.31049101
+K7,2031,electricity bills,consumers,kepco,110.525411
+K7,2031,electricity bills,new_users,kepco,10.0083095
 K7,2031,grid for new loads,new_users,kepco,1.1924
-K7,2031,power purchase,kepco,generators,98.277594
+K7,2031,power purchase,kepco,generators,98.7912702
 K7,2031,grid support,government,kepco,0
 K7,2031,investment grant,government,generators,0
 K7,2031,interest support,government,generators,0
 K7,2031,bank capital,government,policy_bank,0
-K7,2031,tariff rebate,government,consumers,1.3735614
-K7,2031,allowance auction,generators,government,8.34817042
+K7,2031,tariff rebate,government,consumers,1.43589158
+K7,2031,allowance auction,generators,government,8.17021544
 K7,2031,loan concession,policy_bank,generators,0
 K7,2031,guarantee losses,policy_bank,generators,0
-K7,2031,net bond issue,bondholders,kepco,3.70964813
-K7,2031,bond interest,kepco,bondholders,3.2915307
-K7,2032,electricity bills,consumers,kepco,114.876118
-K7,2032,electricity bills,new_users,kepco,12.6988639
+K7,2031,net bond issue,bondholders,kepco,2.58367129
+K7,2031,bond interest,kepco,bondholders,3.30902157
+K7,2032,electricity bills,consumers,kepco,114.247679
+K7,2032,electricity bills,new_users,kepco,12.6293938
 K7,2032,grid for new loads,new_users,kepco,1.2337
-K7,2032,power purchase,kepco,generators,101.097944
+K7,2032,power purchase,kepco,generators,101.466292
 K7,2032,grid support,government,kepco,0
 K7,2032,investment grant,government,generators,0
 K7,2032,interest support,government,generators,0
 K7,2032,bank capital,government,policy_bank,0
-K7,2032,tariff rebate,government,consumers,1.90827463
-K7,2032,allowance auction,generators,government,9.21900249
+K7,2032,tariff rebate,government,consumers,1.81400882
+K7,2032,allowance auction,generators,government,8.90418086
 K7,2032,loan concession,policy_bank,generators,0
 K7,2032,guarantee losses,policy_bank,generators,0
-K7,2032,net bond issue,bondholders,kepco,0.0560504514
-K7,2032,bond interest,kepco,bondholders,3.43991662
-K7,2033,electricity bills,consumers,kepco,116.27854
-K7,2033,electricity bills,new_users,kepco,15.1244725
+K7,2032,net bond issue,bondholders,kepco,-0.267064614
+K7,2032,bond interest,kepco,bondholders,3.41236842
+K7,2033,electricity bills,consumers,kepco,115.346934
+K7,2033,electricity bills,new_users,kepco,15.0032975
 K7,2033,grid for new loads,new_users,kepco,1.4357
-K7,2033,power purchase,kepco,generators,103.944646
+K7,2033,power purchase,kepco,generators,104.152674
 K7,2033,grid support,government,kepco,0
 K7,2033,investment grant,government,generators,0
 K7,2033,interest support,government,generators,0
 K7,2033,bank capital,government,policy_bank,0
-K7,2033,tariff rebate,government,consumers,1.93841497
-K7,2033,allowance auction,generators,government,10.1246551
+K7,2033,tariff rebate,government,consumers,1.79867405
+K7,2033,allowance auction,generators,government,9.65590687
 K7,2033,loan concession,policy_bank,generators,0
 K7,2033,guarantee losses,policy_bank,generators,0
-K7,2033,net bond issue,bondholders,kepco,-0.653868342
-K7,2033,bond interest,kepco,bondholders,3.44215864
-K7,2034,electricity bills,consumers,kepco,117.04169
-K7,2034,electricity bills,new_users,kepco,17.4566919
+K7,2033,net bond issue,bondholders,kepco,-0.820754441
+K7,2033,bond interest,kepco,bondholders,3.40168583
+K7,2034,electricity bills,consumers,kepco,115.949037
+K7,2034,electricity bills,new_users,kepco,17.2937234
 K7,2034,grid for new loads,new_users,kepco,1.4357
-K7,2034,power purchase,kepco,generators,106.818052
+K7,2034,power purchase,kepco,generators,106.850681
 K7,2034,grid support,government,kepco,0
 K7,2034,investment grant,government,generators,0
 K7,2034,interest support,government,generators,0
 K7,2034,bank capital,government,policy_bank,0
-K7,2034,tariff rebate,government,consumers,1.87266456
-K7,2034,allowance auction,generators,government,11.0651283
+K7,2034,tariff rebate,government,consumers,1.70876654
+K7,2034,allowance auction,generators,government,10.4253935
 K7,2034,loan concession,policy_bank,generators,0
 K7,2034,guarantee losses,policy_bank,generators,0
-K7,2034,net bond issue,bondholders,kepco,-0.757084368
-K7,2034,bond interest,kepco,bondholders,3.4160039
-K7,2035,electricity bills,consumers,kepco,117.716101
-K7,2035,electricity bills,new_users,kepco,19.7520742
+K7,2034,net bond issue,bondholders,kepco,-0.901255493
+K7,2034,bond interest,kepco,bondholders,3.36885566
+K7,2035,electricity bills,consumers,kepco,116.483202
+K7,2035,electricity bills,new_users,kepco,19.5452009
 K7,2035,grid for new loads,new_users,kepco,1.4357
-K7,2035,power purchase,kepco,generators,109.718491
+K7,2035,power purchase,kepco,generators,109.560564
 K7,2035,grid support,government,kepco,0
 K7,2035,investment grant,government,generators,0
 K7,2035,interest support,government,generators,0
 K7,2035,bank capital,government,policy_bank,0
-K7,2035,tariff rebate,government,consumers,1.79360321
-K7,2035,allowance auction,generators,government,12.0404221
+K7,2035,tariff rebate,government,consumers,1.60866834
+K7,2035,allowance auction,generators,government,11.2126407
 K7,2035,loan concession,policy_bank,generators,0
 K7,2035,guarantee losses,policy_bank,generators,0
-K7,2035,net bond issue,bondholders,kepco,-0.737060015
-K7,2035,bond interest,kepco,bondholders,3.38572053
+K7,2035,net bond issue,bondholders,kepco,-0.885857418
+K7,2035,bond interest,kepco,bondholders,3.33280544
 K0_cap,2026,electricity bills,consumers,kepco,94.8336023
 K0_cap,2026,electricity bills,new_users,kepco,0
 K0_cap,2026,grid for new loads,new_users,kepco,0.0181
-K0_cap,2026,power purchase,kepco,generators,78.4058261
+K0_cap,2026,power purchase,kepco,generators,78.5321036
 K0_cap,2026,grid support,government,kepco,0
 K0_cap,2026,investment grant,government,generators,0
 K0_cap,2026,interest support,government,generators,0
@@ -1131,54 +1131,54 @@ K0_cap,2026,tariff rebate,government,consumers,0
 K0_cap,2026,allowance auction,generators,government,0.258
 K0_cap,2026,loan concession,policy_bank,generators,0
 K0_cap,2026,guarantee losses,policy_bank,generators,0
-K0_cap,2026,net bond issue,bondholders,kepco,2.56839511
+K0_cap,2026,net bond issue,bondholders,kepco,2.3673997
 K0_cap,2026,bond interest,kepco,bondholders,2.94114
-K0_cap,2027,electricity bills,consumers,kepco,97.6187577
-K0_cap,2027,electricity bills,new_users,kepco,0.545979988
+K0_cap,2027,electricity bills,consumers,kepco,97.496597
+K0_cap,2027,electricity bills,new_users,kepco,0.545296746
 K0_cap,2027,grid for new loads,new_users,kepco,0.0236
-K0_cap,2027,power purchase,kepco,generators,79.9195182
+K0_cap,2027,power purchase,kepco,generators,80.1336585
 K0_cap,2027,grid support,government,kepco,0
 K0_cap,2027,investment grant,government,generators,0
 K0_cap,2027,interest support,government,generators,0
 K0_cap,2027,bank capital,government,policy_bank,0
 K0_cap,2027,tariff rebate,government,consumers,0
-K0_cap,2027,allowance auction,generators,government,0.4085
+K0_cap,2027,allowance auction,generators,government,0.344
 K0_cap,2027,loan concession,policy_bank,generators,0
 K0_cap,2027,guarantee losses,policy_bank,generators,0
-K0_cap,2027,net bond issue,bondholders,kepco,1.19141114
-K0_cap,2027,bond interest,kepco,bondholders,3.0438758
-K0_cap,2028,electricity bills,consumers,kepco,99.5882554
-K0_cap,2028,electricity bills,new_users,kepco,2.75176767
+K0_cap,2027,net bond issue,bondholders,kepco,1.16030273
+K0_cap,2027,bond interest,kepco,bondholders,3.03583599
+K0_cap,2028,electricity bills,consumers,kepco,99.4457276
+K0_cap,2028,electricity bills,new_users,kepco,2.74782941
 K0_cap,2028,grid for new loads,new_users,kepco,0.7513
-K0_cap,2028,power purchase,kepco,generators,81.9730937
+K0_cap,2028,power purchase,kepco,generators,82.3303712
 K0_cap,2028,grid support,government,kepco,0
 K0_cap,2028,investment grant,government,generators,0
 K0_cap,2028,interest support,government,generators,0
 K0_cap,2028,bank capital,government,policy_bank,0
 K0_cap,2028,tariff rebate,government,consumers,0
-K0_cap,2028,allowance auction,generators,government,0.530725
+K0_cap,2028,allowance auction,generators,government,0.4899
 K0_cap,2028,loan concession,policy_bank,generators,0
 K0_cap,2028,guarantee losses,policy_bank,generators,0
-K0_cap,2028,net bond issue,bondholders,kepco,-0.186637016
-K0_cap,2028,bond interest,kepco,bondholders,3.09153225
-K0_cap,2029,electricity bills,consumers,kepco,100.736204
-K0_cap,2029,electricity bills,new_users,kepco,4.94815116
+K0_cap,2028,net bond issue,bondholders,kepco,-0.254181296
+K0_cap,2028,bond interest,kepco,bondholders,3.0822481
+K0_cap,2029,electricity bills,consumers,kepco,100.551889
+K0_cap,2029,electricity bills,new_users,kepco,4.93909761
 K0_cap,2029,grid for new loads,new_users,kepco,0.7567
-K0_cap,2029,power purchase,kepco,generators,84.0214714
+K0_cap,2029,power purchase,kepco,generators,84.5217054
 K0_cap,2029,grid support,government,kepco,0
 K0_cap,2029,investment grant,government,generators,0
 K0_cap,2029,interest support,government,generators,0
 K0_cap,2029,bank capital,government,policy_bank,0
 K0_cap,2029,tariff rebate,government,consumers,0
-K0_cap,2029,allowance auction,generators,government,0.637725
+K0_cap,2029,allowance auction,generators,government,0.6184
 K0_cap,2029,loan concession,policy_bank,generators,0
 K0_cap,2029,guarantee losses,policy_bank,generators,0
-K0_cap,2029,net bond issue,bondholders,kepco,-1.14504528
-K0_cap,2029,bond interest,kepco,bondholders,3.08406677
-K0_cap,2030,electricity bills,consumers,kepco,101.32875
-K0_cap,2030,electricity bills,new_users,kepco,7.10098132
+K0_cap,2029,net bond issue,bondholders,kepco,-1.05482643
+K0_cap,2029,bond interest,kepco,bondholders,3.07208085
+K0_cap,2030,electricity bills,consumers,kepco,101.194492
+K0_cap,2030,electricity bills,new_users,kepco,7.09157271
 K0_cap,2030,grid for new loads,new_users,kepco,0.9134
-K0_cap,2030,power purchase,kepco,generators,86.0647628
+K0_cap,2030,power purchase,kepco,generators,86.7077121
 K0_cap,2030,grid support,government,kepco,0
 K0_cap,2030,investment grant,government,generators,0
 K0_cap,2030,interest support,government,generators,0
@@ -1187,12 +1187,12 @@ K0_cap,2030,tariff rebate,government,consumers,0
 K0_cap,2030,allowance auction,generators,government,0.7295
 K0_cap,2030,loan concession,policy_bank,generators,0
 K0_cap,2030,guarantee losses,policy_bank,generators,0
-K0_cap,2030,net bond issue,bondholders,kepco,-1.64236063
-K0_cap,2030,bond interest,kepco,bondholders,3.03826496
-K0_cap,2031,electricity bills,consumers,kepco,101.614347
-K0_cap,2031,electricity bills,new_users,kepco,9.2013938
+K0_cap,2030,net bond issue,bondholders,kepco,-1.46952343
+K0_cap,2030,bond interest,kepco,bondholders,3.02988779
+K0_cap,2031,electricity bills,consumers,kepco,101.576857
+K0_cap,2031,electricity bills,new_users,kepco,9.19799901
 K0_cap,2031,grid for new loads,new_users,kepco,1.1924
-K0_cap,2031,power purchase,kepco,generators,88.5148979
+K0_cap,2031,power purchase,kepco,generators,89.2338133
 K0_cap,2031,grid support,government,kepco,0
 K0_cap,2031,investment grant,government,generators,0
 K0_cap,2031,interest support,government,generators,0
@@ -1201,12 +1201,12 @@ K0_cap,2031,tariff rebate,government,consumers,0
 K0_cap,2031,allowance auction,generators,government,0.6616
 K0_cap,2031,loan concession,policy_bank,generators,0
 K0_cap,2031,guarantee losses,policy_bank,generators,0
-K0_cap,2031,net bond issue,bondholders,kepco,1.46499765
-K0_cap,2031,bond interest,kepco,bondholders,2.97257053
-K0_cap,2032,electricity bills,consumers,kepco,103.64255
-K0_cap,2032,electricity bills,new_users,kepco,11.4570605
+K0_cap,2031,net bond issue,bondholders,kepco,1.89583824
+K0_cap,2031,bond interest,kepco,bondholders,2.97110685
+K0_cap,2032,electricity bills,consumers,kepco,103.845427
+K0_cap,2032,electricity bills,new_users,kepco,11.4794873
 K0_cap,2032,grid for new loads,new_users,kepco,1.2337
-K0_cap,2032,power purchase,kepco,generators,90.956194
+K0_cap,2032,power purchase,kepco,generators,91.7532355
 K0_cap,2032,grid support,government,kepco,0
 K0_cap,2032,investment grant,government,generators,0
 K0_cap,2032,interest support,government,generators,0
@@ -1215,12 +1215,12 @@ K0_cap,2032,tariff rebate,government,consumers,0
 K0_cap,2032,allowance auction,generators,government,0.5937
 K0_cap,2032,loan concession,policy_bank,generators,0
 K0_cap,2032,guarantee losses,policy_bank,generators,0
-K0_cap,2032,net bond issue,bondholders,kepco,0.093721008
-K0_cap,2032,bond interest,kepco,bondholders,3.03117044
-K0_cap,2033,electricity bills,consumers,kepco,104.913015
-K0_cap,2033,electricity bills,new_users,kepco,13.6461467
+K0_cap,2032,net bond issue,bondholders,kepco,0.384034608
+K0_cap,2032,bond interest,kepco,bondholders,3.04694038
+K0_cap,2033,electricity bills,consumers,kepco,105.277728
+K0_cap,2033,electricity bills,new_users,kepco,13.6935853
 K0_cap,2033,grid for new loads,new_users,kepco,1.4357
-K0_cap,2033,power purchase,kepco,generators,93.389022
+K0_cap,2033,power purchase,kepco,generators,94.2662579
 K0_cap,2033,grid support,government,kepco,0
 K0_cap,2033,investment grant,government,generators,0
 K0_cap,2033,interest support,government,generators,0
@@ -1229,12 +1229,12 @@ K0_cap,2033,tariff rebate,government,consumers,0
 K0_cap,2033,allowance auction,generators,government,0.5258
 K0_cap,2033,loan concession,policy_bank,generators,0
 K0_cap,2033,guarantee losses,policy_bank,generators,0
-K0_cap,2033,net bond issue,bondholders,kepco,-0.645926752
-K0_cap,2033,bond interest,kepco,bondholders,3.03491928
-K0_cap,2034,electricity bills,consumers,kepco,105.783757
-K0_cap,2034,electricity bills,new_users,kepco,15.7775785
+K0_cap,2033,net bond issue,bondholders,kepco,-0.433236037
+K0_cap,2033,bond interest,kepco,bondholders,3.06230176
+K0_cap,2034,electricity bills,consumers,kepco,106.267578
+K0_cap,2034,electricity bills,new_users,kepco,15.8497401
 K0_cap,2034,grid for new loads,new_users,kepco,1.4357
-K0_cap,2034,power purchase,kepco,generators,95.8137324
+K0_cap,2034,power purchase,kepco,generators,96.7731448
 K0_cap,2034,grid support,government,kepco,0
 K0_cap,2034,investment grant,government,generators,0
 K0_cap,2034,interest support,government,generators,0
@@ -1243,12 +1243,12 @@ K0_cap,2034,tariff rebate,government,consumers,0
 K0_cap,2034,allowance auction,generators,government,0.4579
 K0_cap,2034,loan concession,policy_bank,generators,0
 K0_cap,2034,guarantee losses,policy_bank,generators,0
-K0_cap,2034,net bond issue,bondholders,kepco,-1.03724483
-K0_cap,2034,bond interest,kepco,bondholders,3.00908221
-K0_cap,2035,electricity bills,consumers,kepco,106.448136
-K0_cap,2035,electricity bills,new_users,kepco,17.8613754
+K0_cap,2034,net bond issue,bondholders,kepco,-0.867404959
+K0_cap,2034,bond interest,kepco,bondholders,3.04497232
+K0_cap,2035,electricity bills,consumers,kepco,107.027771
+K0_cap,2035,electricity bills,new_users,kepco,17.9586348
 K0_cap,2035,grid for new loads,new_users,kepco,1.4357
-K0_cap,2035,power purchase,kepco,generators,98.2306566
+K0_cap,2035,power purchase,kepco,generators,99.274146
 K0_cap,2035,grid support,government,kepco,0
 K0_cap,2035,investment grant,government,generators,0
 K0_cap,2035,interest support,government,generators,0
@@ -1257,12 +1257,12 @@ K0_cap,2035,tariff rebate,government,consumers,0
 K0_cap,2035,allowance auction,generators,government,0.39
 K0_cap,2035,loan concession,policy_bank,generators,0
 K0_cap,2035,guarantee losses,policy_bank,generators,0
-K0_cap,2035,net bond issue,bondholders,kepco,-1.23719858
-K0_cap,2035,bond interest,kepco,bondholders,2.96759242
+K0_cap,2035,net bond issue,bondholders,kepco,-1.09103203
+K0_cap,2035,bond interest,kepco,bondholders,3.01027612
 K3_cap,2026,electricity bills,consumers,kepco,94.8336023
 K3_cap,2026,electricity bills,new_users,kepco,0
 K3_cap,2026,grid for new loads,new_users,kepco,0.0181
-K3_cap,2026,power purchase,kepco,generators,78.4058261
+K3_cap,2026,power purchase,kepco,generators,78.5321036
 K3_cap,2026,grid support,government,kepco,0
 K3_cap,2026,investment grant,government,generators,0
 K3_cap,2026,interest support,government,generators,0
@@ -1271,54 +1271,54 @@ K3_cap,2026,tariff rebate,government,consumers,0
 K3_cap,2026,allowance auction,generators,government,0.258
 K3_cap,2026,loan concession,policy_bank,generators,0
 K3_cap,2026,guarantee losses,policy_bank,generators,0
-K3_cap,2026,net bond issue,bondholders,kepco,2.56839511
+K3_cap,2026,net bond issue,bondholders,kepco,2.3673997
 K3_cap,2026,bond interest,kepco,bondholders,2.94114
-K3_cap,2027,electricity bills,consumers,kepco,97.6187577
-K3_cap,2027,electricity bills,new_users,kepco,0.545979988
+K3_cap,2027,electricity bills,consumers,kepco,97.496597
+K3_cap,2027,electricity bills,new_users,kepco,0.545296746
 K3_cap,2027,grid for new loads,new_users,kepco,0.0236
-K3_cap,2027,power purchase,kepco,generators,79.8475661
+K3_cap,2027,power purchase,kepco,generators,80.0617064
 K3_cap,2027,grid support,government,kepco,0
 K3_cap,2027,investment grant,government,generators,0
 K3_cap,2027,interest support,government,generators,0
 K3_cap,2027,bank capital,government,policy_bank,0
 K3_cap,2027,tariff rebate,government,consumers,0
-K3_cap,2027,allowance auction,generators,government,0.4085
+K3_cap,2027,allowance auction,generators,government,0.344
 K3_cap,2027,loan concession,policy_bank,generators,0
 K3_cap,2027,guarantee losses,policy_bank,generators,0
-K3_cap,2027,net bond issue,bondholders,kepco,1.13169089
-K3_cap,2027,bond interest,kepco,bondholders,3.0438758
-K3_cap,2028,electricity bills,consumers,kepco,99.552157
-K3_cap,2028,electricity bills,new_users,kepco,2.75077021
+K3_cap,2027,net bond issue,bondholders,kepco,1.10058248
+K3_cap,2027,bond interest,kepco,bondholders,3.03583599
+K3_cap,2028,electricity bills,consumers,kepco,99.4096291
+K3_cap,2028,electricity bills,new_users,kepco,2.74683196
 K3_cap,2028,grid for new loads,new_users,kepco,0.7513
-K3_cap,2028,power purchase,kepco,generators,81.8499461
+K3_cap,2028,power purchase,kepco,generators,82.2137889
 K3_cap,2028,grid support,government,kepco,0
 K3_cap,2028,investment grant,government,generators,0
 K3_cap,2028,interest support,government,generators,0
 K3_cap,2028,bank capital,government,policy_bank,0
 K3_cap,2028,tariff rebate,government,consumers,0
-K3_cap,2028,allowance auction,generators,government,0.530725
+K3_cap,2028,allowance auction,generators,government,0.4899
 K3_cap,2028,loan concession,policy_bank,generators,0
 K3_cap,2028,guarantee losses,policy_bank,generators,0
-K3_cap,2028,net bond issue,bondholders,kepco,-0.115509363
-K3_cap,2028,bond interest,kepco,bondholders,3.08914344
-K3_cap,2029,electricity bills,consumers,kepco,100.741758
-K3_cap,2029,electricity bills,new_users,kepco,4.94842393
+K3_cap,2028,net bond issue,bondholders,kepco,-0.206005497
+K3_cap,2028,bond interest,kepco,bondholders,3.07985929
+K3_cap,2029,electricity bills,consumers,kepco,100.543855
+K3_cap,2029,electricity bills,new_users,kepco,4.93870296
 K3_cap,2029,grid for new loads,new_users,kepco,0.7567
-K3_cap,2029,power purchase,kepco,generators,83.8471285
+K3_cap,2029,power purchase,kepco,generators,84.360493
 K3_cap,2029,grid support,government,kepco,0
 K3_cap,2029,investment grant,government,generators,0
 K3_cap,2029,interest support,government,generators,0
 K3_cap,2029,bank capital,government,policy_bank,0
 K3_cap,2029,tariff rebate,government,consumers,0
-K3_cap,2029,allowance auction,generators,government,0.637725
+K3_cap,2029,allowance auction,generators,government,0.6184
 K3_cap,2029,loan concession,policy_bank,generators,0
 K3_cap,2029,guarantee losses,policy_bank,generators,0
-K3_cap,2029,net bond issue,bondholders,kepco,-1.1502904
-K3_cap,2029,bond interest,kepco,bondholders,3.08452307
-K3_cap,2030,electricity bills,consumers,kepco,101.331329
-K3_cap,2030,electricity bills,new_users,kepco,7.10116202
+K3_cap,2029,net bond issue,bondholders,kepco,-1.06638339
+K3_cap,2029,bond interest,kepco,bondholders,3.07161907
+K3_cap,2030,electricity bills,consumers,kepco,101.179651
+K3_cap,2030,electricity bills,new_users,kepco,7.09053263
 K3_cap,2030,grid for new loads,new_users,kepco,0.9134
-K3_cap,2030,power purchase,kepco,generators,85.8392245
+K3_cap,2030,power purchase,kepco,generators,86.5018695
 K3_cap,2030,grid support,government,kepco,0
 K3_cap,2030,investment grant,government,generators,0
 K3_cap,2030,interest support,government,generators,0
@@ -1327,12 +1327,12 @@ K3_cap,2030,tariff rebate,government,consumers,0
 K3_cap,2030,allowance auction,generators,government,0.7295
 K3_cap,2030,loan concession,policy_bank,generators,0
 K3_cap,2030,guarantee losses,policy_bank,generators,0
-K3_cap,2030,net bond issue,bondholders,kepco,-1.68834358
-K3_cap,2030,bond interest,kepco,bondholders,3.03851145
-K3_cap,2031,electricity bills,consumers,kepco,101.590782
-K3_cap,2031,electricity bills,new_users,kepco,9.19925989
+K3_cap,2030,net bond issue,bondholders,kepco,-1.51281709
+K3_cap,2030,bond interest,kepco,bondholders,3.02896373
+K3_cap,2031,electricity bills,consumers,kepco,101.537193
+K3_cap,2031,electricity bills,new_users,kepco,9.19440729
 K3_cap,2031,grid for new loads,new_users,kepco,1.1924
-K3_cap,2031,power purchase,kepco,generators,88.1519318
+K3_cap,2031,power purchase,kepco,generators,88.8571502
 K3_cap,2031,grid support,government,kepco,0
 K3_cap,2031,investment grant,government,generators,0
 K3_cap,2031,interest support,government,generators,0
@@ -1341,12 +1341,12 @@ K3_cap,2031,tariff rebate,government,consumers,0
 K3_cap,2031,allowance auction,generators,government,0.6616
 K3_cap,2031,loan concession,policy_bank,generators,0
 K3_cap,2031,guarantee losses,policy_bank,generators,0
-K3_cap,2031,net bond issue,bondholders,kepco,1.08649456
-K3_cap,2031,bond interest,kepco,bondholders,2.97097771
-K3_cap,2032,electricity bills,consumers,kepco,103.407144
-K3_cap,2032,electricity bills,new_users,kepco,11.4310378
+K3_cap,2031,net bond issue,bondholders,kepco,1.54573999
+K3_cap,2031,bond interest,kepco,bondholders,2.96845105
+K3_cap,2032,electricity bills,consumers,kepco,103.609607
+K3_cap,2032,electricity bills,new_users,kepco,11.4534189
 K3_cap,2032,grid for new loads,new_users,kepco,1.2337
-K3_cap,2032,power purchase,kepco,generators,90.4558001
+K3_cap,2032,power purchase,kepco,generators,91.2057518
 K3_cap,2032,grid support,government,kepco,0
 K3_cap,2032,investment grant,government,generators,0
 K3_cap,2032,interest support,government,generators,0
@@ -1355,12 +1355,12 @@ K3_cap,2032,tariff rebate,government,consumers,0
 K3_cap,2032,allowance auction,generators,government,0.5937
 K3_cap,2032,loan concession,policy_bank,generators,0
 K3_cap,2032,guarantee losses,policy_bank,generators,0
-K3_cap,2032,net bond issue,bondholders,kepco,-0.215351227
-K3_cap,2032,bond interest,kepco,bondholders,3.01443749
-K3_cap,2033,electricity bills,consumers,kepco,104.505088
-K3_cap,2033,electricity bills,new_users,kepco,13.5930872
+K3_cap,2032,net bond issue,bondholders,kepco,0.0622940374
+K3_cap,2032,bond interest,kepco,bondholders,3.03028065
+K3_cap,2033,electricity bills,consumers,kepco,104.862424
+K3_cap,2033,electricity bills,new_users,kepco,13.6395663
 K3_cap,2033,grid for new loads,new_users,kepco,1.4357
-K3_cap,2033,power purchase,kepco,generators,92.7512002
+K3_cap,2033,power purchase,kepco,generators,93.5479537
 K3_cap,2033,grid support,government,kepco,0
 K3_cap,2033,investment grant,government,generators,0
 K3_cap,2033,interest support,government,generators,0
@@ -1369,12 +1369,12 @@ K3_cap,2033,tariff rebate,government,consumers,0
 K3_cap,2033,allowance auction,generators,government,0.5258
 K3_cap,2033,loan concession,policy_bank,generators,0
 K3_cap,2033,guarantee losses,policy_bank,generators,0
-K3_cap,2033,net bond issue,bondholders,kepco,-0.913284614
-K3_cap,2033,bond interest,kepco,bondholders,3.00582344
-K3_cap,2034,electricity bills,consumers,kepco,105.226695
-K3_cap,2034,electricity bills,new_users,kepco,15.6944931
+K3_cap,2033,net bond issue,bondholders,kepco,-0.734971074
+K3_cap,2033,bond interest,kepco,bondholders,3.03277241
+K3_cap,2034,electricity bills,consumers,kepco,105.684487
+K3_cap,2034,electricity bills,new_users,kepco,15.7627725
 K3_cap,2034,grid for new loads,new_users,kepco,1.4357
-K3_cap,2034,power purchase,kepco,generators,95.0384828
+K3_cap,2034,power purchase,kepco,generators,95.8840201
 K3_cap,2034,grid support,government,kepco,0
 K3_cap,2034,investment grant,government,generators,0
 K3_cap,2034,interest support,government,generators,0
@@ -1383,12 +1383,12 @@ K3_cap,2034,tariff rebate,government,consumers,0
 K3_cap,2034,allowance auction,generators,government,0.4579
 K3_cap,2034,loan concession,policy_bank,generators,0
 K3_cap,2034,guarantee losses,policy_bank,generators,0
-K3_cap,2034,net bond issue,bondholders,kepco,-1.27843368
-K3_cap,2034,bond interest,kepco,bondholders,2.96929206
-K3_cap,2035,electricity bills,consumers,kepco,105.756502
-K3_cap,2035,electricity bills,new_users,kepco,17.7453234
+K3_cap,2034,net bond issue,bondholders,kepco,-1.15403114
+K3_cap,2034,bond interest,kepco,bondholders,3.00337357
+K3_cap,2035,electricity bills,consumers,kepco,106.285664
+K3_cap,2035,electricity bills,new_users,kepco,17.8341136
 K3_cap,2035,grid for new loads,new_users,kepco,1.4357
-K3_cap,2035,power purchase,kepco,generators,97.3179791
+K3_cap,2035,power purchase,kepco,generators,98.2142007
 K3_cap,2035,grid support,government,kepco,0
 K3_cap,2035,investment grant,government,generators,0
 K3_cap,2035,interest support,government,generators,0
@@ -1397,12 +1397,12 @@ K3_cap,2035,tariff rebate,government,consumers,0
 K3_cap,2035,allowance auction,generators,government,0.39
 K3_cap,2035,loan concession,policy_bank,generators,0
 K3_cap,2035,guarantee losses,policy_bank,generators,0
-K3_cap,2035,net bond issue,bondholders,kepco,-1.46099631
-K3_cap,2035,bond interest,kepco,bondholders,2.91815471
+K3_cap,2035,net bond issue,bondholders,kepco,-1.36550483
+K3_cap,2035,bond interest,kepco,bondholders,2.95721232
 K5_cap,2026,electricity bills,consumers,kepco,94.8336023
 K5_cap,2026,electricity bills,new_users,kepco,0
 K5_cap,2026,grid for new loads,new_users,kepco,0.0181
-K5_cap,2026,power purchase,kepco,generators,78.4058261
+K5_cap,2026,power purchase,kepco,generators,78.5321036
 K5_cap,2026,grid support,government,kepco,0.48125
 K5_cap,2026,investment grant,government,generators,0
 K5_cap,2026,interest support,government,generators,0
@@ -1411,55 +1411,55 @@ K5_cap,2026,tariff rebate,government,consumers,0
 K5_cap,2026,allowance auction,generators,government,0.258
 K5_cap,2026,loan concession,policy_bank,generators,0
 K5_cap,2026,guarantee losses,policy_bank,generators,0
-K5_cap,2026,net bond issue,bondholders,kepco,2.08919042
+K5_cap,2026,net bond issue,bondholders,kepco,1.88819501
 K5_cap,2026,bond interest,kepco,bondholders,2.94114
-K5_cap,2027,electricity bills,consumers,kepco,97.3275074
-K5_cap,2027,electricity bills,new_users,kepco,0.544351031
+K5_cap,2027,electricity bills,consumers,kepco,97.2053467
+K5_cap,2027,electricity bills,new_users,kepco,0.543667788
 K5_cap,2027,grid for new loads,new_users,kepco,0.0236
-K5_cap,2027,power purchase,kepco,generators,79.8475661
+K5_cap,2027,power purchase,kepco,generators,80.0617064
 K5_cap,2027,grid support,government,kepco,0.48125
 K5_cap,2027,investment grant,government,generators,0
 K5_cap,2027,interest support,government,generators,0
 K5_cap,2027,bank capital,government,policy_bank,0
 K5_cap,2027,tariff rebate,government,consumers,0
-K5_cap,2027,allowance auction,generators,government,0.4085
+K5_cap,2027,allowance auction,generators,government,0.344
 K5_cap,2027,loan concession,policy_bank,generators,0
 K5_cap,2027,guarantee losses,policy_bank,generators,0
-K5_cap,2027,net bond issue,bondholders,kepco,0.881711686
-K5_cap,2027,bond interest,kepco,bondholders,3.02470762
-K5_cap,2028,electricity bills,consumers,kepco,99.106077
-K5_cap,2028,electricity bills,new_users,kepco,2.73844438
+K5_cap,2027,net bond issue,bondholders,kepco,0.850603271
+K5_cap,2027,bond interest,kepco,bondholders,3.0166678
+K5_cap,2028,electricity bills,consumers,kepco,98.9635492
+K5_cap,2028,electricity bills,new_users,kepco,2.73450613
 K5_cap,2028,grid for new loads,new_users,kepco,0.7513
-K5_cap,2028,power purchase,kepco,generators,81.8454895
-K5_cap,2028,grid support,government,kepco,0.916694303
+K5_cap,2028,power purchase,kepco,generators,82.2090336
+K5_cap,2028,grid support,government,kepco,0.71943526
 K5_cap,2028,investment grant,government,generators,0
 K5_cap,2028,interest support,government,generators,0
 K5_cap,2028,bank capital,government,policy_bank,0
 K5_cap,2028,tariff rebate,government,consumers,0
-K5_cap,2028,allowance auction,generators,government,0.530725
+K5_cap,2028,allowance auction,generators,government,0.4899
 K5_cap,2028,loan concession,policy_bank,generators,0
 K5_cap,2028,guarantee losses,policy_bank,generators,0
-K5_cap,2028,net bond issue,bondholders,kepco,-0.601638537
-K5_cap,2028,bond interest,kepco,bondholders,3.05997608
-K5_cap,2029,electricity bills,consumers,kepco,100.002251
-K5_cap,2029,electricity bills,new_users,kepco,4.91209945
+K5_cap,2028,net bond issue,bondholders,kepco,-0.48849483
+K5_cap,2028,bond interest,kepco,bondholders,3.05069193
+K5_cap,2029,electricity bills,consumers,kepco,99.9249034
+K5_cap,2029,electricity bills,new_users,kepco,4.90830015
 K5_cap,2029,grid for new loads,new_users,kepco,0.7567
-K5_cap,2029,power purchase,kepco,generators,83.8382152
-K5_cap,2029,grid support,government,kepco,0.916694303
+K5_cap,2029,power purchase,kepco,generators,84.3509824
+K5_cap,2029,grid support,government,kepco,0.71943526
 K5_cap,2029,investment grant,government,generators,0
 K5_cap,2029,interest support,government,generators,0
 K5_cap,2029,bank capital,government,policy_bank,0
 K5_cap,2029,tariff rebate,government,consumers,0
-K5_cap,2029,allowance auction,generators,government,0.637725
+K5_cap,2029,allowance auction,generators,government,0.6184
 K5_cap,2029,loan concession,policy_bank,generators,0
 K5_cap,2029,guarantee losses,policy_bank,generators,0
-K5_cap,2029,net bond issue,bondholders,kepco,-1.38919786
-K5_cap,2029,bond interest,kepco,bondholders,3.03591054
-K5_cap,2030,electricity bills,consumers,kepco,100.443947
-K5_cap,2030,electricity bills,new_users,kepco,7.03897549
+K5_cap,2029,net bond issue,bondholders,kepco,-1.20098424
+K5_cap,2029,bond interest,kepco,bondholders,3.03115214
+K5_cap,2030,electricity bills,consumers,kepco,100.474862
+K5_cap,2030,electricity bills,new_users,kepco,7.04114197
 K5_cap,2030,grid for new loads,new_users,kepco,0.9134
-K5_cap,2030,power purchase,kepco,generators,85.8258546
-K5_cap,2030,grid support,government,kepco,0.916694303
+K5_cap,2030,power purchase,kepco,generators,86.4876035
+K5_cap,2030,grid support,government,kepco,0.71943526
 K5_cap,2030,investment grant,government,generators,0
 K5_cap,2030,interest support,government,generators,0
 K5_cap,2030,bank capital,government,policy_bank,0
@@ -1467,13 +1467,13 @@ K5_cap,2030,tariff rebate,government,consumers,0
 K5_cap,2030,allowance auction,generators,government,0.7295
 K5_cap,2030,loan concession,policy_bank,generators,0
 K5_cap,2030,guarantee losses,policy_bank,generators,0
-K5_cap,2030,net bond issue,bondholders,kepco,-1.79108264
-K5_cap,2030,bond interest,kepco,bondholders,2.98034263
-K5_cap,2031,electricity bills,consumers,kepco,100.634229
-K5_cap,2031,electricity bills,new_users,kepco,9.112642
+K5_cap,2030,net bond issue,bondholders,kepco,-1.56610142
+K5_cap,2030,bond interest,kepco,bondholders,2.98311277
+K5_cap,2031,electricity bills,consumers,kepco,100.793583
+K5_cap,2031,electricity bills,new_users,kepco,9.12707188
 K5_cap,2031,grid for new loads,new_users,kepco,1.1924
-K5_cap,2031,power purchase,kepco,generators,88.128056
-K5_cap,2031,grid support,government,kepco,3.83091492
+K5_cap,2031,power purchase,kepco,generators,88.8445346
+K5_cap,2031,grid support,government,kepco,3.80759263
 K5_cap,2031,investment grant,government,generators,0
 K5_cap,2031,interest support,government,generators,0
 K5_cap,2031,bank capital,government,policy_bank,0
@@ -1481,13 +1481,13 @@ K5_cap,2031,tariff rebate,government,consumers,0
 K5_cap,2031,allowance auction,generators,government,0.6616
 K5_cap,2031,loan concession,policy_bank,generators,0
 K5_cap,2031,guarantee losses,policy_bank,generators,0
-K5_cap,2031,net bond issue,bondholders,kepco,-1.69364811
-K5_cap,2031,bond interest,kepco,bondholders,2.90869932
-K5_cap,2032,electricity bills,consumers,kepco,100.885279
-K5_cap,2032,electricity bills,new_users,kepco,11.1522608
+K5_cap,2031,net bond issue,bondholders,kepco,-1.53088199
+K5_cap,2031,bond interest,kepco,bondholders,2.92046871
+K5_cap,2032,electricity bills,consumers,kepco,101.137506
+K5_cap,2032,electricity bills,new_users,kepco,11.180143
 K5_cap,2032,grid for new loads,new_users,kepco,1.2337
-K5_cap,2032,power purchase,kepco,generators,90.4214184
-K5_cap,2032,grid support,government,kepco,3.83091492
+K5_cap,2032,power purchase,kepco,generators,91.1947865
+K5_cap,2032,grid support,government,kepco,3.80759263
 K5_cap,2032,investment grant,government,generators,0
 K5_cap,2032,interest support,government,generators,0
 K5_cap,2032,bank capital,government,policy_bank,0
@@ -1495,13 +1495,13 @@ K5_cap,2032,tariff rebate,government,consumers,0
 K5_cap,2032,allowance auction,generators,government,0.5937
 K5_cap,2032,loan concession,policy_bank,generators,0
 K5_cap,2032,guarantee losses,policy_bank,generators,0
-K5_cap,2032,net bond issue,bondholders,kepco,-1.62249383
-K5_cap,2032,bond interest,kepco,bondholders,2.8409534
-K5_cap,2033,electricity bills,consumers,kepco,101.180712
-K5_cap,2033,electricity bills,new_users,kepco,13.1606821
+K5_cap,2032,net bond issue,bondholders,kepco,-1.49368194
+K5_cap,2032,bond interest,kepco,bondholders,2.85923343
+K5_cap,2033,electricity bills,consumers,kepco,101.506654
+K5_cap,2033,electricity bills,new_users,kepco,13.2030777
 K5_cap,2033,grid for new loads,new_users,kepco,1.4357
-K5_cap,2033,power purchase,kepco,generators,92.7063127
-K5_cap,2033,grid support,government,kepco,3.83091492
+K5_cap,2033,power purchase,kepco,generators,93.5386388
+K5_cap,2033,grid support,government,kepco,3.80759263
 K5_cap,2033,investment grant,government,generators,0
 K5_cap,2033,interest support,government,generators,0
 K5_cap,2033,bank capital,government,policy_bank,0
@@ -1509,13 +1509,13 @@ K5_cap,2033,tariff rebate,government,consumers,0
 K5_cap,2033,allowance auction,generators,government,0.5258
 K5_cap,2033,loan concession,policy_bank,generators,0
 K5_cap,2033,guarantee losses,policy_bank,generators,0
-K5_cap,2033,net bond issue,bondholders,kepco,-1.56694905
-K5_cap,2033,bond interest,kepco,bondholders,2.77605365
-K5_cap,2034,electricity bills,consumers,kepco,101.510648
-K5_cap,2034,electricity bills,new_users,kepco,15.1402471
+K5_cap,2033,net bond issue,bondholders,kepco,-1.45648112
+K5_cap,2033,bond interest,kepco,bondholders,2.79948615
+K5_cap,2034,electricity bills,consumers,kepco,101.90004
+K5_cap,2034,electricity bills,new_users,kepco,15.1983246
 K5_cap,2034,grid for new loads,new_users,kepco,1.4357
-K5_cap,2034,power purchase,kepco,generators,94.9830894
-K5_cap,2034,grid support,government,kepco,3.83091492
+K5_cap,2034,power purchase,kepco,generators,95.8763555
+K5_cap,2034,grid support,government,kepco,3.80759263
 K5_cap,2034,investment grant,government,generators,0
 K5_cap,2034,interest support,government,generators,0
 K5_cap,2034,bank capital,government,policy_bank,0
@@ -1523,13 +1523,13 @@ K5_cap,2034,tariff rebate,government,consumers,0
 K5_cap,2034,allowance auction,generators,government,0.4579
 K5_cap,2034,loan concession,policy_bank,generators,0
 K5_cap,2034,guarantee losses,policy_bank,generators,0
-K5_cap,2034,net bond issue,bondholders,kepco,-1.52098484
-K5_cap,2034,bond interest,kepco,bondholders,2.71337568
-K5_cap,2035,electricity bills,consumers,kepco,101.86886
-K5_cap,2035,electricity bills,new_users,kepco,17.0929996
+K5_cap,2034,net bond issue,bondholders,kepco,-1.42027491
+K5_cap,2034,bond interest,kepco,bondholders,2.74122691
+K5_cap,2035,electricity bills,consumers,kepco,102.316244
+K5_cap,2035,electricity bills,new_users,kepco,17.1680681
 K5_cap,2035,grid for new loads,new_users,kepco,1.4357
-K5_cap,2035,power purchase,kepco,generators,97.2520799
-K5_cap,2035,grid support,government,kepco,3.83091492
+K5_cap,2035,power purchase,kepco,generators,98.2081865
+K5_cap,2035,grid support,government,kepco,3.80759263
 K5_cap,2035,investment grant,government,generators,0
 K5_cap,2035,interest support,government,generators,0
 K5_cap,2035,bank capital,government,policy_bank,0
@@ -1537,12 +1537,12 @@ K5_cap,2035,tariff rebate,government,consumers,0
 K5_cap,2035,allowance auction,generators,government,0.39
 K5_cap,2035,loan concession,policy_bank,generators,0
 K5_cap,2035,guarantee losses,policy_bank,generators,0
-K5_cap,2035,net bond issue,bondholders,kepco,-1.48117116
-K5_cap,2035,bond interest,kepco,bondholders,2.65253629
+K5_cap,2035,net bond issue,bondholders,kepco,-1.38552315
+K5_cap,2035,bond interest,kepco,bondholders,2.68441591
 K6_cap,2026,electricity bills,consumers,kepco,94.8336023
 K6_cap,2026,electricity bills,new_users,kepco,0
 K6_cap,2026,grid for new loads,new_users,kepco,0.0181
-K6_cap,2026,power purchase,kepco,generators,78.4058261
+K6_cap,2026,power purchase,kepco,generators,78.5321036
 K6_cap,2026,grid support,government,kepco,0
 K6_cap,2026,investment grant,government,generators,0
 K6_cap,2026,interest support,government,generators,0
@@ -1551,12 +1551,12 @@ K6_cap,2026,tariff rebate,government,consumers,0
 K6_cap,2026,allowance auction,generators,government,0.258
 K6_cap,2026,loan concession,policy_bank,generators,0
 K6_cap,2026,guarantee losses,policy_bank,generators,0
-K6_cap,2026,net bond issue,bondholders,kepco,2.56839511
+K6_cap,2026,net bond issue,bondholders,kepco,2.3673997
 K6_cap,2026,bond interest,kepco,bondholders,2.94114
-K6_cap,2027,electricity bills,consumers,kepco,97.6187577
-K6_cap,2027,electricity bills,new_users,kepco,0.545979988
+K6_cap,2027,electricity bills,consumers,kepco,97.496597
+K6_cap,2027,electricity bills,new_users,kepco,0.545296746
 K6_cap,2027,grid for new loads,new_users,kepco,0.0236
-K6_cap,2027,power purchase,kepco,generators,80.9529405
+K6_cap,2027,power purchase,kepco,generators,81.2315809
 K6_cap,2027,grid support,government,kepco,0
 K6_cap,2027,investment grant,government,generators,0
 K6_cap,2027,interest support,government,generators,0
@@ -1565,12 +1565,12 @@ K6_cap,2027,tariff rebate,government,consumers,0
 K6_cap,2027,allowance auction,generators,government,1.548
 K6_cap,2027,loan concession,policy_bank,generators,0
 K6_cap,2027,guarantee losses,policy_bank,generators,0
-K6_cap,2027,net bond issue,bondholders,kepco,2.04915169
-K6_cap,2027,bond interest,kepco,bondholders,3.0438758
-K6_cap,2028,electricity bills,consumers,kepco,100.106725
-K6_cap,2028,electricity bills,new_users,kepco,2.76609372
+K6_cap,2027,net bond issue,bondholders,kepco,2.07157827
+K6_cap,2027,bond interest,kepco,bondholders,3.03583599
+K6_cap,2028,electricity bills,consumers,kepco,99.9965564
+K6_cap,2028,electricity bills,new_users,kepco,2.76304961
 K6_cap,2028,grid for new loads,new_users,kepco,0.7513
-K6_cap,2028,power purchase,kepco,generators,83.4126737
+K6_cap,2028,power purchase,kepco,generators,83.7917785
 K6_cap,2028,grid support,government,kepco,0
 K6_cap,2028,investment grant,government,generators,0
 K6_cap,2028,interest support,government,generators,0
@@ -1579,12 +1579,12 @@ K6_cap,2028,tariff rebate,government,consumers,0
 K6_cap,2028,allowance auction,generators,government,2.15294444
 K6_cap,2028,loan concession,policy_bank,generators,0
 K6_cap,2028,guarantee losses,policy_bank,generators,0
-K6_cap,2028,net bond issue,bondholders,kepco,0.807786156
-K6_cap,2028,bond interest,kepco,bondholders,3.12584187
-K6_cap,2029,electricity bills,consumers,kepco,101.849926
-K6_cap,2029,electricity bills,new_users,kepco,5.00285707
+K6_cap,2028,net bond issue,bondholders,kepco,1.05507695
+K6_cap,2028,bond interest,kepco,bondholders,3.11869912
+K6_cap,2029,electricity bills,consumers,kepco,101.884763
+K6_cap,2029,electricity bills,new_users,kepco,5.00456824
 K6_cap,2029,grid for new loads,new_users,kepco,0.7567
-K6_cap,2029,power purchase,kepco,generators,85.977323
+K6_cap,2029,power purchase,kepco,generators,86.4588867
 K6_cap,2029,grid support,government,kepco,0
 K6_cap,2029,investment grant,government,generators,0
 K6_cap,2029,interest support,government,generators,0
@@ -1593,12 +1593,12 @@ K6_cap,2029,tariff rebate,government,consumers,0
 K6_cap,2029,allowance auction,generators,government,2.85277778
 K6_cap,2029,loan concession,policy_bank,generators,0
 K6_cap,2029,guarantee losses,policy_bank,generators,0
-K6_cap,2029,net bond issue,bondholders,kepco,-0.217587571
-K6_cap,2029,bond interest,kepco,bondholders,3.15815332
-K6_cap,2030,electricity bills,consumers,kepco,102.99461
-K6_cap,2030,electricity bills,new_users,kepco,7.21772248
+K6_cap,2029,net bond issue,bondholders,kepco,-0.000300946183
+K6_cap,2029,bond interest,kepco,bondholders,3.1609022
+K6_cap,2030,electricity bills,consumers,kepco,103.155981
+K6_cap,2030,electricity bills,new_users,kepco,7.22903115
 K6_cap,2030,grid for new loads,new_users,kepco,0.9134
-K6_cap,2030,power purchase,kepco,generators,88.6469999
+K6_cap,2030,power purchase,kepco,generators,89.2329561
 K6_cap,2030,grid support,government,kepco,0
 K6_cap,2030,investment grant,government,generators,0
 K6_cap,2030,interest support,government,generators,0
@@ -1607,12 +1607,12 @@ K6_cap,2030,tariff rebate,government,consumers,0
 K6_cap,2030,allowance auction,generators,government,3.6475
 K6_cap,2030,loan concession,policy_bank,generators,0
 K6_cap,2030,guarantee losses,policy_bank,generators,0
-K6_cap,2030,net bond issue,bondholders,kepco,-0.674885031
-K6_cap,2030,bond interest,kepco,bondholders,3.14944982
-K6_cap,2031,electricity bills,consumers,kepco,103.850993
-K6_cap,2031,electricity bills,new_users,kepco,9.40392678
+K6_cap,2030,net bond issue,bondholders,kepco,-0.475682482
+K6_cap,2030,bond interest,kepco,bondholders,3.16089016
+K6_cap,2031,electricity bills,consumers,kepco,104.127701
+K6_cap,2031,electricity bills,new_users,kepco,9.42898327
 K6_cap,2031,grid for new loads,new_users,kepco,1.1924
-K6_cap,2031,power purchase,kepco,generators,91.135695
+K6_cap,2031,power purchase,kepco,generators,91.7748621
 K6_cap,2031,grid support,government,kepco,0
 K6_cap,2031,investment grant,government,generators,0
 K6_cap,2031,interest support,government,generators,0
@@ -1621,12 +1621,12 @@ K6_cap,2031,tariff rebate,government,consumers,0
 K6_cap,2031,allowance auction,generators,government,3.82536
 K6_cap,2031,loan concession,policy_bank,generators,0
 K6_cap,2031,guarantee losses,policy_bank,generators,0
-K6_cap,2031,net bond issue,bondholders,kepco,1.63745667
-K6_cap,2031,bond interest,kepco,bondholders,3.12245441
-K6_cap,2032,electricity bills,consumers,kepco,106.002209
-K6_cap,2032,electricity bills,new_users,kepco,11.7179066
+K6_cap,2031,net bond issue,bondholders,kepco,1.50934402
+K6_cap,2031,bond interest,kepco,bondholders,3.14186286
+K6_cap,2032,electricity bills,consumers,kepco,106.210603
+K6_cap,2032,electricity bills,new_users,kepco,11.7409433
 K6_cap,2032,grid for new loads,new_users,kepco,1.2337
-K6_cap,2032,power purchase,kepco,generators,93.598671
+K6_cap,2032,power purchase,kepco,generators,94.293209
 K6_cap,2032,grid support,government,kepco,0
 K6_cap,2032,investment grant,government,generators,0
 K6_cap,2032,interest support,government,generators,0
@@ -1635,12 +1635,12 @@ K6_cap,2032,tariff rebate,government,consumers,0
 K6_cap,2032,allowance auction,generators,government,3.98634
 K6_cap,2032,loan concession,policy_bank,generators,0
 K6_cap,2032,guarantee losses,policy_bank,generators,0
-K6_cap,2032,net bond issue,bondholders,kepco,0.139825777
-K6_cap,2032,bond interest,kepco,bondholders,3.18795268
-K6_cap,2033,electricity bills,consumers,kepco,107.325749
-K6_cap,2033,electricity bills,new_users,kepco,13.9599736
+K6_cap,2032,net bond issue,bondholders,kepco,0.114001131
+K6_cap,2032,bond interest,kepco,bondholders,3.20223662
+K6_cap,2033,electricity bills,consumers,kepco,107.522411
+K6_cap,2033,electricity bills,new_users,kepco,13.9855535
 K6_cap,2033,grid for new loads,new_users,kepco,1.4357
-K6_cap,2033,power purchase,kepco,generators,96.036299
+K6_cap,2033,power purchase,kepco,generators,96.7882762
 K6_cap,2033,grid support,government,kepco,0
 K6_cap,2033,investment grant,government,generators,0
 K6_cap,2033,interest support,government,generators,0
@@ -1649,12 +1649,12 @@ K6_cap,2033,tariff rebate,government,consumers,0
 K6_cap,2033,allowance auction,generators,government,4.13044
 K6_cap,2033,loan concession,policy_bank,generators,0
 K6_cap,2033,guarantee losses,policy_bank,generators,0
-K6_cap,2033,net bond issue,bondholders,kepco,-0.681907337
-K6_cap,2033,bond interest,kepco,bondholders,3.19354571
-K6_cap,2034,electricity bills,consumers,kepco,108.205107
-K6_cap,2034,electricity bills,new_users,kepco,16.1387212
+K6_cap,2033,net bond issue,bondholders,kepco,-0.651080796
+K6_cap,2033,bond interest,kepco,bondholders,3.20679667
+K6_cap,2034,electricity bills,consumers,kepco,108.420703
+K6_cap,2034,electricity bills,new_users,kepco,16.1708772
 K6_cap,2034,grid for new loads,new_users,kepco,1.4357
-K6_cap,2034,power purchase,kepco,generators,98.4489293
+K6_cap,2034,power purchase,kepco,generators,99.2603279
 K6_cap,2034,grid support,government,kepco,0
 K6_cap,2034,investment grant,government,generators,0
 K6_cap,2034,interest support,government,generators,0
@@ -1663,12 +1663,12 @@ K6_cap,2034,tariff rebate,government,consumers,0
 K6_cap,2034,allowance auction,generators,government,4.25766
 K6_cap,2034,loan concession,policy_bank,generators,0
 K6_cap,2034,guarantee losses,policy_bank,generators,0
-K6_cap,2034,net bond issue,bondholders,kepco,-1.13044264
-K6_cap,2034,bond interest,kepco,bondholders,3.16626942
-K6_cap,2035,electricity bills,consumers,kepco,108.847783
-K6_cap,2035,electricity bills,new_users,kepco,18.2640222
+K6_cap,2034,net bond issue,bondholders,kepco,-1.06824019
+K6_cap,2034,bond interest,kepco,bondholders,3.18075343
+K6_cap,2035,electricity bills,consumers,kepco,109.098912
+K6_cap,2035,electricity bills,new_users,kepco,18.3061601
 K6_cap,2035,grid for new loads,new_users,kepco,1.4357
-K6_cap,2035,power purchase,kepco,generators,100.836893
+K6_cap,2035,power purchase,kepco,generators,101.709614
 K6_cap,2035,grid support,government,kepco,0
 K6_cap,2035,investment grant,government,generators,0
 K6_cap,2035,interest support,government,generators,0
@@ -1677,145 +1677,145 @@ K6_cap,2035,tariff rebate,government,consumers,0
 K6_cap,2035,allowance auction,generators,government,4.368
 K6_cap,2035,loan concession,policy_bank,generators,0
 K6_cap,2035,guarantee losses,policy_bank,generators,0
-K6_cap,2035,net bond issue,bondholders,kepco,-1.37353649
-K6_cap,2035,bond interest,kepco,bondholders,3.12105171
+K6_cap,2035,net bond issue,bondholders,kepco,-1.293942
+K6_cap,2035,bond interest,kepco,bondholders,3.13802383
 K5_pub6,2026,electricity bills,consumers,kepco,94.8336023
 K5_pub6,2026,electricity bills,new_users,kepco,0
 K5_pub6,2026,grid for new loads,new_users,kepco,0.0181
-K5_pub6,2026,power purchase,kepco,generators,78.3962129
+K5_pub6,2026,power purchase,kepco,generators,78.5247409
 K5_pub6,2026,grid support,government,kepco,0.48125
 K5_pub6,2026,investment grant,government,generators,0
 K5_pub6,2026,interest support,government,generators,0
 K5_pub6,2026,bank capital,government,policy_bank,0
 K5_pub6,2026,tariff rebate,government,consumers,0
-K5_pub6,2026,allowance auction,generators,government,0.24838679
+K5_pub6,2026,allowance auction,generators,government,0.250637299
 K5_pub6,2026,loan concession,policy_bank,generators,0
 K5_pub6,2026,guarantee losses,policy_bank,generators,0
-K5_pub6,2026,net bond issue,bondholders,kepco,2.08121146
+K5_pub6,2026,net bond issue,bondholders,kepco,1.88208397
 K5_pub6,2026,bond interest,kepco,bondholders,2.94114
-K5_pub6,2027,electricity bills,consumers,kepco,97.322658
-K5_pub6,2027,electricity bills,new_users,kepco,0.544323908
+K5_pub6,2027,electricity bills,consumers,kepco,97.2016326
+K5_pub6,2027,electricity bills,new_users,kepco,0.543647015
 K5_pub6,2027,grid for new loads,new_users,kepco,0.0236
-K5_pub6,2027,power purchase,kepco,generators,84.2829475
+K5_pub6,2027,power purchase,kepco,generators,83.7768164
 K5_pub6,2027,grid support,government,kepco,0.48125
 K5_pub6,2027,investment grant,government,generators,0
 K5_pub6,2027,interest support,government,generators,0
 K5_pub6,2027,bank capital,government,policy_bank,0
 K5_pub6,2027,tariff rebate,government,consumers,0
-K5_pub6,2027,allowance auction,generators,government,4.16514012
+K5_pub6,2027,allowance auction,generators,government,3.539266
 K5_pub6,2027,loan concession,policy_bank,generators,0
 K5_pub6,2027,guarantee losses,policy_bank,generators,0
-K5_pub6,2027,net bond issue,bondholders,kepco,4.56686089
-K5_pub6,2027,bond interest,kepco,bondholders,3.02438846
-K5_pub6,2028,electricity bills,consumers,kepco,101.328688
-K5_pub6,2028,electricity bills,new_users,kepco,2.79985833
+K5_pub6,2027,net bond issue,bondholders,kepco,3.93704166
+K5_pub6,2027,bond interest,kepco,bondholders,3.01642336
+K5_pub6,2028,electricity bills,consumers,kepco,100.825413
+K5_pub6,2028,electricity bills,new_users,kepco,2.78595213
 K5_pub6,2028,grid for new loads,new_users,kepco,0.7513
-K5_pub6,2028,power purchase,kepco,generators,88.1852455
-K5_pub6,2028,grid support,government,kepco,0.846385832
+K5_pub6,2028,power purchase,kepco,generators,88.0216772
+K5_pub6,2028,grid support,government,kepco,0.641627856
 K5_pub6,2028,investment grant,government,generators,0
 K5_pub6,2028,interest support,government,generators,0
 K5_pub6,2028,bank capital,government,policy_bank,0
 K5_pub6,2028,tariff rebate,government,consumers,0
-K5_pub6,2028,allowance auction,generators,government,5.42953159
+K5_pub6,2028,allowance auction,generators,government,5.07641203
 K5_pub6,2028,loan concession,policy_bank,generators,0
 K5_pub6,2028,guarantee losses,policy_bank,generators,0
-K5_pub6,2028,net bond issue,bondholders,kepco,2.88670057
-K5_pub6,2028,bond interest,kepco,bondholders,3.20706289
-K5_pub6,2029,electricity bills,consumers,kepco,104.318054
-K5_pub6,2029,electricity bills,new_users,kepco,5.12409123
+K5_pub6,2028,net bond issue,bondholders,kepco,2.85021875
+K5_pub6,2028,bond interest,kepco,bondholders,3.17390503
+K5_pub6,2029,electricity bills,consumers,kepco,103.786823
+K5_pub6,2029,electricity bills,new_users,kepco,5.09799721
 K5_pub6,2029,grid for new loads,new_users,kepco,0.7567
-K5_pub6,2029,power purchase,kepco,generators,91.9521141
-K5_pub6,2029,grid support,government,kepco,0.846385832
+K5_pub6,2029,power purchase,kepco,generators,92.1235683
+K5_pub6,2029,grid support,government,kepco,0.641627856
 K5_pub6,2029,investment grant,government,generators,0
 K5_pub6,2029,interest support,government,generators,0
 K5_pub6,2029,bank capital,government,policy_bank,0
 K5_pub6,2029,tariff rebate,government,consumers,0
-K5_pub6,2029,allowance auction,generators,government,6.54846638
+K5_pub6,2029,allowance auction,generators,government,6.45856674
 K5_pub6,2029,loan concession,policy_bank,generators,0
 K5_pub6,2029,guarantee losses,policy_bank,generators,0
-K5_pub6,2029,net bond issue,bondholders,kepco,1.82516315
-K5_pub6,2029,bond interest,kepco,bondholders,3.32253092
-K5_pub6,2030,electricity bills,consumers,kepco,106.679023
-K5_pub6,2030,electricity bills,new_users,kepco,7.47592119
+K5_pub6,2029,net bond issue,bondholders,kepco,2.10053237
+K5_pub6,2029,bond interest,kepco,bondholders,3.28791377
+K5_pub6,2030,electricity bills,consumers,kepco,106.30097
+K5_pub6,2030,electricity bills,new_users,kepco,7.44942776
 K5_pub6,2030,grid for new loads,new_users,kepco,0.9134
-K5_pub6,2030,power purchase,kepco,generators,95.5836646
-K5_pub6,2030,grid support,government,kepco,0.846385832
+K5_pub6,2030,power purchase,kepco,generators,96.0825404
+K5_pub6,2030,grid support,government,kepco,0.641627856
 K5_pub6,2030,investment grant,government,generators,0
 K5_pub6,2030,interest support,government,generators,0
 K5_pub6,2030,bank capital,government,policy_bank,0
 K5_pub6,2030,tariff rebate,government,consumers,0
-K5_pub6,2030,allowance auction,generators,government,7.52194448
+K5_pub6,2030,allowance auction,generators,government,7.68573013
 K5_pub6,2030,loan concession,policy_bank,generators,0
 K5_pub6,2030,guarantee losses,policy_bank,generators,0
-K5_pub6,2030,net bond issue,bondholders,kepco,1.11473291
-K5_pub6,2030,bond interest,kepco,bondholders,3.39553744
-K5_pub6,2031,electricity bills,consumers,kepco,108.598498
-K5_pub6,2031,electricity bills,new_users,kepco,9.83382343
+K5_pub6,2030,net bond issue,bondholders,kepco,1.54587128
+K5_pub6,2030,bond interest,kepco,bondholders,3.37193507
+K5_pub6,2031,electricity bills,consumers,kepco,108.461311
+K5_pub6,2031,electricity bills,new_users,kepco,9.82140082
 K5_pub6,2031,grid for new loads,new_users,kepco,1.1924
-K5_pub6,2031,power purchase,kepco,generators,97.8399339
-K5_pub6,2031,grid support,government,kepco,5.23454681
+K5_pub6,2031,power purchase,kepco,generators,98.2648333
+K5_pub6,2031,grid support,government,kepco,3.85134169
 K5_pub6,2031,investment grant,government,generators,0
 K5_pub6,2031,interest support,government,generators,0
 K5_pub6,2031,bank capital,government,policy_bank,0
 K5_pub6,2031,tariff rebate,government,consumers,0
-K5_pub6,2031,allowance auction,generators,government,7.75521115
+K5_pub6,2031,allowance auction,generators,government,7.8023843
 K5_pub6,2031,loan concession,policy_bank,generators,0
 K5_pub6,2031,guarantee losses,policy_bank,generators,0
-K5_pub6,2031,net bond issue,bondholders,kepco,-0.400629018
-K5_pub6,2031,bond interest,kepco,bondholders,3.44012676
-K5_pub6,2032,electricity bills,consumers,kepco,109.667053
-K5_pub6,2032,electricity bills,new_users,kepco,12.1230331
+K5_pub6,2031,net bond issue,bondholders,kepco,-0.226501017
+K5_pub6,2031,bond interest,kepco,bondholders,3.43376992
+K5_pub6,2032,electricity bills,consumers,kepco,109.625559
+K5_pub6,2032,electricity bills,new_users,kepco,12.1184462
 K5_pub6,2032,grid for new loads,new_users,kepco,1.2337
-K5_pub6,2032,power purchase,kepco,generators,100.087364
-K5_pub6,2032,grid support,government,kepco,5.23454681
+K5_pub6,2032,power purchase,kepco,generators,100.440447
+K5_pub6,2032,grid support,government,kepco,3.85134169
 K5_pub6,2032,investment grant,government,generators,0
 K5_pub6,2032,interest support,government,generators,0
 K5_pub6,2032,bank capital,government,policy_bank,0
 K5_pub6,2032,tariff rebate,government,consumers,0
-K5_pub6,2032,allowance auction,generators,government,7.98847782
+K5_pub6,2032,allowance auction,generators,government,7.91903846
 K5_pub6,2032,loan concession,policy_bank,generators,0
 K5_pub6,2032,guarantee losses,policy_bank,generators,0
-K5_pub6,2032,net bond issue,bondholders,kepco,-1.21035891
-K5_pub6,2032,bond interest,kepco,bondholders,3.4241016
-K5_pub6,2033,electricity bills,consumers,kepco,110.292131
-K5_pub6,2033,electricity bills,new_users,kepco,14.3458139
+K5_pub6,2032,net bond issue,bondholders,kepco,-1.17431384
+K5_pub6,2032,bond interest,kepco,bondholders,3.42470988
+K5_pub6,2033,electricity bills,consumers,kepco,110.269946
+K5_pub6,2033,electricity bills,new_users,kepco,14.3429284
 K5_pub6,2033,grid for new loads,new_users,kepco,1.4357
-K5_pub6,2033,power purchase,kepco,generators,102.326326
-K5_pub6,2033,grid support,government,kepco,5.23454681
+K5_pub6,2033,power purchase,kepco,generators,102.609661
+K5_pub6,2033,grid support,government,kepco,3.85134169
 K5_pub6,2033,investment grant,government,generators,0
 K5_pub6,2033,interest support,government,generators,0
 K5_pub6,2033,bank capital,government,policy_bank,0
 K5_pub6,2033,tariff rebate,government,consumers,0
-K5_pub6,2033,allowance auction,generators,government,8.2217445
+K5_pub6,2033,allowance auction,generators,government,8.03569263
 K5_pub6,2033,loan concession,policy_bank,generators,0
 K5_pub6,2033,guarantee losses,policy_bank,generators,0
-K5_pub6,2033,net bond issue,bondholders,kepco,-1.63077884
-K5_pub6,2033,bond interest,kepco,bondholders,3.37568724
-K5_pub6,2034,electricity bills,consumers,kepco,110.693512
-K5_pub6,2034,electricity bills,new_users,kepco,16.5098653
+K5_pub6,2033,net bond issue,bondholders,kepco,-1.6671932
+K5_pub6,2033,bond interest,kepco,bondholders,3.37773733
+K5_pub6,2034,electricity bills,consumers,kepco,110.651404
+K5_pub6,2034,electricity bills,new_users,kepco,16.5035849
 K5_pub6,2034,grid for new loads,new_users,kepco,1.4357
-K5_pub6,2034,power purchase,kepco,generators,104.557171
-K5_pub6,2034,grid support,government,kepco,5.23454681
+K5_pub6,2034,power purchase,kepco,generators,104.77274
+K5_pub6,2034,grid support,government,kepco,3.85134169
 K5_pub6,2034,investment grant,government,generators,0
 K5_pub6,2034,interest support,government,generators,0
 K5_pub6,2034,bank capital,government,policy_bank,0
 K5_pub6,2034,tariff rebate,government,consumers,0
-K5_pub6,2034,allowance auction,generators,government,8.45501117
+K5_pub6,2034,allowance auction,generators,government,8.15234679
 K5_pub6,2034,loan concession,policy_bank,generators,0
 K5_pub6,2034,guarantee losses,policy_bank,generators,0
-K5_pub6,2034,net bond issue,bondholders,kepco,-1.83748083
-K5_pub6,2034,bond interest,kepco,bondholders,3.31045609
-K5_pub6,2035,electricity bills,consumers,kepco,110.989057
-K5_pub6,2035,electricity bills,new_users,kepco,18.6233154
+K5_pub6,2034,net bond issue,bondholders,kepco,-1.91032153
+K5_pub6,2034,bond interest,kepco,bondholders,3.3110496
+K5_pub6,2035,electricity bills,consumers,kepco,110.907756
+K5_pub6,2035,electricity bills,new_users,kepco,18.6096737
 K5_pub6,2035,grid for new loads,new_users,kepco,1.4357
-K5_pub6,2035,power purchase,kepco,generators,106.780229
-K5_pub6,2035,grid support,government,kepco,5.23454681
+K5_pub6,2035,power purchase,kepco,generators,106.929933
+K5_pub6,2035,grid support,government,kepco,3.85134169
 K5_pub6,2035,investment grant,government,generators,0
 K5_pub6,2035,interest support,government,generators,0
 K5_pub6,2035,bank capital,government,policy_bank,0
 K5_pub6,2035,tariff rebate,government,consumers,0
-K5_pub6,2035,allowance auction,generators,government,8.68827784
+K5_pub6,2035,allowance auction,generators,government,8.26900096
 K5_pub6,2035,loan concession,policy_bank,generators,0
 K5_pub6,2035,guarantee losses,policy_bank,generators,0
-K5_pub6,2035,net bond issue,bondholders,kepco,-1.92766388
-K5_pub6,2035,bond interest,kepco,bondholders,3.23695686
+K5_pub6,2035,net bond issue,bondholders,kepco,-2.01727847
+K5_pub6,2035,bond interest,kepco,bondholders,3.23463674

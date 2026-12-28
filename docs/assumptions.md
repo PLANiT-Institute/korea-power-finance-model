@@ -10,7 +10,7 @@ Money is in constant 2025 prices; interest rates and costs of capital used for i
 
 | Status | Meaning | Inputs |
 |---|---|---:|
-| **Observed** | taken from an official or primary publication | 23 |
+| **Observed** | taken from an official or primary publication | 22 |
 | **Reported** | taken from press or secondary reports of a plan that is not final | 3 |
 | **Estimated** | calculated from published figures, with a method choice | 13 |
 | **Assumed** | empirical value set by judgement; no direct source, or only an indirect one | 80 |
@@ -149,7 +149,7 @@ Limits are multiples of the hosting limit in the same region and year.
 
 | Parameter | Value | Unit | Basis | Note |
 |---|---:|---|---|---|
-| Rate, KEPCO-financed grid | 6.0% | real | Assumed | Rate for annualising grid investment when KEPCO finances it. Equal to financing.wacc_thermal; a shock to that rate shifts it by the same amount. |
+| Rate, KEPCO-financed grid | 6.0% | real | Assumed | Rate for annualising grid investment when KEPCO finances it. Set equal to financing.wacc_thermal. |
 | Rate, government-financed grid | 4.5% | real | Assumed (KDI_PFS) | Rate when government finances the grid (bundle K5), set equal to the social discount rate. That government finance is cheaper than KEPCO finance is an assumption and the reason K5 builds more grid. |
 | Life of grid assets | 40 | years | Assumed |  |
 | Usable inter-provincial capacity | 50% | of thermal rating | Assumed | Share of the summed thermal capacity between provinces that can be used, to allow for parallel flows and N-1 security. |
@@ -211,9 +211,9 @@ Used in the ledgers for grants, interest support and policy-bank cost.
 |  | 2027 | 2030 | 2035 | Basis |
 |---|---:|---:|---:|---|
 | Cap on coal and LNG (Mt CO₂) | 172.0 | 145.9 | 78.0 | Estimated (NDC_2035, BP11) |
-| Common carbon price (KRW/t) | 105,908 | 123,344 | 246,231 | Model result: shadow price of the cap under K0 + current price |
+| Common carbon price (KRW/t) | 105,908 | 123,344 | 223,573 | Model result: shadow price of the cap under K0 + current price |
 | Price floor, K6 and K7 (KRW/t) | 30,000 | 50,000 | 80,000 | Design |
-| Auctioned share, current law | 24% | 50% | 50% | Observed (KETS_PLAN4) |
+| Auctioned share, current law | 20% | 50% | 50% | Observed (KETS_PLAN4) |
 | Auctioned share, K6 and K7 | 30% | 50% | 70% | Design |
 
 Limit on coal and LNG generation in the capped runs. 2035: a translation of the official power-sector range of about 70-88 Mt to the model's coal and LNG scope. Within that scope it is on the lenient side, and it is not a central government target. 2030: the official figure for the whole power sector, which is wider than the model scope. 2027: linear from 210 Mt in 2023 and stricter than the official annual path.
@@ -221,8 +221,7 @@ Limit on coal and LNG generation in the capped runs. 2035: a translation of the 
 | Parameter | Value | Unit | Basis | Note |
 |---|---:|---|---|---|
 | Current allowance price | 10,000 | KRW/t | Assumed (KRX_ETS) | Emissions allowance price under current rules. Close to 2024-25 market prices; the market price was 29,200 KRW/t in November 2026, so the value is low. |
-| Auctioned share in 2026 | 15% |  | Observed (KETS_PLAN4) | Power-sector auctioning in 2026. |
-| Auctioned share from 2030 | 50% |  | Observed (KETS_PLAN4) | Power-sector auctioning in 2030. Linear between 2026 and 2030; staying at 50% after 2030 is an assumption. |
+| Auctioned share, 2026 to 2030 | 15% / 20% / 30% / 40% / 50% | by year | Observed (KETS_PLAN4) | Power-sector auctioning in the fourth plan period. Staying at 50% after 2030 is an assumption. |
 | Penalty above the cap | 1,000,000 | KRW/t | Design | Penalty when a cap cannot be met. Not reached in any published run. |
 
 ## Power purchase
@@ -283,8 +282,8 @@ Limit on coal and LNG generation in the capped runs. 2035: a translation of the 
 | Dividends received | 0.98 | trn KRW/year | Estimated (DART_KEPCO) | 2015-2025 average, held constant. |
 | Interest received | 0.09 | trn KRW/year | Observed (DART_KEPCO) | 2025 value, held constant. |
 | Effective tax rate | 17% | of profit | Estimated (DART_KEPCO) | Effective rate in 2024 and 2025. Applies only in years with a profit. |
-| Baseline investment | 10.62 | trn KRW/year | Estimated (NABO_2026, MOEF_PLAN) | Yearly investment without the new loads. Fitted together with opex_adjustment_eok. |
-| Operating-cost adjustment | 1.74 | trn KRW/year | Estimated (NABO_2026, MOEF_PLAN) | Added to yearly cash operating cost so that the ledger without new loads meets the 2027 targets below. Fitted once and held fixed. `kpfm calibrate` repeats the fit on current runs. |
+| Baseline investment | 10.23 | trn KRW/year | Estimated (NABO_2026, MOEF_PLAN) | Yearly investment without the new loads. Fitted together with opex_adjustment_eok. |
+| Operating-cost adjustment | 1.84 | trn KRW/year | Estimated (NABO_2026, MOEF_PLAN) | Added to yearly cash operating cost so that the ledger without new loads meets the 2027 targets below. Fitted to the published REF run. Repeat with `kpfm calibrate` when inputs change. |
 | Calibration targets for 2027 | 31.65 / 76.05 | trn KRW, capital and reserves / bonds | Estimated (MOEF_PLAN, NABO_2026) | Calibration targets. Equity = planned debt / planned debt ratio, used as a proxy for capital and reserves. |
 
 ## Tariffs
@@ -334,7 +333,7 @@ Limit on coal and LNG generation in the capped runs. 2035: a translation of the 
 | `KDI_PFS` | General guidelines for preliminary feasibility studies | Korea Development Institute |  | Social discount rate 4.5% |
 | `KEA` | Fixed-price contract auction results and renewable deployment statistics | Korea Energy Agency | 2019-2024 |  |
 | `KEPCO_ACT` | Korea Electric Power Corporation Act: article 16 | Republic of Korea |  | Bond limit and its temporary extension to the end of 2027 |
-| `KETS_PLAN4` | Fourth phase national allocation plan of the Korean emissions trading scheme | Government of Korea | 2025-11-11 | Power-sector auction share 15% in 2026 to 50% in 2030 |
+| `KETS_PLAN4` | Fourth phase national allocation plan of the Korean emissions trading scheme | Government of Korea | 2025-11-11 | Power-sector auction share 15% (2026) 20% 30% 40% and 50% (2030) |
 | `KOFIA` | [Final quotation yields](https://www.kofiabond.or.kr) | Korea Financial Investment Association bond information service | 2015-2026 | Fetch script: pipelines/fetch/bond_yields.py |
 | `KRX_ETS` | [Emission allowance prices](https://ets.krx.co.kr) | Korea Exchange | 2015-2026 | Fetch script: pipelines/fetch/fuel_fx_carbon.py |
 | `LEE_PARK_2025` | [Economic assessment of a Korean offshore wind project from the perspectives of its participants](https://doi.org/10.32390/ksmer.2025.62.1.001) | Journal of the Korean Society of Mineral and Energy Resources Engineers 62(1) 1-11 | 2025 | One project; title translated |

@@ -7,6 +7,7 @@ Output: data/raw/dart/kepco_{year}_{report}_{OFS|CFS}.json (responses), kepco_da
 from __future__ import annotations
 
 import csv
+import datetime as dt
 import json
 import os
 import sys
@@ -19,7 +20,7 @@ from _common import folder, record
 OUT = folder("dart")
 CORP = "00159193"  # KEPCO
 REPORTS = {"11013": "Q1", "11012": "Q2", "11014": "Q3", "11011": "Q4"}
-YEARS = range(2015, 2027)
+YEARS = range(2015, dt.date.today().year + 1)
 
 
 def key():

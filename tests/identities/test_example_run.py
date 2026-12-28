@@ -106,6 +106,19 @@ def test_2026_allowances_are_sold_at_the_current_price(runs):
     assert analyze.ledger_of("K7")["rows"][0]["auction_revenue"] == pytest.approx(sold * 10_000 / price)
 
 
+def test_changed_inputs_make_stored_runs_stale(runs, tmp_path, monkeypatch):
+    text = paths.assumptions_file().read_text(encoding="utf-8")
+    file = tmp_path / "a.yaml"
+    monkeypatch.setenv("KPFM_ASSUMPTIONS", str(file))
+    file.write_text(text.replace("min_cash_eok: {value: 3000", "min_cash_eok: {value: 4000"), encoding="utf-8")
+    assert all(runner.is_current(r) for r in RUNS)  # used by the ledgers only
+    changed = tmp_path / "b.yaml"
+    changed.write_text(text.replace("lng_usd_mmbtu: {value: 12.0", "lng_usd_mmbtu: {value: 13.0"), encoding="utf-8")
+    monkeypatch.setenv("KPFM_ASSUMPTIONS", str(changed))
+    with pytest.raises(ValueError, match="inputs changed"):
+        analyze.write_all()
+
+
 def test_calibration_converges(runs):
     a = assumptions.load()
     out = ledger.calibrate_kepco(a, runs["REF"]["years"])

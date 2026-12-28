@@ -1,6 +1,6 @@
 """Province-level network data: read, check and turn into representative days.
 
-The folder format is described in docs/network_data.md. The repository ships a synthetic example only.
+The folder format is described in docs/network-data.md. The repository ships a synthetic example only.
 """
 
 from __future__ import annotations
@@ -60,7 +60,7 @@ class NetworkData:
     def time_slices(self, a: dict, days: int = 13) -> dict:
         """Snapshots, weights, load shape and hourly availability for the representative days."""
         cf, cap = a["supply"]["capacity_factor"], a["supply"]["max_wind_output"]
-        key = (days, cf["wind"], cf["offshore"], cap)
+        key = (days, cf["solar"], cf["wind"], cf["offshore"], cap)
         if key not in self._time:
             self._time[key] = self._build_time_slices(cf, cap, days)
         return self._time[key]
@@ -80,19 +80,31 @@ class NetworkData:
             mean = (x * w).sum() / w.sum()
             return np.clip(x * (values.mean() / mean if mean > 0 else 0), 0, 1)
 
-        def rescale(values: np.ndarray, target: float) -> np.ndarray:
-            mean = (values * w).sum() / w.sum()
-            return np.clip(values * (target / mean if mean > 0 else 0), 0, max_wind)
+        def rescale(values: np.ndarray, target: float, limit: float) -> np.ndarray:
+            """Scale so that the weighted mean equals `target` after hourly output is capped at `limit`."""
+            if limit * w[values > 0].sum() / w.sum() <= target:
+                raise ValueError(f"capacity factor {target} cannot be reached with the hourly profile")
+
+            def mean_at(factor: float) -> float:
+                return float((np.minimum(values * factor, limit) * w).sum() / w.sum())
+
+            low, high = 0.0, 1.0
+            while mean_at(high) < target:
+                low, high = high, 2 * high
+            for _ in range(60):
+                mid = (low + high) / 2
+                low, high = (mid, high) if mean_at(mid) < target else (low, mid)
+            return np.minimum(values * high, limit)
 
         profiles = {}
         for c in ("solar", "wind"):
             for p in self.provinces:
                 col = p if p in self.profiles[c].columns else NATIONAL
                 profiles[(c, p)] = fit(self.profiles[c][col].to_numpy())
-        for p in self.provinces:  # new wind keeps the hourly pattern and gets its own capacity factor
-            profiles[("wind_new", p)] = rescale(profiles[("wind", p)], cf["wind"])
-            profiles[("offshore_new", p)] = rescale(profiles[("wind", p)], cf["offshore"])
-            profiles[("solar_new", p)] = profiles[("solar", p)]
+        for p in self.provinces:  # new plants keep the hourly pattern and get their own capacity factor
+            profiles[("solar_new", p)] = rescale(profiles[("solar", p)], cf["solar"], 1.0)
+            profiles[("wind_new", p)] = rescale(profiles[("wind", p)], cf["wind"], max_wind)
+            profiles[("offshore_new", p)] = rescale(profiles[("wind", p)], cf["offshore"], max_wind)
         peak = np.zeros(len(index), dtype=bool)
         peak[-24:] = True
         return {"index": index, "weights": w, "shape": shape, "profiles": profiles, "peak": peak}
@@ -126,7 +138,7 @@ def load(folder: Path) -> NetworkData:
     folder = Path(folder)
     missing = [f for f in FILES if not (folder / f).exists()]
     if missing:
-        raise FileNotFoundError(f"network data folder {folder} lacks {', '.join(missing)} (see docs/network_data.md)")
+        raise FileNotFoundError(f"network data folder {folder} lacks {', '.join(missing)} (see docs/network-data.md)")
 
     def read(name: str, **kw) -> pd.DataFrame:
         return pd.read_csv(folder / name, **kw)
@@ -166,6 +178,8 @@ def check(d: NetworkData) -> None:
             problems.append(f"profile_{c}.csv needs a '{NATIONAL}' column")
         if p.min().min() < 0 or p.max().max() > 1:
             problems.append(f"profile_{c}.csv must lie between 0 and 1")
+    if d.links.isna().any().any():
+        problems.append("missing values in links.csv")
     unknown = (set(d.links["from"]) | set(d.links["to"])) - set(d.provinces)
     if unknown:
         problems.append(f"links.csv names unknown provinces: {', '.join(sorted(unknown))}")

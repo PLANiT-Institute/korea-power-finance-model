@@ -103,8 +103,7 @@ def carbon_price(a: dict, bundle: dict | None, year: int, path: dict | None = No
 def auction_share(a: dict, bundle: dict | None, year: int) -> float:
     """Share of power-sector allowances that is auctioned."""
     e = a["emissions"]
-    s0, s1 = e["auction_share_2026"], e["auction_share_2030"]
-    share = s0 + (s1 - s0) * (min(max(year, 2026), 2030) - 2026) / 4
+    share = interpolate(e["auction_share"], year)
     if bundle and bundle["ets_reform"]:
         share = max(share, interpolate(e["auction_share_reform"], max(year, 2027)))
     return share
@@ -112,9 +111,7 @@ def auction_share(a: dict, bundle: dict | None, year: int) -> float:
 
 # ------------------------------------------------------------------ grid expansion
 def grid_rate(a: dict, bundle: dict | None) -> float:
-    g = a["grid"]
-    shift = a["financing"]["wacc_thermal"] - g["rate_kepco"]
-    return (g["rate_public"] if bundle and bundle["public_grid"] else g["rate_kepco"]) + shift
+    return a["grid"]["rate_public" if bundle and bundle["public_grid"] else "rate_kepco"]
 
 
 def grid_tier_cost(a: dict, tier: str, bundle: dict | None) -> float:

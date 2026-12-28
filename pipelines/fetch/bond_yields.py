@@ -38,7 +38,7 @@ URL = "https://www.kofiabond.or.kr/proframeWeb/XMLSERVICES/"
 
 def fetch(batch, start, end):
     out = OUT / f"trm_{batch}_{start[:6]}.xml"
-    if out.exists() and end < dt.date.today().strftime("%Y%m%d"):
+    if out.exists() and dt.date.fromtimestamp(out.stat().st_mtime).strftime("%Y%m%d") > end:  # the month was complete
         return out.read_text(encoding="utf-8")
     codes = "".join(f"<val{5 + i}>{c[0]}</val{5 + i}>" for i, c in enumerate(BATCH[batch]))
     xml = (

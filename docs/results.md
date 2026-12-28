@@ -10,18 +10,18 @@ REF is the system without new loads and S1 adds them; both follow current rules 
 
 |  | REF | S1 | K0 | K1 | K2 | K3 | K4 | K5 | K6 | K7 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Emissions 2035 (Mt CO₂) | 122.0 | 154.3 | 78.0 | 70.1 | 70.5 | 70.6 | 66.9 | 70.3 | 69.9 | 69.9 |
-| Emissions 2027-35 (Mt CO₂) | 1,385 | 1,538 | 1,054 | 1,029 | 1,030 | 1,031 | 1,008 | 1,029 | 1,028 | 1,028 |
-| New solar 2035 (GW) | 36.9 | 40.3 | 44.5 | 41.4 | 40.2 | 40.0 | 40.0 | 41.4 | 41.3 | 41.3 |
-| New onshore wind 2035 (GW) | 0 | 0 | 28.0 | 40.0 | 41.1 | 41.1 | 43.7 | 41.9 | 40.4 | 40.4 |
-| New offshore wind 2035 (GW) | 0 | 0 | 0 | 1.8 | 1.1 | 1.0 | 4.0 | 0.3 | 1.9 | 1.9 |
-| New batteries 2035 (GW) | 0 | 0 | 10.1 | 10.4 | 9.8 | 9.7 | 10.0 | 10.2 | 10.4 | 10.4 |
-| New LNG 2035 (GW) | 0 | 0 | 2.6 | 1.0 | 1.1 | 1.2 | 0.2 | 1.3 | 0.9 | 0.9 |
-| Paid grid expansion 2035 (GW) | 8.1 | 10.0 | 37.6 | 46.5 | 46.2 | 46.1 | 48.6 | 48.3 | 46.7 | 46.7 |
-| System cost, social basis (trn KRW) | 270.1 | 320.9 | 378.9 | 385.7 | 385.3 | 380.6 | 385.5 | 379.6 | 381.2 | 381.2 |
+| Emissions 2035 (Mt CO₂) | 125.2 | 157.5 | 78.0 | 72.0 | 73.8 | 74.0 | 68.2 | 71.6 | 71.6 | 71.6 |
+| Emissions 2027-35 (Mt CO₂) | 1,408 | 1,561 | 1,068 | 1,040 | 1,054 | 1,055 | 1,011 | 1,047 | 1,033 | 1,033 |
+| New solar 2035 (GW) | 31.3 | 36.3 | 33.1 | 22.6 | 23.5 | 23.6 | 18.9 | 25.1 | 21.9 | 21.9 |
+| New onshore wind 2035 (GW) | 0 | 0 | 39.4 | 53.3 | 50.2 | 49.8 | 59.2 | 52.7 | 54.1 | 54.1 |
+| New offshore wind 2035 (GW) | 0 | 0 | 0 | 0 | 0 | 0 | 1.4 | 0 | 0 | 0 |
+| New batteries 2035 (GW) | 0 | 0 | 3.0 | 2.9 | 3.3 | 3.3 | 2.7 | 3.6 | 2.8 | 2.8 |
+| New LNG 2035 (GW) | 0 | 0 | 0.8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Paid grid expansion 2035 (GW) | 4.2 | 7.8 | 37.5 | 40.9 | 38.6 | 38.4 | 43.1 | 42.8 | 41.0 | 41.0 |
+| System cost, social basis (trn KRW) | 273.5 | 325.0 | 384.7 | 391.0 | 388.2 | 383.4 | 391.4 | 384.1 | 387.1 | 387.1 |
 
 - New loads add 32 Mt of emissions in 2035 under current rules, almost all from LNG.
-- With the common carbon price, emissions in 2035 fall to 67-78 Mt. Bundles that lower the cost of capital replace solar and LNG with onshore wind.
+- With the common carbon price, emissions in 2035 fall to 68-78 Mt. Bundles that lower the cost of capital replace solar and LNG with onshore wind.
 - K7 has the power system of K6. The two differ in tariffs only.
 
 ![New capacity by 2035](figures/capacity.svg)
@@ -32,10 +32,10 @@ Difference to K0, trn KRW, 2027-35, undiscounted unless stated:
 
 |  | K1 | K2 | K3 | K4 | K5 | K6 | K7 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| System cost, social basis | +6.7 | +6.3 | +1.6 | +6.6 | +0.6 | +2.3 | +2.3 |
-| Including emissions, social basis | +1.3 | +1.2 | -3.4 | -2.5 | -4.6 | -3.2 | -3.2 |
-| Including emissions, present value at 4.5% | +1.0 | +0.9 | -2.5 | -1.8 | -3.4 | -2.4 | -2.4 |
-| Including emissions, investor basis | -4.9 | -3.7 | -3.4 | -9.5 | -4.6 | -5.4 | -5.4 |
+| System cost, social basis | +6.4 | +3.5 | -1.3 | +6.7 | -0.6 | +2.4 | +2.4 |
+| Including emissions, social basis | +1.5 | +0.9 | -3.8 | -2.9 | -4.6 | -3.6 | -3.6 |
+| Including emissions, present value at 4.5% | +1.1 | +0.6 | -2.8 | -2.1 | -3.4 | -2.6 | -2.6 |
+| Including emissions, investor basis | -5.5 | -4.2 | -3.8 | -10.8 | -4.6 | -6.1 | -6.1 |
 
 - **On a social basis, bundles with long-term contracts (K3-K7) cost less than K0 once emissions are valued; K1 and K2 cost more.** Lower risk under contracts counts as a saving, whereas subsidies and policy finance only shift cost.
 - **On an investor basis every bundle is cheaper than K0.** Where the investor saves more than society, someone else carries the difference.
@@ -47,12 +47,12 @@ Totals for 2026-35, trn KRW. The first column is K0; the others are differences 
 
 |  | K0 | K1 | K2 | K3 | K4 | K5 | K6 | K7 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Existing electricity users: bills | 1,072.9 | -0.2 | +4.0 | +4.1 | +1.4 | -18.3 | +9.9 | +4.7 |
-| New large users: bills and connections | 98.9 | -0.1 | +0.6 | +0.6 | +0.2 | -2.3 | +1.3 | +1.7 |
-| Government: net spending | -67.8 | +47.3 | +2.9 | +2.8 | +27.9 | +34.2 | -9.0 | +4.2 |
-| KEPCO: net income | 50.5 | +10.1 | +5.7 | +5.5 | +10.1 | -11.8 | +2.1 | +10.6 |
-| KEPCO: bonds, end of 2035 | 86.7 | -2.5 | +1.8 | +1.9 | -1.2 | -7.8 | +5.7 | -2.8 |
-| KEPCO: highest excess over bond limit | 24.8 | -0.3 | -0.2 | -0.2 | -0.3 | -0.4 | +2.9 | -6.2 |
+| Existing electricity users: bills | 1,070.7 | -3.9 | -1.1 | -1.1 | -1.4 | -17.9 | +9.4 | +3.9 |
+| New large users: bills and connections | 98.8 | -0.6 | -0.2 | -0.2 | -0.3 | -2.3 | +1.0 | +1.3 |
+| Government: net spending | -64.6 | +54.6 | +1.5 | +1.4 | +33.3 | +29.6 | -9.8 | +2.8 |
+| KEPCO: net income | 47.0 | +8.6 | +1.6 | +1.4 | +8.8 | -11.6 | +0.6 | +8.4 |
+| KEPCO: bonds, end of 2035 | 86.8 | -5.1 | -0.9 | -0.9 | -3.4 | -8.0 | +3.4 | -4.3 |
+| KEPCO: highest excess over bond limit | 24.2 | -0.2 | -0.3 | -0.2 | -0.1 | -0.2 | +5.5 | -3.4 |
 
 - KEPCO exceeds its bond limit in every bundle once the limit returns from five to two times capital and reserves in 2028.
 - K5 moves grid investment from KEPCO to government and lowers bills. K7 reduces KEPCO's bonds through faster pass-through to tariffs.
@@ -65,11 +65,11 @@ Emissions in 2035 (Mt CO₂) and cost including emissions on the social basis, d
 
 | Setting | K0 emissions | K3 emissions | K5 emissions | K3 cost | K5 cost |
 |---|---:|---:|---:|---:|---:|
-| Main comparison | 78.0 | 70.6 | 70.3 | -3.4 | -4.6 |
-| 25 representative days | 77.6 | 69.3 | 68.3 | -2.9 | -4.3 |
-| Higher limit on long-distance transmission | 76.1 | 67.6 | 64.9 | -3.3 | -4.8 |
-| Cost of capital +1.7 points | 92.1 | 82.1 | 81.5 | -1.8 | -2.8 |
-| Carbon price from K3 instead of K0 | 83.3 | 78.0 | 75.7 | -3.0 | -3.9 |
-| Government grid finance at 6.0% | 78.0 | 70.6 | 70.6 | -3.4 | -3.4 |
+| Main comparison | 78.0 | 74.0 | 71.6 | -3.8 | -4.6 |
+| 25 representative days | 82.5 | 78.5 | 75.9 | -3.3 | -4.3 |
+| Higher limit on long-distance transmission | 75.7 | 71.7 | 66.2 | -4.1 | -4.9 |
+| Cost of capital +1.7 points | 95.7 | 83.7 | 81.1 | -2.1 | -2.8 |
+| Carbon price from K3 instead of K0 | 79.4 | 78.0 | 75.7 | -3.9 | -4.7 |
+| Government grid finance at 6.0% | 78.0 | 74.0 | 74.0 | -3.8 | -3.8 |
 
-The common carbon price lies at a switching point between coal and LNG in 2027 and 2030. A price 1% lower raises K0 emissions in 2030 from 122 to 154 Mt (`K0_p99`), while emissions in 2035 hardly change. Results for 2027 and 2030 are therefore less robust than those for 2035.
+The common carbon price lies at a switching point between coal and LNG in 2027 and 2030. A price 1% lower raises K0 emissions in 2030 from 125 to 157 Mt (`K0_p99`), while emissions in 2035 hardly change. Results for 2027 and 2030 are therefore less robust than those for 2035.

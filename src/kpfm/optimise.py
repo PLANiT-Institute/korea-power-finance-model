@@ -220,6 +220,7 @@ def run(
     days: int = 13,
 ) -> dict[int, dict]:
     """Solve all snapshot years in order. Returns {year: result}."""
+    network.check_inputs(a, data)
     grid = GridExpansion(a, data, bundle, grid_mode)
     previous: dict = {}
     vintages: list = []  # (plant, technology, year built, MW)

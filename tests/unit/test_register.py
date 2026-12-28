@@ -57,3 +57,9 @@ def test_result_tables_name_known_runs():
 
     with (paths.ROOT / "results" / "comparison.csv").open(encoding="utf-8") as f:
         assert {r["run"] for r in csv.DictReader(f)} == set(scenarios.all_scenarios())
+
+
+def test_readme_counts_inputs():
+    entries = assumptions.entries()
+    assumed = sum(e["status"] == "assumed" for e in entries)
+    assert f"[{assumed} of the {len(entries)} inputs]" in (paths.ROOT / "README.md").read_text(encoding="utf-8")
